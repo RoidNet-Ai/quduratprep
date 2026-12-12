@@ -115,12 +115,13 @@ if same 09-practice-feedback 09b-back-home; then
   exit 1
 fi
 
-# Error notebook tab (middle) and settings tab (left in RTL).
-advance 09b-back-home 10-error-notebook "$cx"
-advance 10-error-notebook 11-settings "$((W / 6))"
+# Bottom tabs, which sit at $tab: home on the right in RTL, the error notebook
+# in the middle and settings on the left.
+advance 09b-back-home 10-error-notebook "$cx" "$tab"
+advance 10-error-notebook 11-settings "$((W / 6))" "$tab"
 
 # Back to home, then a full mock: its intro and the first section question.
-advance 11-settings 12-home-again "$((W * 5 / 6))"
+advance 11-settings 12-home-again "$((W * 5 / 6))" "$tab"
 advance 12-home-again 13-mock-intro "$((H * 61 / 100))"
 advance 13-mock-intro 14-mock-section-one "$bottom"
 
