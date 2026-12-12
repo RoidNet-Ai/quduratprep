@@ -8,7 +8,7 @@ on:
 # One run per branch: a second dispatch queues behind the first instead of
 # stacking emulators on the account's paid minutes.
 concurrency:
-  group: ci-${{ github.ref }}
+  group: ci-${{ github.ref }}-${{ github.event_name }}
   cancel-in-progress: false
 
 jobs:

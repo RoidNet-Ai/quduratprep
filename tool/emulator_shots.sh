@@ -41,8 +41,8 @@ W=${size%x*}
 H=${size#*x}
 echo "screen ${W}x${H}"
 cx=$((W / 2))
-bottom=$((H - 125))
-tab=$((H - 60))
+bottom=$((H - 188))
+tab=$((H - 150))
 
 echo "installing"
 adb install -r build/app/outputs/flutter-apk/app-debug.apk
@@ -75,11 +75,11 @@ shot 07-home
 expect_change 06-paywall 07-home
 
 # Practice: one question, the answer check, and the explanation.
-tap "$cx" "$((H * 45 / 100))" 4
+tap "$cx" "$((H * 35 / 100))" 4
 shot 08-practice-question
 expect_change 07-home 08-practice-question
-tap "$cx" "$((H * 45 / 100))" 2
-tap "$cx" "$((H * 78 / 100))" 3
+tap "$cx" "$((H * 52 / 100))" 2
+tap "$cx" "$bottom" 3
 shot 09-practice-feedback
 expect_change 08-practice-question 09-practice-feedback
 
@@ -91,7 +91,7 @@ shot 11-settings
 
 # A full mock: intro screen and the first real section question.
 tap "$((W * 5 / 6))" "$tab" 3
-tap "$cx" "$((H * 45 / 100))" 4
+tap "$cx" "$((H * 61 / 100))" 4
 shot 12-mock-intro
 tap "$cx" "$bottom" 5
 shot 13-mock-section-one

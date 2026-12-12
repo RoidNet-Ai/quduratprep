@@ -17,6 +17,8 @@ class PracticeArgs {
   final List<String>? ids;
 }
 
+/// One question at a time, feedback and explanation after the check, and the
+/// primary action pinned to the bottom so it never moves.
 class PracticePage extends ConsumerStatefulWidget {
   const PracticePage({super.key, required this.args});
   final PracticeArgs args;
@@ -59,7 +61,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
   void _next() {
     final session = _session!;
     if (_index + 1 >= session.length) {
-      setState(() => _index = session.length); // past the end = summary
+      setState(() => _index = session.length);
       return;
     }
     setState(() {
@@ -76,10 +78,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.args.mode == 'errors' ? s.t('reviewErrors') : s.t('practiceTitle')),
-        leading: IconButton(
-          icon: const Icon(Icons.close),
-          onPressed: () => _confirmExit(context, s),
-        ),
+        leading: IconButton(icon: const Icon(Icons.close), onPressed: () => _confirmExit(context, s)),
       ),
       body: bankAsync.when(
         loading: () => Center(child: Text(s.t('loading'))),
@@ -90,87 +89,95 @@ class _PracticePageState extends ConsumerState<PracticePage> {
           if (session.isEmpty) {
             return Center(child: Text(s.t('errorsEmpty'), textAlign: TextAlign.center));
           }
-          if (_index >= session.length) return _summary(context, s);
+          if (_index >= session.length) return _summary(context, s, session.length);
           final q = session[_index];
-          return ListView(
-            padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),
+          return Column(
             children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: ClipRRect(
-                      borderRadius: BorderRadius.circular(6),
-                      child: LinearProgressIndicator(
-                        value: (_index + 1) / session.length,
-                        minHeight: 8,
-                        backgroundColor: AppColors.sand,
-                        color: AppColors.amber,
-                      ),
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(18, 0, 18, 8),
+                  children: [
+                    Row(
+                      children: [
+                        Expanded(
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(6),
+                            child: LinearProgressIndicator(
+                              value: (_index + 1) / session.length,
+                              minHeight: 8,
+                              backgroundColor: AppColors.sand,
+                              color: AppColors.amber,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Text(
+                          s.t('questionOf', {'i': '${_index + 1}', 'n': '${session.length}'}),
+                          style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13),
+                        ),
+                      ],
                     ),
-                  ),
-                  const SizedBox(width: 12),
-                  Text(
-                    s.t('questionOf', {'i': '${_index + 1}', 'n': '${session.length}'}),
-                    style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 16),
-              Chip(
-                label: Text(s.typeLabel(q.type)),
-                backgroundColor: AppColors.teal.withValues(alpha: 0.1),
-                side: BorderSide.none,
-              ),
-              if (q.passage != null) ...[
-                const SizedBox(height: 12),
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
-                  child: Text(q.passage!, style: const TextStyle(fontSize: 15, height: 1.9)),
-                ),
-              ],
-              const SizedBox(height: 12),
-              Text(q.prompt, style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
-              const SizedBox(height: 18),
-              for (var i = 0; i < q.options.length; i++)
-                _OptionButton(
-                  text: q.options[i],
-                  index: i,
-                  selected: _selected == i,
-                  checked: _checked,
-                  correct: q.answer == i,
-                  onTap: _checked ? null : () => setState(() => _selected = i),
-                ),
-              const SizedBox(height: 16),
-              if (!_checked)
-                FilledButton(
-                  onPressed: _selected == null ? null : _check,
-                  child: Text(s.t('checkAnswer')),
-                )
-              else ...[
-                _Feedback(correct: _selected == q.answer, correctText: s.t('correctLabel'), wrongText: s.t('wrongLabel')),
-                const SizedBox(height: 12),
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: AppColors.sand.withValues(alpha: 0.8),
-                    borderRadius: BorderRadius.circular(18),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(s.t('explanationLabel'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
-                      const SizedBox(height: 8),
-                      Text(s.d(q.explanation), style: const TextStyle(fontSize: 15, height: 1.9)),
+                    const SizedBox(height: 16),
+                    Chip(
+                      label: Text(s.typeLabel(q.type)),
+                      backgroundColor: AppColors.teal.withValues(alpha: 0.1),
+                      side: BorderSide.none,
+                    ),
+                    if (q.passage != null) ...[
+                      const SizedBox(height: 12),
+                      Container(
+                        padding: const EdgeInsets.all(16),
+                        decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
+                        child: Text(q.passage!, style: const TextStyle(fontSize: 15, height: 1.9)),
+                      ),
                     ],
-                  ),
+                    const SizedBox(height: 12),
+                    Text(s.d(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
+                    const SizedBox(height: 18),
+                    for (var i = 0; i < q.options.length; i++)
+                      _OptionButton(
+                        text: q.options[i],
+                        index: i,
+                        selected: _selected == i,
+                        checked: _checked,
+                        correct: q.answer == i,
+                        onTap: _checked ? null : () => setState(() => _selected = i),
+                      ),
+                    if (_checked) ...[
+                      const SizedBox(height: 6),
+                      _Feedback(correct: _selected == q.answer, correctText: s.t('correctLabel'), wrongText: s.t('wrongLabel')),
+                      const SizedBox(height: 12),
+                      Container(
+                        padding: const EdgeInsets.all(16),
+                        decoration: BoxDecoration(
+                          color: AppColors.sand.withValues(alpha: 0.8),
+                          borderRadius: BorderRadius.circular(18),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(s.t('explanationLabel'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
+                            const SizedBox(height: 8),
+                            Text(s.d(q.explanation), style: const TextStyle(fontSize: 15, height: 1.9)),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
-                const SizedBox(height: 16),
-                FilledButton(
-                  onPressed: _next,
-                  child: Text(_index + 1 >= session.length ? s.t('seeResults') : s.t('nextQuestion')),
-                ),
-              ],
+              ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(18, 8, 18, 16),
+                child: _checked
+                    ? FilledButton(
+                        onPressed: _next,
+                        child: Text(_index + 1 >= session.length ? s.t('seeResults') : s.t('nextQuestion')),
+                      )
+                    : FilledButton(
+                        onPressed: _selected == null ? null : _check,
+                        child: Text(s.t('checkAnswer')),
+                      ),
+              ),
             ],
           );
         },
@@ -178,8 +185,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
     );
   }
 
-  Widget _summary(BuildContext context, Strings s) {
-    final total = _session?.length ?? 0;
+  Widget _summary(BuildContext context, Strings s, int total) {
     return Padding(
       padding: const EdgeInsets.all(24),
       child: Column(
@@ -196,10 +202,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
           const SizedBox(height: 8),
           Text(s.t('accuracy'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16)),
           const SizedBox(height: 28),
-          FilledButton(
-            onPressed: () => context.go('/home'),
-            child: Text(s.t('backToHome')),
-          ),
+          FilledButton(onPressed: () => context.go('/home'), child: Text(s.t('backToHome'))),
         ],
       ),
     );
@@ -271,14 +274,8 @@ class _OptionButton extends StatelessWidget {
                 width: 34,
                 height: 34,
                 alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: AppColors.sand,
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: Text(
-                  const ['أ', 'ب', 'ج', 'د'][index],
-                  style: const TextStyle(fontWeight: FontWeight.w800),
-                ),
+                decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(10)),
+                child: Text(const ['أ', 'ب', 'ج', 'د'][index], style: const TextStyle(fontWeight: FontWeight.w800)),
               ),
               const SizedBox(width: 14),
               Expanded(child: Text(s.d(text), style: const TextStyle(fontSize: 17, height: 1.5))),

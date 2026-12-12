@@ -69,7 +69,7 @@ class HomePage extends ConsumerWidget {
                 icon: Icons.edit_note,
                 title: s.t('practiceTitle'),
                 body: s.t('practiceBody'),
-                footer: '${s.d('20')} ${s.t('questionsLabel')} · ${s.d('~15')} ${s.t('minutesLabel')}',
+                footer: '${s.d('20')} ${s.t('questionsLabel')} · ${s.d('10')} ${s.t('minutesLabel')}',
                 action: s.t('startPractice'),
                 onTap: () async {
                   if (freePracticeUsed) {
