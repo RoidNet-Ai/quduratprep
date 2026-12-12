@@ -73,6 +73,15 @@ adb install -r build/app/outputs/flutter-apk/app-debug.apk
 echo "launching"
 adb shell am start -W -n "$pkg/.MainActivity" || true
 sleep 14
+
+# A cold emulator sometimes raises a system ANR dialog ("Pixel Launcher isn't
+# responding") over the app, which then eats every tap. Close system dialogs
+# and bring the app back to the front before walking.
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
+adb shell input keyevent 3 >/dev/null 2>&1 || true
+sleep 1
+adb shell am start -n "$pkg/.MainActivity" >/dev/null 2>&1 || true
+sleep 4
 shot 01-intro-welcome
 
 # Intro: the primary button sits at the bottom of every step.
