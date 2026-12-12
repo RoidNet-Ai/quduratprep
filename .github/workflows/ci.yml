@@ -46,7 +46,17 @@ jobs:
           channel: stable
           cache: true
       - run: flutter pub get
-      - run: flutter build apk --debug
+      # Maven resolution for the Flutter gradle plugin intermittently fails on a
+      # fresh runner (a Kotlin artifact missing from the plugin-portal mirror).
+      # One clean retry; a real build error still fails the job.
+      - name: Build debug APK
+        run: |
+          flutter build apk --debug || {
+            echo "first build failed, retrying once after clean"
+            flutter clean
+            flutter pub get
+            flutter build apk --debug
+          }
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
