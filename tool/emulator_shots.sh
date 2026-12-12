@@ -16,8 +16,11 @@ shot() {
   echo "captured $1"
 }
 
+# Two captures are the same screen when the app area matches. The status bar and
+# the system button strip are cropped out: the clock ticks every minute, and a
+# minute rolling over must never look like navigation.
 same() {
-  [ "$(md5sum "$out/$1.png" | cut -d' ' -f1)" = "$(md5sum "$out/$2.png" | cut -d' ' -f1)" ]
+  python3 tool/same_screen.py "$out/$1.png" "$out/$2.png"
 }
 
 # A real tap, then a same-point press if the emulator drops the first one; a
@@ -31,7 +34,8 @@ press() {
   esac
 }
 
-# Tap until the screen changes. The attempts move up the screen as well as
+# Tap until the screen changes; arguments are previous shot, next shot, y, x.
+# The attempts move up the screen as well as
 # changing gesture type, because a target near the window's bottom edge can sit
 # inside the system bar's touch strip on some emulator images. If nothing works,
 # fail the run and attach the device's own view dump so the next fix is based on
@@ -142,11 +146,11 @@ fi
 
 # Bottom tabs, which sit at $tab: home on the right in RTL, the error notebook
 # in the middle and settings on the left.
-advance 09b-back-home 10-error-notebook "$cx" "$tab"
-advance 10-error-notebook 11-settings "$((W / 6))" "$tab"
+advance 09b-back-home 10-error-notebook "$tab" "$cx"
+advance 10-error-notebook 11-settings "$tab" "$((W / 6))"
 
 # Back to home, then a full mock: its intro and the first section question.
-advance 11-settings 12-home-again "$((W * 5 / 6))" "$tab"
+advance 11-settings 12-home-again "$tab" "$((W * 5 / 6))"
 advance 12-home-again 13-mock-intro "$((H * 61 / 100))"
 advance 13-mock-intro 14-mock-section-one "$bottom"
 
