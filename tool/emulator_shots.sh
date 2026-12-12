@@ -169,4 +169,67 @@ advance 11-settings 12-home-again "أضعف الأنواع" "$tab" "$((W * 5 / 6
 advance 12-home-again 13-mock-intro "محاكاة بالشكل الرسمي" "$((H * 61 / 100))"
 advance 13-mock-intro 14-mock-section-one "واعرض النتيجة" "$bottom"
 
+# The clock has to move: two frames twenty-five seconds apart, lower on the
+# second one. A timer that renders 24:57 and never ticks looks fine in one frame.
+clock() {
+  dump_ui
+  python3 tool/timer_seconds.py "$out/ui-now.xml"
+}
+shot 14a-mock-clock-first
+first=$(clock)
+sleep 25
+shot 14b-mock-clock-second
+second=$(clock)
+echo "mock clock: $first then $second"
+if [ "$first" -lt 0 ] || [ "$second" -lt 0 ] || [ "$second" -ge "$first" ]; then
+  fail "the mock clock did not count down (read $first, then $second)"
+fi
+echo "the mock clock counted down from $first to $second"
+
+# Answer a whole section: pick the first option, then the next button, 24 times.
+# No screenshots inside the loop; the section break at the end is the proof.
+answer_section() {
+  local i
+  for i in $(seq 1 24); do
+    adb shell input tap "$cx" 722 || true
+    sleep 0.4
+    adb shell input tap "$cx" 1556 || true
+    sleep 0.7
+  done
+  # The last answer records 24 results before the next screen appears.
+  sleep 4
+}
+
+continue_section() {
+  adb shell input tap "$cx" "$bottom" || true
+  sleep 3
+}
+
+# Section one ends after its twenty-fourth answer.
+answer_section
+shot 15-section-break
+on_screen "انتهى القسم" || fail "the first section did not end after 24 answers; see 15-section-break.png"
+echo "reached 15-section-break: the view tree carries the section-break title"
+
+continue_section
+if on_screen "انتهى القسم"; then
+  fail "the section break did not clear when the next section was started"
+fi
+shot 16-mock-section-two
+
+# Sections two to four, then the fifth, which ends the whole mock.
+answer_section
+on_screen "انتهى القسم" || fail "section two did not end after 24 answers"
+continue_section
+answer_section
+on_screen "انتهى القسم" || fail "section three did not end after 24 answers"
+continue_section
+answer_section
+on_screen "انتهى القسم" || fail "section four did not end after 24 answers"
+continue_section
+answer_section
+shot 17-mock-results
+on_screen "نتيجة المحاكاة" || fail "the mock did not reach its results screen after five sections; see 17-mock-results.png"
+echo "reached 17-mock-results: the view tree carries the results title"
+
 ls -la "$out"
