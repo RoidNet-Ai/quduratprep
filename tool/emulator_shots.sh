@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 # Runs on the CI runner inside an Android emulator: installs the debug build,
 # walks the real app and captures screenshots from the device itself.
+#
+# A screen that does not change after a tap is retried (emulators drop input
+# events), and if it still does not change the run fails: a screenshot of the
+# wrong screen is a failed run, not evidence.
 set -uo pipefail
 
 pkg=com.roidnet.quduratprep
@@ -12,40 +16,41 @@ shot() {
   echo "captured $1"
 }
 
-# A screenshot of the same screen twice means the walk did not move: that is a
-# failed run, not evidence, so it stops here instead of uploading duplicates.
+same() {
+  [ "$(md5sum "$out/$1.png" | cut -d' ' -f1)" = "$(md5sum "$out/$2.png" | cut -d' ' -f1)" ]
+}
 
-# Taps the first option that visibly responds. A tap that changes nothing is
-# retried a little lower, because a fixed coordinate can land in a gap.
+# Tap once, and if the screen did not change, tap again before giving up.
+advance() {
+  local prev="$1" next="$2" y="${3:-$bottom}" attempt
+  for attempt in 1 2 3; do
+    adb shell input tap "$cx" "$y" || true
+    sleep 3
+    adb exec-out screencap -p > "$out/$next.png" || true
+    if ! same "$prev" "$next"; then
+      echo "advanced to $next (attempt $attempt)"
+      return 0
+    fi
+    echo "no change for $next, attempt $attempt"
+  done
+  echo "FAILED: $next is identical to $prev after three taps - the app did not reach that screen"
+  exit 1
+}
+
+# Taps answer options until one visibly responds.
 select_option() {
   local ref="$1" y
   for y in 731 780 830 880 930 980; do
     adb shell input tap "$cx" "$y" || true
     sleep 2
     adb exec-out screencap -p > "$out/08b-option-selected.png" || true
-    if [ "$(md5sum "$out/08b-option-selected.png" | cut -d' ' -f1)" != "$(md5sum "$out/$ref.png" | cut -d' ' -f1)" ]; then
+    if ! same "$ref" 08b-option-selected; then
       echo "option selected at y=$y"
       return 0
     fi
   done
   echo "FAILED: no answer option responded to a tap"
-  return 1
-}
-
-expect_change() {
-  local prev="$1" next="$2"
-  local a b
-  a=$(md5sum "$out/$prev.png" | cut -d' ' -f1)
-  b=$(md5sum "$out/$next.png" | cut -d' ' -f1)
-  if [ "$a" = "$b" ]; then
-    echo "FAILED: $next is identical to $prev - the app did not reach the next screen"
-    exit 1
-  fi
-}
-
-tap() {
-  adb shell input tap "$1" "$2" || true
-  sleep "${3:-2}"
+  exit 1
 }
 
 echo "waiting for device"
@@ -71,57 +76,36 @@ sleep 14
 shot 01-intro-welcome
 
 # Intro: the primary button sits at the bottom of every step.
-tap "$cx" "$bottom" 3
-shot 02-intro-exam-shape
-expect_change 01-intro-welcome 02-intro-exam-shape
-tap "$cx" "$bottom" 3
-shot 03-intro-track
-expect_change 02-intro-exam-shape 03-intro-track
-tap "$cx" "$bottom" 3
-shot 04-intro-exam-date
-expect_change 03-intro-track 04-intro-exam-date
-tap "$cx" "$bottom" 4
-shot 05-independence-note
-expect_change 04-intro-exam-date 05-independence-note
+advance 01-intro-welcome 02-intro-exam-shape
+advance 02-intro-exam-shape 03-intro-track
+advance 03-intro-track 04-intro-exam-date
+advance 04-intro-exam-date 05-independence-note
 
 # Accept the note, then the subscription screen at the end of the intro.
-tap "$cx" "$bottom" 3
-shot 06-paywall
-expect_change 05-independence-note 06-paywall
-tap "$cx" "$bottom" 4
-shot 07-home
-expect_change 06-paywall 07-home
+advance 05-independence-note 06-paywall
+advance 06-paywall 07-home
 
-# Practice: one question, the answer check, and the explanation.
-tap "$cx" "$((H * 35 / 100))" 4
-shot 08-practice-question
-expect_change 07-home 08-practice-question
-select_option 08-practice-question || exit 1
-tap "$cx" "$bottom" 3
-shot 09-practice-feedback
-expect_change 08b-option-selected 09-practice-feedback
+# Practice: open the daily set, answer one question, read the explanation.
+advance 07-home 08-practice-question "$((H * 35 / 100))"
+select_option 08-practice-question
+advance 08b-option-selected 09-practice-feedback
 
-# Leave the practice session (it is a full-screen route, so back, not a tab).
+# Leave the practice session: it is a full-screen route, so back, not a tab.
 adb shell input keyevent 4 || true
 sleep 3
 shot 09b-back-home
-expect_change 09-practice-feedback 09b-back-home
+if same 09-practice-feedback 09b-back-home; then
+  echo "FAILED: back did not leave the practice session"
+  exit 1
+fi
 
 # Error notebook tab (middle) and settings tab (left in RTL).
-tap "$cx" "$tab" 3
-shot 10-error-notebook
-expect_change 09b-back-home 10-error-notebook
-tap "$((W / 6))" "$tab" 3
-shot 11-settings
-expect_change 10-error-notebook 11-settings
+advance 09b-back-home 10-error-notebook "$cx"
+advance 10-error-notebook 11-settings "$((W / 6))"
 
-# A full mock: intro screen and the first real section question.
-tap "$((W * 5 / 6))" "$tab" 3
-tap "$cx" "$((H * 61 / 100))" 4
-shot 12-mock-intro
-expect_change 11-settings 12-mock-intro
-tap "$cx" "$bottom" 5
-shot 13-mock-section-one
-expect_change 12-mock-intro 13-mock-section-one
+# Back to home, then a full mock: its intro and the first section question.
+advance 11-settings 12-home-again "$((W * 5 / 6))"
+advance 12-home-again 13-mock-intro "$((H * 61 / 100))"
+advance 13-mock-intro 14-mock-section-one "$bottom"
 
 ls -la "$out"
