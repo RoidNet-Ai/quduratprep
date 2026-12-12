@@ -60,7 +60,7 @@ class ErrorsPage extends ConsumerWidget {
                 children: [
                   for (final entry in byType.entries)
                     Chip(
-                      label: Text('${s.typeLabel(entry.key)} · ${s.d('${entry.value}')}'),
+                      label: Text('${s.typeLabel(entry.key)}${s.t('sep')}${s.d('${entry.value}')}'),
                       backgroundColor: AppColors.sand,
                       side: BorderSide.none,
                     ),

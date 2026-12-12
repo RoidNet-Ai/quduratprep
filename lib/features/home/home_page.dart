@@ -69,7 +69,7 @@ class HomePage extends ConsumerWidget {
                 icon: Icons.edit_note,
                 title: s.t('practiceTitle'),
                 body: s.t('practiceBody'),
-                footer: '${s.d('20')} ${s.t('questionsLabel')} · ${s.d('10')} ${s.t('minutesLabel')}',
+                footer: '${s.d('20')} ${s.t('questionsLabel')}${s.t('sep')}${s.d('10')} ${s.t('minutesLabel')}',
                 action: s.t('startPractice'),
                 onTap: () async {
                   if (freePracticeUsed) {
@@ -134,7 +134,7 @@ class HomePage extends ConsumerWidget {
               ),
               const SizedBox(height: 10),
               Text(
-                '${s.d('${bank.track(progress.track).length}')} ${s.t('questionsLabel')} · ${progress.track == 'graduates' ? s.t('trackGraduates') : s.t('trackGeneral')}',
+                '${s.d('${bank.track(progress.track).length}')} ${s.t('questionsLabel')}${s.t('sep')}${progress.track == 'graduates' ? s.t('trackGraduates') : s.t('trackGeneral')}',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: AppColors.tealSoft.withValues(alpha: 0.8), fontWeight: FontWeight.w700),
               ),
