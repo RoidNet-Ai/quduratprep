@@ -167,7 +167,7 @@ advance 10-error-notebook 11-settings "سياسة الخصوصية" "$tab" "$((W
 # Back to home, then a full mock: its intro and the first section question.
 advance 11-settings 12-home-again "أضعف الأنواع" "$tab" "$((W * 5 / 6))"
 advance 12-home-again 13-mock-intro "محاكاة بالشكل الرسمي" "$((H * 61 / 100))"
-advance 13-mock-intro 14-mock-section-one "واعرض النتيجة" "$bottom"
+advance 13-mock-intro 14-mock-section-one "من ٢٤" "$bottom"
 
 # The clock has to move: two frames twenty-five seconds apart, lower on the
 # second one. A timer that renders 24:57 and never ticks looks fine in one frame.
@@ -200,9 +200,18 @@ answer_section() {
   sleep 4
 }
 
+# Leave the section break. The button sits at the bottom of that screen; if the
+# break is still there afterwards, try a little higher before giving up.
 continue_section() {
-  adb shell input tap "$cx" "$bottom" || true
-  sleep 3
+  local y
+  for y in "$bottom" "$((bottom - 90))" "$((bottom - 180))"; do
+    adb shell input tap "$cx" "$y" || true
+    sleep 3
+    if ! on_screen "انتهى القسم"; then
+      return 0
+    fi
+  done
+  fail "the section break would not clear"
 }
 
 # Section one ends after its twenty-fourth answer.
