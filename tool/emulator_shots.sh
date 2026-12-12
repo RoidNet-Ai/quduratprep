@@ -14,6 +14,24 @@ shot() {
 
 # A screenshot of the same screen twice means the walk did not move: that is a
 # failed run, not evidence, so it stops here instead of uploading duplicates.
+
+# Taps the first option that visibly responds. A tap that changes nothing is
+# retried a little lower, because a fixed coordinate can land in a gap.
+select_option() {
+  local ref="$1" y
+  for y in 731 780 830 880 930 980; do
+    adb shell input tap "$cx" "$y" || true
+    sleep 2
+    adb exec-out screencap -p > "$out/08b-option-selected.png" || true
+    if [ "$(md5sum "$out/08b-option-selected.png" | cut -d' ' -f1)" != "$(md5sum "$out/$ref.png" | cut -d' ' -f1)" ]; then
+      echo "option selected at y=$y"
+      return 0
+    fi
+  done
+  echo "FAILED: no answer option responded to a tap"
+  return 1
+}
+
 expect_change() {
   local prev="$1" next="$2"
   local a b
@@ -78,10 +96,10 @@ expect_change 06-paywall 07-home
 tap "$cx" "$((H * 35 / 100))" 4
 shot 08-practice-question
 expect_change 07-home 08-practice-question
-tap "$cx" "$((H * 52 / 100))" 2
+select_option 08-practice-question || exit 1
 tap "$cx" "$bottom" 3
 shot 09-practice-feedback
-expect_change 08-practice-question 09-practice-feedback
+expect_change 08b-option-selected 09-practice-feedback
 
 # Error notebook tab (middle) and settings tab (left in RTL).
 tap "$((cx))" "$tab" 3
