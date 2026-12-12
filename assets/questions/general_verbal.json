@@ -963,6 +963,198 @@
    "section": "verbal"
   },
   {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "المفتاح : الصندوق = كلمة السر : ؟",
+   "options": [
+    "الملف",
+    "اللوحة",
+    "الشاشة",
+    "الكمبيوتر"
+   ],
+   "answer": 0,
+   "explanation": "كلاهما يفتح ما يُقفل: المفتاح يفتح الصندوق، وكلمة السر تفتح الملف؛ «الكمبيوتر» الجهاز لا ما يُفتح.",
+   "id": "q-gen-verb-0061",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "النحلة : الرحيق = النملة : ؟",
+   "options": [
+    "التراب",
+    "المستعمرة",
+    "البيضة",
+    "الغذاء"
+   ],
+   "answer": 3,
+   "explanation": "كلتاهما تجمع مادة للغذاء: النحلة تجمع الرحيق، والنملة تجمع الغذاء؛ «المستعمرة» مكان لا مادة.",
+   "id": "q-gen-verb-0062",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "القمر : المد = الشمس : ؟",
+   "options": [
+    "الفصول",
+    "الضوء",
+    "الغروب",
+    "الحرارة"
+   ],
+   "answer": 3,
+   "explanation": "القمر يسبب المد، والشمس تسبب الحرارة؛ «الضوء» أثر مباشر لكن السؤال عن أثر بيئي مماثل.",
+   "id": "q-gen-verb-0063",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الحكاية : العبرة = التجربة : ؟",
+   "options": [
+    "النتيجة",
+    "الوقت",
+    "الألم",
+    "الدرس"
+   ],
+   "answer": 3,
+   "explanation": "الحكاية تُستخرج منها عبرة، والتجربة يُستخرج منها درس؛ «النتيجة» قد تكون مادية لا معرفية.",
+   "id": "q-gen-verb-0064",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "المرآة : الوجه = الميزان : ؟",
+   "options": [
+    "السعر",
+    "الحديد",
+    "المتجر",
+    "الوزن"
+   ],
+   "answer": 3,
+   "explanation": "المرآة تُظهر الوجه، والميزان يُظهر الوزن؛ «السعر» قرار لا قياس.",
+   "id": "q-gen-verb-0065",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الطبيب : الوصفة = القاضي : ؟",
+   "options": [
+    "القانون",
+    "الشاهد",
+    "الحكم",
+    "الجلسة"
+   ],
+   "answer": 2,
+   "explanation": "الطبيب يصدر وصفة، والقاضي يصدر حكماً؛ «القانون» مرجع لا مخرج.",
+   "id": "q-gen-verb-0066",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الغيمة : المطر = البركان : ؟",
+   "options": [
+    "الجبل",
+    "الدخان",
+    "الزلزال",
+    "الحمم"
+   ],
+   "answer": 3,
+   "explanation": "الغيمة تُخرج المطر، والبركان يُخرج الحمم؛ «الدخان» أثر ثانوي لا المادة الأساسية.",
+   "id": "q-gen-verb-0067",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الفهرس : الكتاب = الدليل : ؟",
+   "options": [
+    "الخريطة",
+    "المدينة",
+    "الشارع",
+    "المبنى"
+   ],
+   "answer": 1,
+   "explanation": "الفهرس ينظم محتوى الكتاب، والدليل ينظم معالم المدينة؛ «الخريطة» تمثيل مكاني لا تنظيم معلوماتي.",
+   "id": "q-gen-verb-0068",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الحارس : البوابة = الشرطي : ؟",
+   "options": [
+    "الزيه",
+    "المخفر",
+    "الشارع",
+    "الرتبة"
+   ],
+   "answer": 2,
+   "explanation": "الحارس يحرس بوابة، والشرطي يحرس شارعاً؛ «المخفر» مكان عمله الإداري لا ما يحرسه.",
+   "id": "q-gen-verb-0069",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الماء : العطش = النوم : ؟",
+   "options": [
+    "الليل",
+    "السرير",
+    "الحلم",
+    "التعب"
+   ],
+   "answer": 3,
+   "explanation": "الماء يزيل العطش، والنوم يزيل التعب؛ «السرير» أداة لا ما يُزال.",
+   "id": "q-gen-verb-0070",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الصوت : الأذن = الرائحة : ؟",
+   "options": [
+    "الأنف",
+    "الهواء",
+    "اللسان",
+    "الجلد"
+   ],
+   "answer": 0,
+   "explanation": "الصوت تُدركه الأذن، والرائحة يدركها الأنف؛ «اللسان» للطعم لا للرائحة.",
+   "id": "q-gen-verb-0071",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 2,
+   "prompt": "الجسر : النهر = النفق : ؟",
+   "options": [
+    "الجبل",
+    "القطار",
+    "المدينة",
+    "الطريق"
+   ],
+   "answer": 0,
+   "explanation": "الجسر يعبر النهر، والنفق يعبر الجبل؛ «الطريق» ما يمر داخل النفق لا ما يعبره.",
+   "id": "q-gen-verb-0072",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
    "type": "odd_one_out",
    "difficulty": 1,
    "prompt": "تفاح، برتقال، خيار، عنب",
@@ -974,7 +1166,7 @@
    ],
    "answer": 3,
    "explanation": "الخيار من الخضروات، والبقية من الفواكه.",
-   "id": "q-gen-verb-0061",
+   "id": "q-gen-verb-0073",
    "track": "general",
    "section": "verbal"
   },
@@ -990,7 +1182,7 @@
    ],
    "answer": 2,
    "explanation": "المطرقة أداة نجارة، والبقية أدوات مكتبية.",
-   "id": "q-gen-verb-0062",
+   "id": "q-gen-verb-0074",
    "track": "general",
    "section": "verbal"
   },
@@ -1006,7 +1198,7 @@
    ],
    "answer": 0,
    "explanation": "الإسكندرية ليست عاصمة، والبقية عواصم.",
-   "id": "q-gen-verb-0063",
+   "id": "q-gen-verb-0075",
    "track": "general",
    "section": "verbal"
   },
@@ -1022,7 +1214,7 @@
    ],
    "answer": 0,
    "explanation": "المنزل مبنى للسكن، والبقية وسائل نقل.",
-   "id": "q-gen-verb-0064",
+   "id": "q-gen-verb-0076",
    "track": "general",
    "section": "verbal"
   },
@@ -1038,7 +1230,7 @@
    ],
    "answer": 2,
    "explanation": "القلم أداة، والبقية أعضاء في الجسم.",
-   "id": "q-gen-verb-0065",
+   "id": "q-gen-verb-0077",
    "track": "general",
    "section": "verbal"
   },
@@ -1054,7 +1246,7 @@
    ],
    "answer": 2,
    "explanation": "الجمعة يوم من أيام الأسبوع، والبقية شهور.",
-   "id": "q-gen-verb-0066",
+   "id": "q-gen-verb-0078",
    "track": "general",
    "section": "verbal"
   },
@@ -1070,7 +1262,7 @@
    ],
    "answer": 2,
    "explanation": "الجبل مرتفع من الأرض، والبقية مسطحات مائية.",
-   "id": "q-gen-verb-0067",
+   "id": "q-gen-verb-0079",
    "track": "general",
    "section": "verbal"
   },
@@ -1086,7 +1278,7 @@
    ],
    "answer": 2,
    "explanation": "الخشب مادة نباتية، والبقية معادن.",
-   "id": "q-gen-verb-0068",
+   "id": "q-gen-verb-0080",
    "track": "general",
    "section": "verbal"
   },
@@ -1102,7 +1294,7 @@
    ],
    "answer": 2,
    "explanation": "الليل وقت في اليوم، والبقية فصول.",
-   "id": "q-gen-verb-0069",
+   "id": "q-gen-verb-0081",
    "track": "general",
    "section": "verbal"
   },
@@ -1118,7 +1310,7 @@
    ],
    "answer": 1,
    "explanation": "المكعب مجسم، والبقية أشكال مستوية.",
-   "id": "q-gen-verb-0070",
+   "id": "q-gen-verb-0082",
    "track": "general",
    "section": "verbal"
   },
@@ -1134,7 +1326,7 @@
    ],
    "answer": 0,
    "explanation": "الحاسوب جهاز إلكتروني، والبقية مطبوعات.",
-   "id": "q-gen-verb-0071",
+   "id": "q-gen-verb-0083",
    "track": "general",
    "section": "verbal"
   },
@@ -1150,7 +1342,7 @@
    ],
    "answer": 0,
    "explanation": "الملح مالح، والبقية حلوة الطعم.",
-   "id": "q-gen-verb-0072",
+   "id": "q-gen-verb-0084",
    "track": "general",
    "section": "verbal"
   },
@@ -1166,7 +1358,7 @@
    ],
    "answer": 1,
    "explanation": "المستشفى مكان، والبقية مهن.",
-   "id": "q-gen-verb-0073",
+   "id": "q-gen-verb-0085",
    "track": "general",
    "section": "verbal"
   },
@@ -1182,7 +1374,7 @@
    ],
    "answer": 1,
    "explanation": "الخبز طعام صلب، والبقية أشربة.",
-   "id": "q-gen-verb-0074",
+   "id": "q-gen-verb-0086",
    "track": "general",
    "section": "verbal"
   },
@@ -1198,7 +1390,7 @@
    ],
    "answer": 3,
    "explanation": "الساعة أداة قياس، والبقية وسائل نقل.",
-   "id": "q-gen-verb-0075",
+   "id": "q-gen-verb-0087",
    "track": "general",
    "section": "verbal"
   },
@@ -1214,7 +1406,7 @@
    ],
    "answer": 1,
    "explanation": "الجبل على الأرض، والبقية أجرام في السماء.",
-   "id": "q-gen-verb-0076",
+   "id": "q-gen-verb-0088",
    "track": "general",
    "section": "verbal"
   },
@@ -1230,7 +1422,7 @@
    ],
    "answer": 3,
    "explanation": "يبني فعل حركة، والبقية أفعال مشاعر.",
-   "id": "q-gen-verb-0077",
+   "id": "q-gen-verb-0089",
    "track": "general",
    "section": "verbal"
   },
@@ -1246,7 +1438,7 @@
    ],
    "answer": 1,
    "explanation": "نام فعل نوم، والبقية أفعال انتقال ورجوع.",
-   "id": "q-gen-verb-0078",
+   "id": "q-gen-verb-0090",
    "track": "general",
    "section": "verbal"
   },
@@ -1262,7 +1454,7 @@
    ],
    "answer": 2,
    "explanation": "المحفظة لحفظ المال، والبقية أدوات دراسة.",
-   "id": "q-gen-verb-0079",
+   "id": "q-gen-verb-0091",
    "track": "general",
    "section": "verbal"
   },
@@ -1278,7 +1470,7 @@
    ],
    "answer": 2,
    "explanation": "الصحراء أرض جافة، والبقية مياه.",
-   "id": "q-gen-verb-0080",
+   "id": "q-gen-verb-0092",
    "track": "general",
    "section": "verbal"
   },
@@ -1294,7 +1486,7 @@
    ],
    "answer": 2,
    "explanation": "السفر ليس عبادة، والبقية عبادات.",
-   "id": "q-gen-verb-0081",
+   "id": "q-gen-verb-0093",
    "track": "general",
    "section": "verbal"
   },
@@ -1310,7 +1502,7 @@
    ],
    "answer": 2,
    "explanation": "كرة القدم رياضة، والبقية مواد علمية.",
-   "id": "q-gen-verb-0082",
+   "id": "q-gen-verb-0094",
    "track": "general",
    "section": "verbal"
   },
@@ -1326,7 +1518,7 @@
    ],
    "answer": 3,
    "explanation": "طنجة ليست عاصمة، والبقية عواصم عربية.",
-   "id": "q-gen-verb-0083",
+   "id": "q-gen-verb-0095",
    "track": "general",
    "section": "verbal"
   },
@@ -1342,7 +1534,7 @@
    ],
    "answer": 1,
    "explanation": "الملعقة أداة طعام، والبقية أدوات قطع أو خياطة.",
-   "id": "q-gen-verb-0084",
+   "id": "q-gen-verb-0096",
    "track": "general",
    "section": "verbal"
   },
@@ -1358,7 +1550,7 @@
    ],
    "answer": 0,
    "explanation": "الحديد معدن، والبقية ألياف تُصنع منها الأقمشة.",
-   "id": "q-gen-verb-0085",
+   "id": "q-gen-verb-0097",
    "track": "general",
    "section": "verbal"
   },
@@ -1374,7 +1566,7 @@
    ],
    "answer": 2,
    "explanation": "يجري فعل بدني، والبقية أفعال دراسة.",
-   "id": "q-gen-verb-0086",
+   "id": "q-gen-verb-0098",
    "track": "general",
    "section": "verbal"
   },
@@ -1390,7 +1582,7 @@
    ],
    "answer": 0,
    "explanation": "المستشفى للعلاج، والبقية أماكن تعليم أو عبادة أو قراءة.",
-   "id": "q-gen-verb-0087",
+   "id": "q-gen-verb-0099",
    "track": "general",
    "section": "verbal"
   },
@@ -1406,7 +1598,7 @@
    ],
    "answer": 0,
    "explanation": "الرمل ليس من مظاهر الطقس، والبقية من مظاهره.",
-   "id": "q-gen-verb-0088",
+   "id": "q-gen-verb-0100",
    "track": "general",
    "section": "verbal"
   },
@@ -1422,7 +1614,7 @@
    ],
    "answer": 0,
    "explanation": "الشجرة كائن نباتي، والبقية أعضاء جسم الإنسان.",
-   "id": "q-gen-verb-0089",
+   "id": "q-gen-verb-0101",
    "track": "general",
    "section": "verbal"
   },
@@ -1438,7 +1630,7 @@
    ],
    "answer": 2,
    "explanation": "القلم للكتابة لا للقياس، والبقية أدوات قياس.",
-   "id": "q-gen-verb-0090",
+   "id": "q-gen-verb-0102",
    "track": "general",
    "section": "verbal"
   },
@@ -1454,7 +1646,7 @@
    ],
    "answer": 2,
    "explanation": "المفتاح أداة فتح، والبقية أدوات طعام؛ «السكين» قد تُستخدم في غير الطعام، لكنها هنا في مجموعة المائدة.",
-   "id": "q-gen-verb-0091",
+   "id": "q-gen-verb-0103",
    "track": "general",
    "section": "verbal"
   },
@@ -1470,7 +1662,7 @@
    ],
    "answer": 3,
    "explanation": "الخاتم حلية صغيرة، والبقية ملابس تُلبس على الجسم؛ «الحزام» قريب من الحلية لكنه من ملابس الجسم.",
-   "id": "q-gen-verb-0092",
+   "id": "q-gen-verb-0104",
    "track": "general",
    "section": "verbal"
   },
@@ -1486,7 +1678,7 @@
    ],
    "answer": 1,
    "explanation": "المطرقة أداة، والبقية حرف؛ «الحداد» يستخدم المطرقة لكنه مهنة لا أداة.",
-   "id": "q-gen-verb-0093",
+   "id": "q-gen-verb-0105",
    "track": "general",
    "section": "verbal"
   },
@@ -1502,7 +1694,7 @@
    ],
    "answer": 2,
    "explanation": "الطالب شخص، والبقية مؤسسات تعليمية؛ «المعهد» أصغر حجماً لكنه مؤسسة.",
-   "id": "q-gen-verb-0094",
+   "id": "q-gen-verb-0106",
    "track": "general",
    "section": "verbal"
   },
@@ -1518,7 +1710,7 @@
    ],
    "answer": 2,
    "explanation": "المريض ضد البقية؛ «معافى» تعني سالماً من المرض فهي في المجموعة.",
-   "id": "q-gen-verb-0095",
+   "id": "q-gen-verb-0107",
    "track": "general",
    "section": "verbal"
   },
@@ -1534,7 +1726,7 @@
    ],
    "answer": 0,
    "explanation": "فوق اتجاه رأسي، والبقية اتجاهات أفقية؛ «أمام» أفقية أيضاً.",
-   "id": "q-gen-verb-0096",
+   "id": "q-gen-verb-0108",
    "track": "general",
    "section": "verbal"
   },
@@ -1550,7 +1742,7 @@
    ],
    "answer": 2,
    "explanation": "البطاطس من الخضروات الجذرية، والبقية حبوب؛ «الأرز» حبة أيضاً وإن اختلفت بيئتها.",
-   "id": "q-gen-verb-0097",
+   "id": "q-gen-verb-0109",
    "track": "general",
    "section": "verbal"
   },
@@ -1566,7 +1758,7 @@
    ],
    "answer": 1,
    "explanation": "المسمار مادة تُثبَّت، والبقية أدوات؛ «المنشار» أداة قطع لا تثبيت.",
-   "id": "q-gen-verb-0098",
+   "id": "q-gen-verb-0110",
    "track": "general",
    "section": "verbal"
   },
@@ -1582,7 +1774,7 @@
    ],
    "answer": 2,
    "explanation": "الماكر صفة سلبية، والبقية صفات أخلاقية حسنة؛ «المخلص» قريب من الأمانة لكنه إيجابي.",
-   "id": "q-gen-verb-0099",
+   "id": "q-gen-verb-0111",
    "track": "general",
    "section": "verbal"
   },
@@ -1598,7 +1790,7 @@
    ],
    "answer": 0,
    "explanation": "القاموس مرجع، والبقية أعمال أدبية؛ «المسرحية» عمل أدبي يُعرض لا يُقرأ فقط.",
-   "id": "q-gen-verb-0100",
+   "id": "q-gen-verb-0112",
    "track": "general",
    "section": "verbal"
   },
@@ -1614,7 +1806,7 @@
    ],
    "answer": 1,
    "explanation": "المستشفى مكان، والبقية أشخاص؛ «الممرض» مهنة صحية مثل الطبيب.",
-   "id": "q-gen-verb-0101",
+   "id": "q-gen-verb-0113",
    "track": "general",
    "section": "verbal"
   },
@@ -1630,7 +1822,7 @@
    ],
    "answer": 2,
    "explanation": "المتأني يتروى، والبقية تدل على السرعة؛ «العجول» أشد من السريع لا نقيضه.",
-   "id": "q-gen-verb-0102",
+   "id": "q-gen-verb-0114",
    "track": "general",
    "section": "verbal"
   },
@@ -1646,7 +1838,7 @@
    ],
    "answer": 2,
    "explanation": "الخوف انفعال سلبي، والبقية فضائل؛ «الشجاعة» قد ترتبط بالخوف لكنها ضبط له لا هو.",
-   "id": "q-gen-verb-0103",
+   "id": "q-gen-verb-0115",
    "track": "general",
    "section": "verbal"
   },
@@ -1662,7 +1854,7 @@
    ],
    "answer": 3,
    "explanation": "المكتب أثاث، والبقية مواد كتابة؛ «الورق» مادة أيضاً.",
-   "id": "q-gen-verb-0104",
+   "id": "q-gen-verb-0116",
    "track": "general",
    "section": "verbal"
   },
@@ -1678,7 +1870,7 @@
    ],
    "answer": 0,
    "explanation": "الشمس جرم، والبقية ظواهر جوية؛ «الثلج» ظاهرة جوية أيضاً.",
-   "id": "q-gen-verb-0105",
+   "id": "q-gen-verb-0117",
    "track": "general",
    "section": "verbal"
   },
@@ -1694,7 +1886,7 @@
    ],
    "answer": 0,
    "explanation": "الخلاف نقيض الاتفاق، والبقية التزامات؛ «التعهد» قد يكون شفهياً لكنه التزام.",
-   "id": "q-gen-verb-0106",
+   "id": "q-gen-verb-0118",
    "track": "general",
    "section": "verbal"
   },
@@ -1710,7 +1902,7 @@
    ],
    "answer": 3,
    "explanation": "الغلاف مادة خارجية، والبقية أجزاء نصية أو تنظيمية؛ «الفهرس» تنظيم لا نص.",
-   "id": "q-gen-verb-0107",
+   "id": "q-gen-verb-0119",
    "track": "general",
    "section": "verbal"
   },
@@ -1726,7 +1918,135 @@
    ],
    "answer": 2,
    "explanation": "الساعة تقيس الزمن، والبقية أدوات تحديد مكان أو اتجاه؛ «التقويم» يقيس الزمن أيضاً.",
-   "id": "q-gen-verb-0108",
+   "id": "q-gen-verb-0120",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "مفك، مفتاح ربط، كماشة، مسمار",
+   "options": [
+    "مسمار",
+    "مفك",
+    "كماشة",
+    "مفتاح ربط"
+   ],
+   "answer": 0,
+   "explanation": "المسمار قطعة تُثبَّت، والبقية أدوات؛ «الكماشة» أداة قبض لا تثبيت.",
+   "id": "q-gen-verb-0121",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "خبز، أرز، لحم، ماء",
+   "options": [
+    "ماء",
+    "خبز",
+    "أرز",
+    "لحم"
+   ],
+   "answer": 0,
+   "explanation": "الماء شراب، والبقية أطعمة تُؤكل؛ «الأرز» طعام أساسي أيضاً.",
+   "id": "q-gen-verb-0122",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "طبيب، صيدلي، ممرض، صيدلية",
+   "options": [
+    "طبيب",
+    "ممرض",
+    "صيدلي",
+    "صيدلية"
+   ],
+   "answer": 3,
+   "explanation": "الصيدلية مكان، والبقية مهن صحية؛ «الصيدلي» مهنة داخل الصيدلية.",
+   "id": "q-gen-verb-0123",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "غني، ثري، ميسور، معدم",
+   "options": [
+    "ثري",
+    "غني",
+    "ميسور",
+    "معدم"
+   ],
+   "answer": 3,
+   "explanation": "المعدم فقير، والبقية تدل على سعة المال؛ «ميسور» أقل من غني لكنه في الاتجاه نفسه.",
+   "id": "q-gen-verb-0124",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "ينظر، يرى، يشاهد، يسمع",
+   "options": [
+    "يسمع",
+    "يرى",
+    "يشاهد",
+    "ينظر"
+   ],
+   "answer": 0,
+   "explanation": "السمع حاسة أخرى، والبقية أفعال بصرية؛ «يشاهد» فعل بصري مركب.",
+   "id": "q-gen-verb-0125",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "قصة، حكاية، رواية، قصيدة",
+   "options": [
+    "قصيدة",
+    "قصة",
+    "حكاية",
+    "رواية"
+   ],
+   "answer": 0,
+   "explanation": "القصيدة شعر، والبقية نثر سردي؛ «الرواية» أطول من القصة لكنها سرد.",
+   "id": "q-gen-verb-0126",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "دراجة، سيارة، شاحنة، حاسوب",
+   "options": [
+    "دراجة",
+    "حاسوب",
+    "شاحنة",
+    "سيارة"
+   ],
+   "answer": 1,
+   "explanation": "الحاسوب جهاز، والبقية مركبات؛ «الدراجة» مركبة بلا محرك لكنها مركبة.",
+   "id": "q-gen-verb-0127",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "odd_one_out",
+   "difficulty": 1,
+   "prompt": "شتاء، خريف، ربيع، عطلة",
+   "options": [
+    "ربيع",
+    "خريف",
+    "عطلة",
+    "شتاء"
+   ],
+   "answer": 2,
+   "explanation": "العطلة وقت راحة، والبقية فصول؛ «الخريف» فصل أيضاً.",
+   "id": "q-gen-verb-0128",
    "track": "general",
    "section": "verbal"
   },
@@ -1742,7 +2062,7 @@
    ],
    "answer": 3,
    "explanation": "إتقان العمل هو سبب نيل الثقة، أما الإهمال والترك فلا ينتجان ثقة.",
-   "id": "q-gen-verb-0109",
+   "id": "q-gen-verb-0129",
    "track": "general",
    "section": "verbal"
   },
@@ -1758,7 +2078,7 @@
    ],
    "answer": 1,
    "explanation": "السياق يربط العلم بزيادة التواضع، وهو المعنى الشائع في هذا التركيب.",
-   "id": "q-gen-verb-0110",
+   "id": "q-gen-verb-0130",
    "track": "general",
    "section": "verbal"
   },
@@ -1774,7 +2094,7 @@
    ],
    "answer": 0,
    "explanation": "عدم الاستسلام سببُه الثقة، والخوف والتردد يدفعان إلى التوقف.",
-   "id": "q-gen-verb-0111",
+   "id": "q-gen-verb-0131",
    "track": "general",
    "section": "verbal"
   },
@@ -1790,7 +2110,7 @@
    ],
    "answer": 2,
    "explanation": "الزلة موقف واحد لا يمثل الإنسان، وهو ما يقتضيه النهي عن الحكم السريع.",
-   "id": "q-gen-verb-0112",
+   "id": "q-gen-verb-0132",
    "track": "general",
    "section": "verbal"
   },
@@ -1806,7 +2126,7 @@
    ],
    "answer": 1,
    "explanation": "المعنى المطلوب تحفيز التفكير، و«يدفع» هي التي تؤدي هذا المعنى.",
-   "id": "q-gen-verb-0113",
+   "id": "q-gen-verb-0133",
    "track": "general",
    "section": "verbal"
   },
@@ -1822,7 +2142,7 @@
    ],
    "answer": 1,
    "explanation": "كثرة الأمطار سبب لزيادة الزراعة، أما قلتها وانقطاعها فيعاكسان المعنى.",
-   "id": "q-gen-verb-0114",
+   "id": "q-gen-verb-0134",
    "track": "general",
    "section": "verbal"
   },
@@ -1838,7 +2158,7 @@
    ],
    "answer": 0,
    "explanation": "استثمار الوقت يوصل إلى الهدف، وإضاعته تمنع الوصول.",
-   "id": "q-gen-verb-0115",
+   "id": "q-gen-verb-0135",
    "track": "general",
    "section": "verbal"
   },
@@ -1854,7 +2174,7 @@
    ],
    "answer": 0,
    "explanation": "وصف الصمت بالعمق والشمول هو ما يجعله يخيّم حتى تُسمع الأنفاس.",
-   "id": "q-gen-verb-0116",
+   "id": "q-gen-verb-0136",
    "track": "general",
    "section": "verbal"
   },
@@ -1870,7 +2190,7 @@
    ],
    "answer": 2,
    "explanation": "الماء أساس الحياة، وهذا ما يؤكده الشطر الثاني من الجملة.",
-   "id": "q-gen-verb-0117",
+   "id": "q-gen-verb-0137",
    "track": "general",
    "section": "verbal"
   },
@@ -1886,7 +2206,7 @@
    ],
    "answer": 2,
    "explanation": "التعليل «تُجمع من مصادر عدة» يحدد أن المقصود هو المصدر الواحد.",
-   "id": "q-gen-verb-0118",
+   "id": "q-gen-verb-0138",
    "track": "general",
    "section": "verbal"
   },
@@ -1902,7 +2222,7 @@
    ],
    "answer": 1,
    "explanation": "الاحترام المتبادل هو الشرط الذي تعقبه الجملة، وبقية الخيارات تناقضه.",
-   "id": "q-gen-verb-0119",
+   "id": "q-gen-verb-0139",
    "track": "general",
    "section": "verbal"
   },
@@ -1918,7 +2238,7 @@
    ],
    "answer": 0,
    "explanation": "الاجتهاد يقتضي المراجعة المستمرة، والتأجيل والنسيان ضده.",
-   "id": "q-gen-verb-0120",
+   "id": "q-gen-verb-0140",
    "track": "general",
    "section": "verbal"
   },
@@ -1934,7 +2254,7 @@
    ],
    "answer": 1,
    "explanation": "المقابلة بين النتيجة والمدة تعني أن المعيار هو النتيجة.",
-   "id": "q-gen-verb-0121",
+   "id": "q-gen-verb-0141",
    "track": "general",
    "section": "verbal"
   },
@@ -1950,7 +2270,7 @@
    ],
    "answer": 1,
    "explanation": "التردد يمنع الآخرين من مساندتك لعدم وضوح موقفك.",
-   "id": "q-gen-verb-0122",
+   "id": "q-gen-verb-0142",
    "track": "general",
    "section": "verbal"
   },
@@ -1966,7 +2286,7 @@
    ],
    "answer": 2,
    "explanation": "التخطيط يسهّل الوصول، أي يمهّد الطريق.",
-   "id": "q-gen-verb-0123",
+   "id": "q-gen-verb-0143",
    "track": "general",
    "section": "verbal"
   },
@@ -1982,7 +2302,7 @@
    ],
    "answer": 2,
    "explanation": "المعنى المطلوب زيادة المفردات، وهو ما تفيده «تُثري».",
-   "id": "q-gen-verb-0124",
+   "id": "q-gen-verb-0144",
    "track": "general",
    "section": "verbal"
   },
@@ -1998,7 +2318,7 @@
    ],
    "answer": 1,
    "explanation": "السلامة من الأذى نتيجة تجنّبه، أما التسبب فيه فيناقض المعنى.",
-   "id": "q-gen-verb-0125",
+   "id": "q-gen-verb-0145",
    "track": "general",
    "section": "verbal"
   },
@@ -2014,7 +2334,7 @@
    ],
    "answer": 0,
    "explanation": "الخروج إلى الحدائق يقتضي جوّاً مناسباً، وهو الاعتدال.",
-   "id": "q-gen-verb-0126",
+   "id": "q-gen-verb-0146",
    "track": "general",
    "section": "verbal"
   },
@@ -2030,7 +2350,7 @@
    ],
    "answer": 0,
    "explanation": "المعنى أن الدعوى تحتاج دليلاً لتُقبل، فالفعل المناسب هو «تُقبل».",
-   "id": "q-gen-verb-0127",
+   "id": "q-gen-verb-0147",
    "track": "general",
    "section": "verbal"
   },
@@ -2046,7 +2366,7 @@
    ],
    "answer": 1,
    "explanation": "«لكن» تدل على أن الفشل لا يغلق الطريق بل يفتحه للتجربة التالية.",
-   "id": "q-gen-verb-0128",
+   "id": "q-gen-verb-0148",
    "track": "general",
    "section": "verbal"
   },
@@ -2062,7 +2382,7 @@
    ],
    "answer": 3,
    "explanation": "البقاء في المكان نتيجة عدم استغلال الفرصة، أي إضاعتها.",
-   "id": "q-gen-verb-0129",
+   "id": "q-gen-verb-0149",
    "track": "general",
    "section": "verbal"
   },
@@ -2078,7 +2398,7 @@
    ],
    "answer": 2,
    "explanation": "زيادة الثقة تأتي من النجاح في الاختبار، أي اجتيازه.",
-   "id": "q-gen-verb-0130",
+   "id": "q-gen-verb-0150",
    "track": "general",
    "section": "verbal"
   },
@@ -2094,7 +2414,7 @@
    ],
    "answer": 3,
    "explanation": "الصدق سبب لبناء الثقة، وبقية الأفعال تعاكس المعنى.",
-   "id": "q-gen-verb-0131",
+   "id": "q-gen-verb-0151",
    "track": "general",
    "section": "verbal"
   },
@@ -2110,7 +2430,7 @@
    ],
    "answer": 1,
    "explanation": "الحاجة إلى الترميم نتيجة التآكل لا الازدهار.",
-   "id": "q-gen-verb-0132",
+   "id": "q-gen-verb-0152",
    "track": "general",
    "section": "verbal"
   },
@@ -2126,7 +2446,7 @@
    ],
    "answer": 1,
    "explanation": "الرضا بالجهل يمنع التعلم، أما التخلص منه فهو طريقه.",
-   "id": "q-gen-verb-0133",
+   "id": "q-gen-verb-0153",
    "track": "general",
    "section": "verbal"
   },
@@ -2142,7 +2462,7 @@
    ],
    "answer": 3,
    "explanation": "الأولوية في القيادة للرأي السديد، وهو الحكمة.",
-   "id": "q-gen-verb-0134",
+   "id": "q-gen-verb-0154",
    "track": "general",
    "section": "verbal"
   },
@@ -2158,7 +2478,7 @@
    ],
    "answer": 2,
    "explanation": "«اعتاد» هي التي تجعل الشاق محبوباً؛ «تخلى» و«رفض» تناقضان وجود اللذة في الإنجاز.",
-   "id": "q-gen-verb-0135",
+   "id": "q-gen-verb-0155",
    "track": "general",
    "section": "verbal"
   },
@@ -2174,7 +2494,7 @@
    ],
    "answer": 1,
    "explanation": "السياق يدعو إلى البدء الفوري بدل انتظار التحسن؛ «تسوء» تجعل الانتظار بلا معنى.",
-   "id": "q-gen-verb-0136",
+   "id": "q-gen-verb-0156",
    "track": "general",
    "section": "verbal"
   },
@@ -2190,7 +2510,7 @@
    ],
    "answer": 0,
    "explanation": "من يعرف ترتيب أولوياته يستثمر ضيق الوقت فيزيد إنجازه؛ «قلّ» تخالف هذا المعنى.",
-   "id": "q-gen-verb-0137",
+   "id": "q-gen-verb-0157",
    "track": "general",
    "section": "verbal"
   },
@@ -2206,7 +2526,7 @@
    ],
    "answer": 1,
    "explanation": "الحكم على الفكرة يحتاج فهماً أولاً؛ «رفض» قبل الفهم هو الخطأ الذي تحذر منه الجملة.",
-   "id": "q-gen-verb-0138",
+   "id": "q-gen-verb-0158",
    "track": "general",
    "section": "verbal"
   },
@@ -2222,7 +2542,7 @@
    ],
    "answer": 1,
    "explanation": "«إيفاء» يبني الثقة لا يهدمها؛ المطلوب فعل يهدم، وهو نقض الوعود.",
-   "id": "q-gen-verb-0139",
+   "id": "q-gen-verb-0159",
    "track": "general",
    "section": "verbal"
   },
@@ -2238,7 +2558,7 @@
    ],
    "answer": 0,
    "explanation": "عدم الحاجة إلى شرح نتيجة الوضوح؛ «طويلاً» لا يمنع الحاجة إلى شرح.",
-   "id": "q-gen-verb-0140",
+   "id": "q-gen-verb-0160",
    "track": "general",
    "section": "verbal"
   },
@@ -2254,7 +2574,7 @@
    ],
    "answer": 1,
    "explanation": "«أضاع» هي التي تفسر عدم وجودها غداً؛ «أجّل» قريب لكنه لا يعني خسارتها نهائياً.",
-   "id": "q-gen-verb-0141",
+   "id": "q-gen-verb-0161",
    "track": "general",
    "section": "verbal"
   },
@@ -2270,7 +2590,7 @@
    ],
    "answer": 2,
    "explanation": "المقارنة بين الصبر والعجلة تقتضي أن الصبر أفضل، أي يعطي نتائج أفضل؛ «يمنع» يقلب المعنى.",
-   "id": "q-gen-verb-0142",
+   "id": "q-gen-verb-0162",
    "track": "general",
    "section": "verbal"
   },
@@ -2286,7 +2606,7 @@
    ],
    "answer": 2,
    "explanation": "«لكن» تدل على مفاجأة، والمفاجأة تكون في أمر غير متوقع؛ «مستعداً» لا يعبر عن المفاجأة.",
-   "id": "q-gen-verb-0143",
+   "id": "q-gen-verb-0163",
    "track": "general",
    "section": "verbal"
   },
@@ -2302,7 +2622,7 @@
    ],
    "answer": 3,
    "explanation": "سبب إعادة القراءة هو وجود جديد؛ «الطول» لا يبرر القراءة الثانية.",
-   "id": "q-gen-verb-0144",
+   "id": "q-gen-verb-0164",
    "track": "general",
    "section": "verbal"
   },
@@ -2318,7 +2638,7 @@
    ],
    "answer": 2,
    "explanation": "المشابهة بين جمع الطعام وعدم الأكل تقابل تعلّم العلم وعدم العمل؛ «ترك» يناقض المقارنة.",
-   "id": "q-gen-verb-0145",
+   "id": "q-gen-verb-0165",
    "track": "general",
    "section": "verbal"
   },
@@ -2334,7 +2654,7 @@
    ],
    "answer": 1,
    "explanation": "الصمت يُفضّل عندما يكون الكلام مؤذياً؛ «قصيراً» أو «واضحاً» لا يبرر الصمت.",
-   "id": "q-gen-verb-0146",
+   "id": "q-gen-verb-0166",
    "track": "general",
    "section": "verbal"
   },
@@ -2350,7 +2670,7 @@
    ],
    "answer": 1,
    "explanation": "المعنى أن النية وحدها لا تكفي، أي لا يُكتفى بها؛ «يُمنع» قوي جداً ويحرف المعنى.",
-   "id": "q-gen-verb-0147",
+   "id": "q-gen-verb-0167",
    "track": "general",
    "section": "verbal"
   },
@@ -2366,7 +2686,7 @@
    ],
    "answer": 1,
    "explanation": "الدرس المستفاد هو مراجعة الخطة؛ «إلغاء» ينهي المشروع بدل تحسينه.",
-   "id": "q-gen-verb-0148",
+   "id": "q-gen-verb-0168",
    "track": "general",
    "section": "verbal"
   },
@@ -2382,7 +2702,7 @@
    ],
    "answer": 2,
    "explanation": "وصف الماء غير الجاري بأنه راكد يقتضي فعل «يبقى»؛ «يتبخر» نتيجة مختلفة لا وصف للحال.",
-   "id": "q-gen-verb-0149",
+   "id": "q-gen-verb-0169",
    "track": "general",
    "section": "verbal"
   },
@@ -2398,7 +2718,7 @@
    ],
    "answer": 3,
    "explanation": "الاكتفاء بالنجاح سبب التوقف عن التعلم؛ «حرص» عكس ذلك.",
-   "id": "q-gen-verb-0150",
+   "id": "q-gen-verb-0170",
    "track": "general",
    "section": "verbal"
   },
@@ -2414,7 +2734,7 @@
    ],
    "answer": 0,
    "explanation": "الحكم بالاستحالة يحتاج تجربة الطرق؛ «تتخيل» لا تكفي للحكم.",
-   "id": "q-gen-verb-0151",
+   "id": "q-gen-verb-0171",
    "track": "general",
    "section": "verbal"
   },
@@ -2430,7 +2750,7 @@
    ],
    "answer": 2,
    "explanation": "الملاحظة الشائعة أن كثرة الكلام عن القيم تقابلها قلة الأفعال؛ «تكثر» تعني التطابق وهي عكس المقصود.",
-   "id": "q-gen-verb-0152",
+   "id": "q-gen-verb-0172",
    "track": "general",
    "section": "verbal"
   },
@@ -2446,7 +2766,7 @@
    ],
    "answer": 0,
    "explanation": "الازدحام هو ما يجعل الطريق الأقصر أبطأ؛ «واسعاً» يسرّع لا يبطئ.",
-   "id": "q-gen-verb-0153",
+   "id": "q-gen-verb-0173",
    "track": "general",
    "section": "verbal"
   },
@@ -2462,7 +2782,7 @@
    ],
    "answer": 2,
    "explanation": "رفض النقد بلا تمييز يمنع التحسن؛ «قبل» نقيض المقصود.",
-   "id": "q-gen-verb-0154",
+   "id": "q-gen-verb-0174",
    "track": "general",
    "section": "verbal"
   },
@@ -2478,7 +2798,7 @@
    ],
    "answer": 3,
    "explanation": "القدرة على الاعتراف شرط الإصلاح؛ «خاف» تفسر التوقف لا قطع الطريق.",
-   "id": "q-gen-verb-0155",
+   "id": "q-gen-verb-0175",
    "track": "general",
    "section": "verbal"
   },
@@ -2494,7 +2814,7 @@
    ],
    "answer": 3,
    "explanation": "الوفاء هو ما يبني الثقة؛ «يؤجل» قريب لكنه لا ينفي الوفاء لاحقاً.",
-   "id": "q-gen-verb-0156",
+   "id": "q-gen-verb-0176",
    "track": "general",
    "section": "verbal"
   },
@@ -2510,7 +2830,7 @@
    ],
    "answer": 0,
    "explanation": "المقابلة بين الصوت والدليل تجعل المطلوب «تُقاس»؛ «تُرفض» لا يدخل في المقارنة.",
-   "id": "q-gen-verb-0157",
+   "id": "q-gen-verb-0177",
    "track": "general",
    "section": "verbal"
   },
@@ -2526,7 +2846,7 @@
    ],
    "answer": 2,
    "explanation": "التعمق يوسّع الفهم للصلات لا يضيقه؛ «ضاق» تخالف المعنى المقصود.",
-   "id": "q-gen-verb-0158",
+   "id": "q-gen-verb-0178",
    "track": "general",
    "section": "verbal"
   },
@@ -2542,7 +2862,7 @@
    ],
    "answer": 0,
    "explanation": "التطور الطبيعي للقرار بعد التنفيذ أن يصبح واضحاً وبديهياً؛ «أصعب» تناقض الاتجاه.",
-   "id": "q-gen-verb-0159",
+   "id": "q-gen-verb-0179",
    "track": "general",
    "section": "verbal"
   },
@@ -2558,7 +2878,7 @@
    ],
    "answer": 0,
    "explanation": "المحاسبة تكون على النتائج لا النوايا؛ «كلمات» جزء من الأفعال لا بديل عنها.",
-   "id": "q-gen-verb-0160",
+   "id": "q-gen-verb-0180",
    "track": "general",
    "section": "verbal"
   },
@@ -2574,7 +2894,7 @@
    ],
    "answer": 2,
    "explanation": "احترام الوقت هو أساس الأمانة المهنية؛ «تسجيل» إجراء إداري لا قيمة أخلاقية.",
-   "id": "q-gen-verb-0161",
+   "id": "q-gen-verb-0181",
    "track": "general",
    "section": "verbal"
   },
@@ -2590,7 +2910,167 @@
    ],
    "answer": 2,
    "explanation": "الحياء من السؤال يظهر الجهل؛ «أحسن» نقيض المقصود.",
-   "id": "q-gen-verb-0162",
+   "id": "q-gen-verb-0182",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "من ___ على التفاصيل أضاع الصورة الكبيرة.",
+   "options": [
+    "ركز",
+    "تجاهل",
+    "نسي",
+    "ترك"
+   ],
+   "answer": 0,
+   "explanation": "التركيز المفرط على التفاصيل هو ما يُضيع الصورة الكبيرة؛ «تجاهل» يخالف المقصود.",
+   "id": "q-gen-verb-0183",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "لا ___ العمل بالنية وحدها، بل بما ينتج عنه.",
+   "options": [
+    "يُقاس",
+    "يُبدأ",
+    "يُكتب",
+    "يُقال"
+   ],
+   "answer": 0,
+   "explanation": "المعنى أن القياس يكون بالنتيجة لا بالنية؛ «يُبدأ» لا يخدم المقارنة.",
+   "id": "q-gen-verb-0184",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "كانت الفكرة بسيطة لكنها ___ في تنفيذها.",
+   "options": [
+    "واضحة",
+    "معقدة",
+    "سهلة",
+    "قصيرة"
+   ],
+   "answer": 1,
+   "explanation": "«لكن» تدل على استدراك، فالتنفيذ يخالف بساطة الفكرة، أي كان معقداً.",
+   "id": "q-gen-verb-0185",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "الاستماع الجيد ___ نصف الحل.",
+   "options": [
+    "يُعيق",
+    "يمنع",
+    "يُلغي",
+    "يمثل"
+   ],
+   "answer": 3,
+   "explanation": "الاستماع يكشف المشكلة فيساوي نصف الحل؛ «يُعيق» يقلب المعنى.",
+   "id": "q-gen-verb-0186",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "كلما زاد عدد الأطراف في الاتفاق ___ الوصول إلى صيغة مشتركة.",
+   "options": [
+    "صعب",
+    "توقف",
+    "سهل",
+    "انتهى"
+   ],
+   "answer": 0,
+   "explanation": "تعدد الأطراف يعقّد الاتفاق لا يسهّله؛ «سهل» تخالف المنطق.",
+   "id": "q-gen-verb-0187",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "من ___ الأخطاء الصغيرة تجنب الوقوع في الكبيرة.",
+   "options": [
+    "نسي",
+    "كرر",
+    "تعلم من",
+    "تجاهل"
+   ],
+   "answer": 2,
+   "explanation": "التعلم من الصغيرة يمنع الكبيرة؛ «تجاهل» يزيد احتمال تكرارها.",
+   "id": "q-gen-verb-0188",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "لا يُصلح الفشل ___ بل بمراجعة أسبابه.",
+   "options": [
+    "الصمت",
+    "الانتظار",
+    "اللوم",
+    "النسيان"
+   ],
+   "answer": 2,
+   "explanation": "المقابلة بين اللوم ومراجعة الأسباب تحدد المطلوب؛ «النسيان» لا يصلح شيئاً لكنه لا يقابل المراجعة.",
+   "id": "q-gen-verb-0189",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "الطريق الذي يسلكه الجميع ليس دائماً ___ طريق.",
+   "options": [
+    "أفضل",
+    "أصعب",
+    "أقصر",
+    "أجمل"
+   ],
+   "answer": 0,
+   "explanation": "المعنى أن الشعبية لا تعني الأفضلية؛ «أقصر» خاصية قياس لا حكم قيمة.",
+   "id": "q-gen-verb-0190",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "من ___ نصيحة صادقة فقد فرصة مجانية للتقدم.",
+   "options": [
+    "رفض",
+    "سمع",
+    "طلب",
+    "قبل"
+   ],
+   "answer": 0,
+   "explanation": "رفض النصيحة يضيع الفرصة؛ «طلب» نقيض المقصود.",
+   "id": "q-gen-verb-0191",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 2,
+   "prompt": "القراءة السريعة تناسب الأخبار ولا تناسب ___.",
+   "options": [
+    "الصور",
+    "الملخصات",
+    "التحليل",
+    "العناوين"
+   ],
+   "answer": 2,
+   "explanation": "المقابلة بين الأخبار والتحليل تقتضي أن التحليل يحتاج تمهلاً؛ «الملخصات» ليست نشاط قراءة عميقاً.",
+   "id": "q-gen-verb-0192",
    "track": "general",
    "section": "verbal"
   },
@@ -2606,7 +3086,7 @@
    ],
    "answer": 3,
    "explanation": "تسلسل الجملة تحسّن ثم عودة إلى العمل، فلا يستقيم أن تدهورت صحته فجأة.",
-   "id": "q-gen-verb-0163",
+   "id": "q-gen-verb-0193",
    "track": "general",
    "section": "verbal"
   },
@@ -2622,7 +3102,7 @@
    ],
    "answer": 1,
    "explanation": "الفرح وتوقع النتائج الجيدة يتناقضان مع الحصول على درجات منخفضة.",
-   "id": "q-gen-verb-0164",
+   "id": "q-gen-verb-0194",
    "track": "general",
    "section": "verbal"
   },
@@ -2638,7 +3118,7 @@
    ],
    "answer": 3,
    "explanation": "جو بارد ومعاطف ثقيلة لا يتفقان مع النوم بملابس صيفية.",
-   "id": "q-gen-verb-0165",
+   "id": "q-gen-verb-0195",
    "track": "general",
    "section": "verbal"
   },
@@ -2654,7 +3134,7 @@
    ],
    "answer": 1,
    "explanation": "قطار لم يتوقف وسار بسرعة منتظمة لا يتأخر عن موعده بهذا القدر.",
-   "id": "q-gen-verb-0166",
+   "id": "q-gen-verb-0196",
    "track": "general",
    "section": "verbal"
   },
@@ -2670,7 +3150,7 @@
    ],
    "answer": 2,
    "explanation": "التدريب والثقة ينتجان الاطمئنان لا الخوف من الماء.",
-   "id": "q-gen-verb-0167",
+   "id": "q-gen-verb-0197",
    "track": "general",
    "section": "verbal"
   },
@@ -2686,7 +3166,7 @@
    ],
    "answer": 1,
    "explanation": "كتاب مفيد قرأه مرتين لا يستقيم مع عدم الاستفادة منه.",
-   "id": "q-gen-verb-0168",
+   "id": "q-gen-verb-0198",
    "track": "general",
    "section": "verbal"
   },
@@ -2702,7 +3182,7 @@
    ],
    "answer": 2,
    "explanation": "إشعال النار في مبنى بعد إخمادها وإخراج السكان فعل لا يتفق مع سياق عمل الإطفاء.",
-   "id": "q-gen-verb-0169",
+   "id": "q-gen-verb-0199",
    "track": "general",
    "section": "verbal"
   },
@@ -2718,7 +3198,7 @@
    ],
    "answer": 3,
    "explanation": "كلمة «إلا» تحصر البيع في الخضراوات، فلا يصح بعدها بيع اللحم.",
-   "id": "q-gen-verb-0170",
+   "id": "q-gen-verb-0200",
    "track": "general",
    "section": "verbal"
   },
@@ -2734,7 +3214,7 @@
    ],
    "answer": 2,
    "explanation": "الجو الصحا هو أفضل ما يُشترط للرحلة الجبلية، فلا يصلح سبباً لإلغائها.",
-   "id": "q-gen-verb-0171",
+   "id": "q-gen-verb-0201",
    "track": "general",
    "section": "verbal"
   },
@@ -2750,7 +3230,7 @@
    ],
    "answer": 0,
    "explanation": "من كتب ملخصاً لكل فصل لا يمكن أن يوصف بأنه لم يفتح الكتاب.",
-   "id": "q-gen-verb-0172",
+   "id": "q-gen-verb-0202",
    "track": "general",
    "section": "verbal"
   },
@@ -2766,7 +3246,7 @@
    ],
    "answer": 0,
    "explanation": "ارتفاع المبيعات والزوار يناقض الإغلاق بسبب خسارة كبيرة.",
-   "id": "q-gen-verb-0173",
+   "id": "q-gen-verb-0203",
    "track": "general",
    "section": "verbal"
   },
@@ -2782,7 +3262,7 @@
    ],
    "answer": 0,
    "explanation": "الانتظام واللياقة والنوم المبكر تناقض الإصابة بإرهاق شديد بهذه السرعة.",
-   "id": "q-gen-verb-0174",
+   "id": "q-gen-verb-0204",
    "track": "general",
    "section": "verbal"
   },
@@ -2798,7 +3278,7 @@
    ],
    "answer": 1,
    "explanation": "منع الاستعارة يهدم هدف تحسين القراءة الذي جاءت المكتبة والمسابقات لخدمته.",
-   "id": "q-gen-verb-0175",
+   "id": "q-gen-verb-0205",
    "track": "general",
    "section": "verbal"
   },
@@ -2814,7 +3294,7 @@
    ],
    "answer": 3,
    "explanation": "النجاح سبب للاستمرار لا للسحب من السوق.",
-   "id": "q-gen-verb-0176",
+   "id": "q-gen-verb-0206",
    "track": "general",
    "section": "verbal"
   },
@@ -2830,7 +3310,7 @@
    ],
    "answer": 0,
    "explanation": "ترك الأرض بلا ريّ يناقض كل ما سبقه من عناية.",
-   "id": "q-gen-verb-0177",
+   "id": "q-gen-verb-0207",
    "track": "general",
    "section": "verbal"
   },
@@ -2846,7 +3326,7 @@
    ],
    "answer": 3,
    "explanation": "تأجيل النشر عشر سنوات يناقض نصحه بالاستفادة من كل دقيقة.",
-   "id": "q-gen-verb-0178",
+   "id": "q-gen-verb-0208",
    "track": "general",
    "section": "verbal"
   },
@@ -2862,7 +3342,7 @@
    ],
    "answer": 2,
    "explanation": "الإقلاع بلا إجراء احتياطي يناقض التدريب والفحص الذي سبقه.",
-   "id": "q-gen-verb-0179",
+   "id": "q-gen-verb-0209",
    "track": "general",
    "section": "verbal"
   },
@@ -2878,7 +3358,7 @@
    ],
    "answer": 1,
    "explanation": "الإقبال الكبير سبب للاستمرار لا للإغلاق في اليوم المعلن.",
-   "id": "q-gen-verb-0180",
+   "id": "q-gen-verb-0210",
    "track": "general",
    "section": "verbal"
   },
@@ -2894,7 +3374,7 @@
    ],
    "answer": 2,
    "explanation": "طلب تفسير التأخير المتكرر يناقض الحضور المبكر والالتزام.",
-   "id": "q-gen-verb-0181",
+   "id": "q-gen-verb-0211",
    "track": "general",
    "section": "verbal"
   },
@@ -2910,7 +3390,7 @@
    ],
    "answer": 0,
    "explanation": "الاعتراف بمحدودية الدراسة يناقض ادعاء القطعية في كل الحالات.",
-   "id": "q-gen-verb-0182",
+   "id": "q-gen-verb-0212",
    "track": "general",
    "section": "verbal"
   },
@@ -2926,7 +3406,7 @@
    ],
    "answer": 0,
    "explanation": "جهوزية كل شيء سبب للمضي لا للإلغاء.",
-   "id": "q-gen-verb-0183",
+   "id": "q-gen-verb-0213",
    "track": "general",
    "section": "verbal"
   },
@@ -2942,7 +3422,103 @@
    ],
    "answer": 0,
    "explanation": "المعدل العالي والتوصيات تناقض عدم استيفاء الشروط الأكاديمية.",
-   "id": "q-gen-verb-0184",
+   "id": "q-gen-verb-0214",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "راجع الفريق الخطة قبل الإطلاق، واختبر كل الأجزاء، ووثّق النتائج، ثم أطلق النسخة بلا أي اختبار نهائي.",
+   "options": [
+    "راجع",
+    "وثّق",
+    "بلا أي",
+    "اختبر"
+   ],
+   "answer": 2,
+   "explanation": "الإطلاق بلا اختبار نهائي يناقض ما سبقه من مراجعة واختبار وتوثيق.",
+   "id": "q-gen-verb-0215",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "اشترى الرجل سيارة اقتصادية لتوفير الوقود، وقارن استهلاكها بالسيارات الأخرى، ثم اختار الأكثر استهلاكاً للوقود.",
+   "options": [
+    "الأكثر",
+    "قارن",
+    "اقتصادية",
+    "توفير"
+   ],
+   "answer": 0,
+   "explanation": "اختيار الأكثر استهلاكاً يناقض هدف توفير الوقود والمقارنة التي أجراها.",
+   "id": "q-gen-verb-0216",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "حفظ الطالب القاعدة، وطبقها في تمارين كثيرة، وصحح أخطاءه، ثم أخطأ في سؤال مشابه لأن القاعدة لم تكن واضحة له.",
+   "options": [
+    "صحح",
+    "طبقها",
+    "حفظ",
+    "لم تكن"
+   ],
+   "answer": 3,
+   "explanation": "من طبق القاعدة وصحح أخطاءه لا يوصف بأنها لم تكن واضحة له.",
+   "id": "q-gen-verb-0217",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "التزم المتجر بالمواعيد، وسلّم الطلبات في وقتها، واعتذر عن أي تأخير، ثم اشتكى العملاء من تأخير دائم غير مبرر.",
+   "options": [
+    "المواعيد",
+    "وقتها",
+    "دائم",
+    "اعتذر"
+   ],
+   "answer": 2,
+   "explanation": "شكوى العملاء من تأخير دائم تناقض الالتزام بالمواعيد وتسليم الطلبات في وقتها.",
+   "id": "q-gen-verb-0218",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "حافظ الفريق على نظافة الموقع، ورتب الأدوات، ووضع لافتات السلامة، ثم ترك المواد الخطرة مكشوفة في الممر.",
+   "options": [
+    "رتب",
+    "مكشوفة",
+    "نظافة",
+    "السلامة"
+   ],
+   "answer": 1,
+   "explanation": "ترك المواد الخطرة مكشوفة يناقض لافتات السلامة وترتيب الموقع.",
+   "id": "q-gen-verb-0219",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "وعدت الشركة بإصلاح العطل خلال يوم، وحددت موعداً للفني، وأبلغت العميل، ثم أغلقت الطلب دون إصلاح.",
+   "options": [
+    "أبلغت",
+    "موعداً",
+    "أغلقت",
+    "بإصلاح"
+   ],
+   "answer": 2,
+   "explanation": "إغلاق الطلب دون إصلاح يناقض الوعد وتحديد موعد الفني.",
+   "id": "q-gen-verb-0220",
    "track": "general",
    "section": "verbal"
   },
@@ -2959,7 +3535,7 @@
    ],
    "answer": 1,
    "explanation": "النص يقرر في بدايته أن الوقت أثمن ما يملكه الإنسان، ثم يشرح أن الفرق في طريقة استثماره.",
-   "id": "q-gen-verb-0185",
+   "id": "q-gen-verb-0221",
    "track": "general",
    "section": "verbal"
   },
@@ -2976,7 +3552,7 @@
    ],
    "answer": 3,
    "explanation": "النص ينص على أن الفرق «ليس في عدد الساعات المتاحة، بل في طريقة استثمارها».",
-   "id": "q-gen-verb-0186",
+   "id": "q-gen-verb-0222",
    "track": "general",
    "section": "verbal"
   },
@@ -2993,7 +3569,7 @@
    ],
    "answer": 3,
    "explanation": "النص يذكر أنه «يحاسب نفسه في نهاية اليوم على ما أنجزه».",
-   "id": "q-gen-verb-0187",
+   "id": "q-gen-verb-0223",
    "track": "general",
    "section": "verbal"
   },
@@ -3010,7 +3586,7 @@
    ],
    "answer": 3,
    "explanation": "الوعاء ما تُوضع فيه الأشياء، وقد استُعير هنا للوقت الذي يحتوي الأعمال.",
-   "id": "q-gen-verb-0188",
+   "id": "q-gen-verb-0224",
    "track": "general",
    "section": "verbal"
   },
@@ -3027,7 +3603,7 @@
    ],
    "answer": 1,
    "explanation": "النص ينقل عن المختصين أنها «مفيدة في إعطاء صورة عامة» لكنها «لا تُغني عن التشخيص الطبي».",
-   "id": "q-gen-verb-0189",
+   "id": "q-gen-verb-0225",
    "track": "general",
    "section": "verbal"
   },
@@ -3044,7 +3620,7 @@
    ],
    "answer": 3,
    "explanation": "النص يذكر أن الدراسة «تقيس موجات الدماغ وتنفس المريض وحركة عينيه».",
-   "id": "q-gen-verb-0190",
+   "id": "q-gen-verb-0226",
    "track": "general",
    "section": "verbal"
   },
@@ -3061,7 +3637,7 @@
    ],
    "answer": 3,
    "explanation": "النص يحذر من أن الاعتماد على التطبيق وحده قد يدفع إلى «القلق من أرق لا يعانون منه».",
-   "id": "q-gen-verb-0191",
+   "id": "q-gen-verb-0227",
    "track": "general",
    "section": "verbal"
   },
@@ -3078,7 +3654,7 @@
    ],
    "answer": 0,
    "explanation": "«أغنى عن الشيء» أي كفى وعوّض، والنص ينفي أن تعوّض التطبيقات التشخيص الطبي.",
-   "id": "q-gen-verb-0192",
+   "id": "q-gen-verb-0228",
    "track": "general",
    "section": "verbal"
   },
@@ -3095,7 +3671,7 @@
    ],
    "answer": 2,
    "explanation": "النص يقرر صراحة أن المشاريع «لا تُقاس بعدد الأشجار المزروعة بل بعددها بعد ثلاث سنوات».",
-   "id": "q-gen-verb-0193",
+   "id": "q-gen-verb-0229",
    "track": "general",
    "section": "verbal"
   },
@@ -3112,7 +3688,7 @@
    ],
    "answer": 2,
    "explanation": "النص يصف شجرة تُغرس في مكان ضيق ثم تموت ويُحسب زرعها إنجازاً في التقرير.",
-   "id": "q-gen-verb-0194",
+   "id": "q-gen-verb-0230",
    "track": "general",
    "section": "verbal"
   },
@@ -3129,7 +3705,7 @@
    ],
    "answer": 2,
    "explanation": "النص يذكر ربط عقود الصيانة ببقاء الأشجار حية، واختيار أنواع تتحمل الملوحة بدل السريعة النمو.",
-   "id": "q-gen-verb-0195",
+   "id": "q-gen-verb-0231",
    "track": "general",
    "section": "verbal"
   },
@@ -3146,7 +3722,75 @@
    ],
    "answer": 3,
    "explanation": "الجملة الأخيرة تنص على أن التشجير الناجح «التزام طويل بمكان ونوع وسقاية» لا حملة موسمية.",
-   "id": "q-gen-verb-0196",
+   "id": "q-gen-verb-0232",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "reading",
+   "difficulty": 3,
+   "prompt": "على ماذا يعتمد نجاح المتاجر الصغيرة بحسب النص؟",
+   "passage": "يعتمد نجاح المتاجر الصغيرة في الأحياء على الولاء أكثر من اعتماده على الإعلان. فالعميل الذي يجد ما يحتاجه قريباً ويعرف صاحب المتجر بالاسم يعود بلا إعلان، بينما الإعلان يجلب زائراً واحداً لا يضمن عودته. وتشير تجارب متاجر عدة إلى أن أبسط ما يبني الولاء هو ثبات الجودة والمواعيد، لا الخصومات الكبيرة التي تعلّم العميل أن ينتظر التخفيض. أما من يغيّر الأسعار كل أسبوع فيخسر الثقة أسرع مما يكسب الزائر.",
+   "options": [
+    "الخصومات الكبيرة",
+    "الموقع البعيد",
+    "الإعلان وحده",
+    "الولاء أكثر من الإعلان"
+   ],
+   "answer": 3,
+   "explanation": "الجملة الأولى تنص على أن النجاح يعتمد على الولاء أكثر من الإعلان.",
+   "id": "q-gen-verb-0233",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "reading",
+   "difficulty": 3,
+   "prompt": "ما أبسط ما يبني الولاء كما يذكر النص؟",
+   "passage": "يعتمد نجاح المتاجر الصغيرة في الأحياء على الولاء أكثر من اعتماده على الإعلان. فالعميل الذي يجد ما يحتاجه قريباً ويعرف صاحب المتجر بالاسم يعود بلا إعلان، بينما الإعلان يجلب زائراً واحداً لا يضمن عودته. وتشير تجارب متاجر عدة إلى أن أبسط ما يبني الولاء هو ثبات الجودة والمواعيد، لا الخصومات الكبيرة التي تعلّم العميل أن ينتظر التخفيض. أما من يغيّر الأسعار كل أسبوع فيخسر الثقة أسرع مما يكسب الزائر.",
+   "options": [
+    "الإعلانات المدفوعة",
+    "الخصومات المتكررة",
+    "تغيير الأسعار",
+    "ثبات الجودة والمواعيد"
+   ],
+   "answer": 3,
+   "explanation": "النص يقول إن أبسط ما يبني الولاء هو ثبات الجودة والمواعيد.",
+   "id": "q-gen-verb-0234",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "reading",
+   "difficulty": 3,
+   "prompt": "ما أثر الخصومات الكبيرة بحسب النص؟",
+   "passage": "يعتمد نجاح المتاجر الصغيرة في الأحياء على الولاء أكثر من اعتماده على الإعلان. فالعميل الذي يجد ما يحتاجه قريباً ويعرف صاحب المتجر بالاسم يعود بلا إعلان، بينما الإعلان يجلب زائراً واحداً لا يضمن عودته. وتشير تجارب متاجر عدة إلى أن أبسط ما يبني الولاء هو ثبات الجودة والمواعيد، لا الخصومات الكبيرة التي تعلّم العميل أن ينتظر التخفيض. أما من يغيّر الأسعار كل أسبوع فيخسر الثقة أسرع مما يكسب الزائر.",
+   "options": [
+    "تعلّم العميل انتظار التخفيض",
+    "ترفع الجودة",
+    "تبني ولاء دائماً",
+    "تقصّر المواعيد"
+   ],
+   "answer": 0,
+   "explanation": "النص يذكر أنها «تعلّم العميل أن ينتظر التخفيض».",
+   "id": "q-gen-verb-0235",
+   "track": "general",
+   "section": "verbal"
+  },
+  {
+   "type": "reading",
+   "difficulty": 3,
+   "prompt": "ماذا يحدث لمن يغيّر الأسعار كل أسبوع؟",
+   "passage": "يعتمد نجاح المتاجر الصغيرة في الأحياء على الولاء أكثر من اعتماده على الإعلان. فالعميل الذي يجد ما يحتاجه قريباً ويعرف صاحب المتجر بالاسم يعود بلا إعلان، بينما الإعلان يجلب زائراً واحداً لا يضمن عودته. وتشير تجارب متاجر عدة إلى أن أبسط ما يبني الولاء هو ثبات الجودة والمواعيد، لا الخصومات الكبيرة التي تعلّم العميل أن ينتظر التخفيض. أما من يغيّر الأسعار كل أسبوع فيخسر الثقة أسرع مما يكسب الزائر.",
+   "options": [
+    "يخسر الثقة أسرع مما يكسب الزائر",
+    "يثبّت الجودة",
+    "يكسب ثقة أكبر",
+    "يزيد الولاء"
+   ],
+   "answer": 0,
+   "explanation": "الجملة الأخيرة تنص على أنه يخسر الثقة أسرع مما يكسب الزائر.",
+   "id": "q-gen-verb-0236",
    "track": "general",
    "section": "verbal"
   }
