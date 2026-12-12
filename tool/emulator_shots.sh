@@ -20,20 +20,40 @@ same() {
   [ "$(md5sum "$out/$1.png" | cut -d' ' -f1)" = "$(md5sum "$out/$2.png" | cut -d' ' -f1)" ]
 }
 
-# Tap once, and if the screen did not change, tap again before giving up.
+# A real tap, then a same-point press if the emulator drops the first one; a
+# few screens (the bottom tabs) ignore one gesture type and take the other.
+press() {
+  local x="$1" y="$2" mode="$3"
+  case "$mode" in
+    tap) adb shell input tap "$x" "$y" || true ;;
+    hold) adb shell input swipe "$x" "$y" "$x" "$y" 120 || true ;;
+    up) adb shell input swipe "$x" "$((y - 45))" "$x" "$((y - 45))" 120 || true ;;
+  esac
+}
+
+# Tap until the screen changes; if it never does, fail the run with the device's
+# own view dump attached so the next fix is based on evidence, not guesswork.
 advance() {
-  local prev="$1" next="$2" y="${3:-$bottom}" attempt
-  for attempt in 1 2 3; do
-    adb shell input swipe "$cx" "$y" "$cx" "$y" 120 || true
+  local prev="$1" next="$2" y="${3:-$bottom}" x="${4:-$cx}" attempt mode
+  for attempt in 1 2 3 4; do
+    case $attempt in
+      1|4) mode=tap ;;
+      2) mode=hold ;;
+      3) mode=up ;;
+    esac
+    press "$x" "$y" "$mode"
     sleep 3
     adb exec-out screencap -p > "$out/$next.png" || true
     if ! same "$prev" "$next"; then
-      echo "advanced to $next (attempt $attempt)"
+      echo "advanced to $next (attempt $attempt, $mode)"
       return 0
     fi
-    echo "no change for $next, attempt $attempt"
+    echo "no change for $next, attempt $attempt ($mode)"
   done
-  echo "FAILED: $next is identical to $prev after three taps - the app did not reach that screen"
+  echo "FAILED: $next is identical to $prev after four taps - the app did not reach that screen"
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+  adb shell cat /sdcard/ui.xml > "$out/ui-dump.xml" 2>/dev/null || true
+  adb shell dumpsys window 2>/dev/null | grep -E "mCurrentFocus|mFocusedApp" > "$out/focus.txt" || true
   exit 1
 }
 
