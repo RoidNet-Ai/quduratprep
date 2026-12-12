@@ -346,9 +346,15 @@ TEMPLATES = [
 ]
 
 
+# No single archetype may dominate the bank: the cap is enforced here and by
+# a test in test/data_test.dart, so the bank grows by archetypes, not numbers.
+ARCHETYPE_CAP = 24
+
+
 def quant_for(track, mult):
     out, seen = [], set()
     for fn, n in TEMPLATES:
+        n = min(n, ARCHETYPE_CAP)
         made, tries = 0, 0
         while made < int(n * mult) and tries < 500:
             tries += 1

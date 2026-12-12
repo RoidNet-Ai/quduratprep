@@ -66,16 +66,39 @@ class SessionBuilder {
     return list.take(count).toList();
   }
 
-  /// Five sections of 24, mixed verbal and quantitative, no repeats.
+  /// Five sections of 24, drawn round-robin across archetypes so no shape
+  /// repeats twice in a row and none dominates a section.
   List<List<Question>> mockSections() {
-    final verbal = _pool.where((q) => q.isVerbal).toList()..shuffle(_random);
-    final quant = _pool.where((q) => !q.isVerbal).toList()..shuffle(_random);
-    final total = 5 * 24;
-    final verbalTake = min(verbal.length, (total * 0.4).round());
-    final chosen = <Question>[
-      ...verbal.take(verbalTake),
-      ...quant.take(total - verbalTake),
-    ]..shuffle(_random);
+    const total = 5 * 24;
+    final byType = <String, List<Question>>{};
+    for (final q in _pool) {
+      byType.putIfAbsent(q.type, () => <Question>[]).add(q);
+    }
+    for (final list in byType.values) {
+      list.shuffle(_random);
+    }
+    final order = byType.keys.toList()..shuffle(_random);
+    final chosen = <Question>[];
+    var round = 0;
+    while (chosen.length < total) {
+      var added = false;
+      for (final type in order) {
+        final list = byType[type]!;
+        if (round < list.length) {
+          chosen.add(list[round]);
+          added = true;
+          if (chosen.length == total) break;
+        }
+      }
+      if (!added) break;
+      round++;
+    }
+    // Anything left over (a thin track) tops up from the pool without repeats.
+    if (chosen.length < total) {
+      final used = chosen.map((q) => q.id).toSet();
+      final rest = _pool.where((q) => !used.contains(q.id)).toList()..shuffle(_random);
+      chosen.addAll(rest.take(total - chosen.length));
+    }
 
     final sections = <List<Question>>[];
     for (var i = 0; i < 5; i++) {

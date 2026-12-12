@@ -53,6 +53,40 @@ void main() {
     expect(counts['graduates'], greaterThanOrEqualTo(120));
   });
 
+  test('no quantitative archetype exceeds the cap in any track', () async {
+    // Generated archetypes are capped so the bank grows by shapes, not by
+    // re-running one template with new numbers. Verbal items are written one
+    // by one, so they are held to a share of their own section instead.
+    const cap = 24;
+    for (final track in ['general', 'graduates']) {
+      final data = jsonDecode(await rootBundle.loadString('assets/questions/${track}_quant.json')) as Map<String, dynamic>;
+      final counts = <String, int>{};
+      for (final q in (data['items'] as List).cast<Map<String, dynamic>>()) {
+        final type = q['type'] as String;
+        counts[type] = (counts[type] ?? 0) + 1;
+      }
+      for (final entry in counts.entries) {
+        expect(entry.value, lessThanOrEqualTo(cap), reason: '${entry.key} in $track');
+      }
+    }
+  });
+
+  test('no verbal type dominates its section', () async {
+    for (final track in ['general', 'graduates']) {
+      final data = jsonDecode(await rootBundle.loadString('assets/questions/${track}_verbal.json')) as Map<String, dynamic>;
+      final items = (data['items'] as List).cast<Map<String, dynamic>>();
+      final counts = <String, int>{};
+      for (final q in items) {
+        final type = q['type'] as String;
+        counts[type] = (counts[type] ?? 0) + 1;
+      }
+      expect(counts.length, greaterThanOrEqualTo(5), reason: 'verbal formats in $track');
+      for (final entry in counts.entries) {
+        expect(entry.value / items.length, lessThanOrEqualTo(0.35), reason: '${entry.key} share in $track');
+      }
+    }
+  });
+
   test('both sections exist in both tracks', () async {
     for (final track in ['general', 'graduates']) {
       for (final section in ['verbal', 'quant']) {
