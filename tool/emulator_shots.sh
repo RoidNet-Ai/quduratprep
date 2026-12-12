@@ -24,7 +24,7 @@ same() {
 advance() {
   local prev="$1" next="$2" y="${3:-$bottom}" attempt
   for attempt in 1 2 3; do
-    adb shell input tap "$cx" "$y" || true
+    adb shell input swipe "$cx" "$y" "$cx" "$y" 120 || true
     sleep 3
     adb exec-out screencap -p > "$out/$next.png" || true
     if ! same "$prev" "$next"; then
@@ -40,14 +40,19 @@ advance() {
 # Taps answer options until one visibly responds.
 select_option() {
   local ref="$1" y
-  for y in 731 780 830 880 930 980; do
-    adb shell input tap "$cx" "$y" || true
+  for y in 769 830 890 950 1010 1070; do
+    adb shell input swipe "$cx" "$y" "$cx" "$y" 120 || true
     sleep 2
+    adb exec-out screencap -p > "$out/tmp-option.png" || true
+    sleep 1
     adb exec-out screencap -p > "$out/08b-option-selected.png" || true
-    if ! same "$ref" 08b-option-selected; then
+    # A real selection changes the screen and then holds still; a transition
+    # frame changes and keeps changing, so both checks are required.
+    if ! same "$ref" tmp-option && same tmp-option 08b-option-selected; then
       echo "option selected at y=$y"
       return 0
     fi
+    echo "no stable change at y=$y"
   done
   echo "FAILED: no answer option responded to a tap"
   exit 1
@@ -96,7 +101,9 @@ advance 06-paywall 07-home
 
 # Practice: open the daily set, answer one question, read the explanation.
 advance 07-home 08-practice-question "$((H * 35 / 100))"
-select_option 08-practice-question
+sleep 2
+shot 08a-practice-settled
+select_option 08a-practice-settled
 advance 08b-option-selected 09-practice-feedback
 
 # Leave the practice session: it is a full-screen route, so back, not a tab.
