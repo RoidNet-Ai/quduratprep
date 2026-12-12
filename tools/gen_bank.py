@@ -351,6 +351,113 @@ TEMPLATES = [
 ARCHETYPE_CAP = 24
 
 
+def t_successive_pct(r):
+    p1 = r.choice([10, 20, 25, 50])
+    p2 = r.choice([10, 20, 25, 50])
+    base = r.randrange(100, 900, 100)
+    first = base * (100 - p1) // 100
+    ans = first * (100 - p2) // 100
+    if first * 100 != base * (100 - p1) or ans * 100 != first * (100 - p2):
+        return None
+    wrongs = [base * (100 - p1 - p2) // 100, base - ans, ans + base // 10]
+    return ("خُفض سعر سلعة %d%% ثم خُفض السعر الجديد %d%% مرة أخرى. إذا كان السعر الأصلي %d ريالاً، فما السعر النهائي؟" % (p1, p2, base),
+            ans, wrongs,
+            "بعد التخفيض الأول: %d × (100 − %d)/100 = %d، وبعد الثاني: %d × (100 − %d)/100 = %d. النسبتان لا تُجمعان." % (base, p1, first, first, p2, ans), 3)
+
+
+def t_mixture(r):
+    a, b = r.choice([(2, 3), (1, 4), (3, 2), (2, 5), (1, 3)])
+    total = (a + b) * r.randrange(4, 20)
+    part = total * a // (a + b)
+    if part * (a + b) != total * a:
+        return None
+    ans = part
+    wrongs = [total - part, total // a if a else part + 1, part + (a + b)]
+    return ("خليط مكوّن من مادتين بنسبة %d : %d، وكتلته الكلية %d غراماً. ما كتلة المادة الأولى؟" % (a, b, total), ans, wrongs,
+            "مجموع الأجزاء = %d + %d = %d، وقيمة الجزء = %d ÷ %d = %d، فكتلة الأولى = %d × %d = %d." % (a, b, a + b, total, a + b, total // (a + b), a, total // (a + b), ans), 2)
+
+
+def t_avg_speed(r):
+    v1, v2 = r.choice([(40, 60), (30, 60), (20, 40), (50, 70), (60, 90), (10, 30), (45, 55), (80, 120)])
+    ans = 2 * v1 * v2 // (v1 + v2)
+    if ans * (v1 + v2) != 2 * v1 * v2:
+        return None
+    wrongs = [(v1 + v2) // 2, v2 - v1, ans + 10]
+    return ("قطع سائق مسافة الذهاب بسرعة %d كم/ساعة، ومسافة العودة نفسها بسرعة %d كم/ساعة. ما متوسط سرعته للرحلة كاملة؟" % (v1, v2),
+            ans, wrongs,
+            "متوسط السرعة لمسافتين متساويتين = 2 × %d × %d ÷ (%d + %d) = %d كم/ساعة، وليس متوسط السرعتين." % (v1, v2, v1, v2, ans), 3)
+
+
+def t_clock_angle(r):
+    h = r.choice([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+    ans = min(abs(30 * h - 0), 360 - abs(30 * h - 0))
+    wrongs = [30 * h if 30 * h != ans else ans + 30, abs(60 - 30 * h) or ans + 15, ans + 45]
+    return ("في الساعة %d:00 تماماً، ما قياس الزاوية الصغرى بين عقربي الساعات والدقائق؟" % h, "%d°" % ans,
+            ["%d°" % w for w in wrongs],
+            "عقرب الساعات يتحرك 30° لكل ساعة، فموضعه عند %d:00 هو %d°، وعقرب الدقائق على 12 أي 0°، والزاوية الصغرى %d°." % (h, 30 * h, ans), 2)
+
+
+def t_alt_series(r):
+    a = r.randrange(2, 12)
+    add = r.choice([3, 4, 5, 6])
+    mult = r.choice([2, 3])
+    seq = [a]
+    for i in range(4):
+        seq.append(seq[-1] + add if i % 2 == 0 else seq[-1] * mult)
+    ans = seq[-1] + add
+    wrongs = [seq[-1] * mult, ans + add, seq[-1] - add]
+    shown = "، ".join(str(x) for x in seq)
+    return ("ما العدد التالي في المتتابعة: %s، ...؟" % shown, ans, wrongs,
+            "النمط متبادل: +%d ثم ×%d. بعد %d تأتي خطوة الجمع، فيكون التالي %d + %d = %d." % (add, mult, seq[-1], seq[-1], add, ans), 3)
+
+
+def t_venn(r):
+    total = r.choice([40, 50, 60, 80, 100])
+    both = r.randrange(5, 15)
+    only_a = r.randrange(8, 20)
+    only_b = r.randrange(6, 18)
+    neither = total - (both + only_a + only_b)
+    if neither < 0:
+        return None
+    ans = neither
+    wrongs = [both, only_a + only_b, total - both]
+    return ("في صف عدد طلابه %d، يفضل %d منهم كرة القدم و%d كرة السلة، و%d يفضلان اللعبتين معاً. كم طالباً لا يفضل أي منهما؟" % (total, only_a + both, only_b + both, both),
+            ans, wrongs,
+            "عدد من يفضل لعبة واحدة على الأقل = %d + %d − %d = %d، فلا يفضل أي منهما %d − %d = %d." % (only_a + both, only_b + both, both, only_a + only_b + both, total, only_a + only_b + both, ans), 3)
+
+
+def t_probability(r):
+    faces = r.choice([6, 8, 10, 12])
+    divisor = r.choice([2, 3, 4])
+    count = faces // divisor
+    from fractions import Fraction
+    ans = Fraction(count, faces)
+    txt = "%d/%d" % (ans.numerator, ans.denominator)
+    wrongs = ["%d/%d" % (1, faces), "%d/%d" % (count, faces - count) if faces - count else "%d/%d" % (count + 1, faces),
+              "%d/%d" % (faces, count)]
+    return ("يحتوي كيس على %d كرات مرقمة من 1 إلى %d. ما احتمال سحب كرة رقمها من مضاعفات %d؟" % (faces, faces, divisor),
+            txt, wrongs,
+            "مضاعفات %d من 1 إلى %d هي %d كرات، فالاحتمال = %d/%d = %s." % (divisor, faces, count, count, faces, txt), 3)
+
+
+def t_profit(r):
+    cost = r.choice([80, 100, 120, 150, 200, 240, 250, 400])
+    pct = r.choice([10, 20, 25, 50, 5, 40])
+    profit = cost * pct // 100
+    if profit * 100 != cost * pct:
+        return None
+    ans = cost + profit
+    wrongs = [profit, cost - profit, cost * pct // 100 + cost // 2]
+    return ("اشترى تاجر سلعة بـ%d ريالاً وباعها بربح %d%%. ما سعر البيع؟" % (cost, pct), ans, wrongs,
+            "الربح = %d × %d/100 = %d، وسعر البيع = %d + %d = %d." % (cost, pct, profit, cost, profit, ans), 2)
+
+
+TEMPLATES = TEMPLATES + [
+    (t_successive_pct, 22), (t_mixture, 22), (t_avg_speed, 22), (t_clock_angle, 14),
+    (t_alt_series, 22), (t_venn, 20), (t_probability, 18), (t_profit, 24),
+]
+
+
 def quant_for(track, mult):
     out, seen = [], set()
     for fn, n in TEMPLATES:
