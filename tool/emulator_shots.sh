@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+# Runs on the CI runner inside an Android emulator: installs the debug build,
+# walks the real app and captures screenshots from the device itself.
+set -uo pipefail
+
+pkg=com.roidnet.quduratprep
+out=build/emulator-shots
+mkdir -p "$out"
+
+shot() {
+  adb exec-out screencap -p > "$out/$1.png" || true
+  echo "captured $1"
+}
+
+tap() {
+  adb shell input tap "$1" "$2" || true
+  sleep "${3:-2}"
+}
+
+echo "waiting for device"
+adb wait-for-device
+adb shell settings put global window_animation_scale 0 || true
+adb shell settings put global transition_animation_scale 0 || true
+adb shell settings put global animator_duration_scale 0 || true
+
+size=$(adb shell wm size | tr -d '\r' | awk -F' ' '{print $3}')
+W=${size%x*}
+H=${size#*x}
+echo "screen ${W}x${H}"
+cx=$((W / 2))
+bottom=$((H - 90))
+tab=$((H - 60))
+
+echo "installing"
+adb install -r build/app/outputs/flutter-apk/app-debug.apk
+
+echo "launching"
+adb shell am start -W -n "$pkg/.MainActivity" || true
+sleep 14
+shot 01-intro-welcome
+
+# Intro: the primary button sits at the bottom of every step.
+tap "$cx" "$bottom" 3
+shot 02-intro-exam-shape
+tap "$cx" "$bottom" 3
+shot 03-intro-track
+tap "$cx" "$bottom" 3
+shot 04-intro-exam-date
+tap "$cx" "$bottom" 4
+shot 05-independence-note
+
+# Accept the note, then the subscription screen at the end of the intro.
+tap "$cx" "$bottom" 3
+shot 06-paywall
+tap "$cx" "$bottom" 4
+shot 07-home
+
+# Practice: one question, the answer check, and the explanation.
+tap "$cx" "$((H * 45 / 100))" 4
+shot 08-practice-question
+tap "$cx" "$((H * 45 / 100))" 2
+tap "$cx" "$((H * 78 / 100))" 3
+shot 09-practice-feedback
+
+# Error notebook tab (middle) and settings tab (left in RTL).
+tap "$((cx))" "$tab" 3
+shot 10-error-notebook
+tap "$((W / 6))" "$tab" 3
+shot 11-settings
+
+# A full mock: intro screen and the first real section question.
+tap "$((W * 5 / 6))" "$tab" 3
+tap "$cx" "$((H * 45 / 100))" 4
+shot 12-mock-intro
+tap "$cx" "$bottom" 5
+shot 13-mock-section-one
+
+ls -la "$out"

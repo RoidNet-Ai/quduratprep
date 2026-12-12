@@ -1,0 +1,4201 @@
+{
+ "track": "graduates",
+ "section": "quant",
+ "items": [
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 70% من 320؟",
+   "options": [
+    "154",
+    "96",
+    "294",
+    "224"
+   ],
+   "answer": 3,
+   "explanation": "70% من 320 = (70 ÷ 100) × 320 = 224.",
+   "id": "q-gra-quan-0001"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 75% من 920؟",
+   "options": [
+    "615",
+    "230",
+    "690",
+    "765"
+   ],
+   "answer": 2,
+   "explanation": "75% من 920 = (75 ÷ 100) × 920 = 690.",
+   "id": "q-gra-quan-0002"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 45% من 560؟",
+   "options": [
+    "297",
+    "252",
+    "308",
+    "207"
+   ],
+   "answer": 1,
+   "explanation": "45% من 560 = (45 ÷ 100) × 560 = 252.",
+   "id": "q-gra-quan-0003"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 15% من 360؟",
+   "options": [
+    "54",
+    "39",
+    "306",
+    "69"
+   ],
+   "answer": 0,
+   "explanation": "15% من 360 = (15 ÷ 100) × 360 = 54.",
+   "id": "q-gra-quan-0004"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 55% من 340؟",
+   "options": [
+    "187",
+    "132",
+    "242",
+    "153"
+   ],
+   "answer": 0,
+   "explanation": "55% من 340 = (55 ÷ 100) × 340 = 187.",
+   "id": "q-gra-quan-0005"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 35% من 540؟",
+   "options": [
+    "224",
+    "154",
+    "351",
+    "189"
+   ],
+   "answer": 3,
+   "explanation": "35% من 540 = (35 ÷ 100) × 540 = 189.",
+   "id": "q-gra-quan-0006"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 70% من 380؟",
+   "options": [
+    "336",
+    "114",
+    "266",
+    "196"
+   ],
+   "answer": 2,
+   "explanation": "70% من 380 = (70 ÷ 100) × 380 = 266.",
+   "id": "q-gra-quan-0007"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 80% من 580؟",
+   "options": [
+    "464",
+    "544",
+    "384",
+    "116"
+   ],
+   "answer": 0,
+   "explanation": "80% من 580 = (80 ÷ 100) × 580 = 464.",
+   "id": "q-gra-quan-0008"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 25% من 220؟",
+   "options": [
+    "165",
+    "30",
+    "55",
+    "80"
+   ],
+   "answer": 2,
+   "explanation": "25% من 220 = (25 ÷ 100) × 220 = 55.",
+   "id": "q-gra-quan-0009"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 65% من 800؟",
+   "options": [
+    "280",
+    "520",
+    "585",
+    "455"
+   ],
+   "answer": 1,
+   "explanation": "65% من 800 = (65 ÷ 100) × 800 = 520.",
+   "id": "q-gra-quan-0010"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 30% من 760؟",
+   "options": [
+    "532",
+    "258",
+    "198",
+    "228"
+   ],
+   "answer": 3,
+   "explanation": "30% من 760 = (30 ÷ 100) × 760 = 228.",
+   "id": "q-gra-quan-0011"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 55% من 580؟",
+   "options": [
+    "261",
+    "319",
+    "374",
+    "264"
+   ],
+   "answer": 1,
+   "explanation": "55% من 580 = (55 ÷ 100) × 580 = 319.",
+   "id": "q-gra-quan-0012"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 30% من 340؟",
+   "options": [
+    "132",
+    "102",
+    "72",
+    "238"
+   ],
+   "answer": 1,
+   "explanation": "30% من 340 = (30 ÷ 100) × 340 = 102.",
+   "id": "q-gra-quan-0013"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 65% من 320؟",
+   "options": [
+    "143",
+    "208",
+    "273",
+    "112"
+   ],
+   "answer": 1,
+   "explanation": "65% من 320 = (65 ÷ 100) × 320 = 208.",
+   "id": "q-gra-quan-0014"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 5% من 360؟",
+   "options": [
+    "23",
+    "13",
+    "342",
+    "18"
+   ],
+   "answer": 3,
+   "explanation": "5% من 360 = (5 ÷ 100) × 360 = 18.",
+   "id": "q-gra-quan-0015"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 3,
+   "prompt": "ما قيمة 25% من 400؟",
+   "options": [
+    "300",
+    "75",
+    "100",
+    "125"
+   ],
+   "answer": 2,
+   "explanation": "25% من 400 = (25 ÷ 100) × 400 = 100.",
+   "id": "q-gra-quan-0016"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 5% من 940؟",
+   "options": [
+    "47",
+    "52",
+    "893",
+    "42"
+   ],
+   "answer": 0,
+   "explanation": "5% من 940 = (5 ÷ 100) × 940 = 47.",
+   "id": "q-gra-quan-0017"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 50% من 500؟",
+   "options": [
+    "300",
+    "200",
+    "250",
+    "260"
+   ],
+   "answer": 2,
+   "explanation": "50% من 500 = (50 ÷ 100) × 500 = 250.",
+   "id": "q-gra-quan-0018"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 40% من عدد يساوي 222، فما العدد؟",
+   "options": [
+    "555",
+    "515",
+    "499",
+    "595"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (222 × 100) ÷ 40 = 555.",
+   "id": "q-gra-quan-0019"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 50% من عدد يساوي 235، فما العدد؟",
+   "options": [
+    "520",
+    "470",
+    "420",
+    "471"
+   ],
+   "answer": 1,
+   "explanation": "العدد = (235 × 100) ÷ 50 = 470.",
+   "id": "q-gra-quan-0020"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 20% من عدد يساوي 60، فما العدد؟",
+   "options": [
+    "300",
+    "210",
+    "320",
+    "280"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (60 × 100) ÷ 20 = 300.",
+   "id": "q-gra-quan-0021"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 60% من عدد يساوي 189، فما العدد؟",
+   "options": [
+    "315",
+    "375",
+    "255",
+    "346"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (189 × 100) ÷ 60 = 315.",
+   "id": "q-gra-quan-0022"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 75% من عدد يساوي 105، فما العدد؟",
+   "options": [
+    "140",
+    "65",
+    "215",
+    "175"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (105 × 100) ÷ 75 = 140.",
+   "id": "q-gra-quan-0023"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 30% من عدد يساوي 102، فما العدد؟",
+   "options": [
+    "340",
+    "310",
+    "370",
+    "272"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (102 × 100) ÷ 30 = 340.",
+   "id": "q-gra-quan-0024"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 80% من عدد يساوي 80، فما العدد؟",
+   "options": [
+    "100",
+    "20",
+    "180",
+    "130"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (80 × 100) ÷ 80 = 100.",
+   "id": "q-gra-quan-0025"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 50% من عدد يساوي 245، فما العدد؟",
+   "options": [
+    "540",
+    "490",
+    "440",
+    "491"
+   ],
+   "answer": 1,
+   "explanation": "العدد = (245 × 100) ÷ 50 = 490.",
+   "id": "q-gra-quan-0026"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 80% من عدد يساوي 472، فما العدد؟",
+   "options": [
+    "767",
+    "510",
+    "670",
+    "590"
+   ],
+   "answer": 3,
+   "explanation": "العدد = (472 × 100) ÷ 80 = 590.",
+   "id": "q-gra-quan-0027"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 20% من عدد يساوي 84، فما العدد؟",
+   "options": [
+    "294",
+    "400",
+    "440",
+    "420"
+   ],
+   "answer": 3,
+   "explanation": "العدد = (84 × 100) ÷ 20 = 420.",
+   "id": "q-gra-quan-0028"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 60% من عدد يساوي 246، فما العدد؟",
+   "options": [
+    "470",
+    "410",
+    "451",
+    "350"
+   ],
+   "answer": 1,
+   "explanation": "العدد = (246 × 100) ÷ 60 = 410.",
+   "id": "q-gra-quan-0029"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 40% من عدد يساوي 70، فما العدد؟",
+   "options": [
+    "215",
+    "135",
+    "175",
+    "157"
+   ],
+   "answer": 2,
+   "explanation": "العدد = (70 × 100) ÷ 40 = 175.",
+   "id": "q-gra-quan-0030"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 20% من عدد يساوي 91، فما العدد؟",
+   "options": [
+    "435",
+    "318",
+    "455",
+    "475"
+   ],
+   "answer": 2,
+   "explanation": "العدد = (91 × 100) ÷ 20 = 455.",
+   "id": "q-gra-quan-0031"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 80% من عدد يساوي 448، فما العدد؟",
+   "options": [
+    "640",
+    "728",
+    "560",
+    "480"
+   ],
+   "answer": 2,
+   "explanation": "العدد = (448 × 100) ÷ 80 = 560.",
+   "id": "q-gra-quan-0032"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "base_from_pct",
+   "difficulty": 3,
+   "prompt": "إذا كان 40% من عدد يساوي 218، فما العدد؟",
+   "options": [
+    "545",
+    "505",
+    "490",
+    "585"
+   ],
+   "answer": 0,
+   "explanation": "العدد = (218 × 100) ÷ 40 = 545.",
+   "id": "q-gra-quan-0033"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 430 ريالاً إلى 387 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "10%",
+    "5%",
+    "15%",
+    "90%"
+   ],
+   "answer": 0,
+   "explanation": "مقدار التغير = 43، والنسبة = (43 ÷ 430) × 100 = 10%.",
+   "id": "q-gra-quan-0034"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 410 ريالاً إلى 574 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "45%",
+    "60%",
+    "40%",
+    "35%"
+   ],
+   "answer": 2,
+   "explanation": "مقدار التغير = 164، والنسبة = (164 ÷ 410) × 100 = 40%.",
+   "id": "q-gra-quan-0035"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 100 ريالاً إلى 60 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "60%",
+    "40%",
+    "35%",
+    "45%"
+   ],
+   "answer": 1,
+   "explanation": "مقدار التغير = 40، والنسبة = (40 ÷ 100) × 100 = 40%.",
+   "id": "q-gra-quan-0036"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 230 ريالاً إلى 322 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "35%",
+    "45%",
+    "40%",
+    "60%"
+   ],
+   "answer": 2,
+   "explanation": "مقدار التغير = 92، والنسبة = (92 ÷ 230) × 100 = 40%.",
+   "id": "q-gra-quan-0037"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 420 ريالاً إلى 294 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "70%",
+    "35%",
+    "30%",
+    "25%"
+   ],
+   "answer": 2,
+   "explanation": "مقدار التغير = 126، والنسبة = (126 ÷ 420) × 100 = 30%.",
+   "id": "q-gra-quan-0038"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 230 ريالاً إلى 207 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "5%",
+    "15%",
+    "90%",
+    "10%"
+   ],
+   "answer": 3,
+   "explanation": "مقدار التغير = 23، والنسبة = (23 ÷ 230) × 100 = 10%.",
+   "id": "q-gra-quan-0039"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 180 ريالاً إلى 252 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "35%",
+    "60%",
+    "40%",
+    "45%"
+   ],
+   "answer": 2,
+   "explanation": "مقدار التغير = 72، والنسبة = (72 ÷ 180) × 100 = 40%.",
+   "id": "q-gra-quan-0040"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 70 ريالاً إلى 42 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "35%",
+    "45%",
+    "60%",
+    "40%"
+   ],
+   "answer": 3,
+   "explanation": "مقدار التغير = 28، والنسبة = (28 ÷ 70) × 100 = 40%.",
+   "id": "q-gra-quan-0041"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 80 ريالاً إلى 96 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "20%",
+    "15%",
+    "25%",
+    "80%"
+   ],
+   "answer": 0,
+   "explanation": "مقدار التغير = 16، والنسبة = (16 ÷ 80) × 100 = 20%.",
+   "id": "q-gra-quan-0042"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 120 ريالاً إلى 90 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "25%",
+    "20%",
+    "75%",
+    "30%"
+   ],
+   "answer": 0,
+   "explanation": "مقدار التغير = 30، والنسبة = (30 ÷ 120) × 100 = 25%.",
+   "id": "q-gra-quan-0043"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 400 ريالاً إلى 500 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "75%",
+    "30%",
+    "20%",
+    "25%"
+   ],
+   "answer": 3,
+   "explanation": "مقدار التغير = 100، والنسبة = (100 ÷ 400) × 100 = 25%.",
+   "id": "q-gra-quan-0044"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 140 ريالاً إلى 84 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "60%",
+    "35%",
+    "45%",
+    "40%"
+   ],
+   "answer": 3,
+   "explanation": "مقدار التغير = 56، والنسبة = (56 ÷ 140) × 100 = 40%.",
+   "id": "q-gra-quan-0045"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 350 ريالاً إلى 455 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "25%",
+    "30%",
+    "35%",
+    "70%"
+   ],
+   "answer": 1,
+   "explanation": "مقدار التغير = 105، والنسبة = (105 ÷ 350) × 100 = 30%.",
+   "id": "q-gra-quan-0046"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 380 ريالاً إلى 532 ريالاً. ما نسبة الزيادة؟",
+   "options": [
+    "60%",
+    "40%",
+    "35%",
+    "45%"
+   ],
+   "answer": 1,
+   "explanation": "مقدار التغير = 152، والنسبة = (152 ÷ 380) × 100 = 40%.",
+   "id": "q-gra-quan-0047"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "pct_change",
+   "difficulty": 3,
+   "prompt": "تغيّر سعر سلعة من 330 ريالاً إلى 231 ريالاً. ما نسبة الانخفاض؟",
+   "options": [
+    "70%",
+    "25%",
+    "35%",
+    "30%"
+   ],
+   "answer": 3,
+   "explanation": "مقدار التغير = 99، والنسبة = (99 ÷ 330) × 100 = 30%.",
+   "id": "q-gra-quan-0048"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 5 : 3، وعدد البنات 60. كم عدد الأولاد؟",
+   "options": [
+    "100",
+    "105",
+    "106",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 60 ÷ 3 = 20، وعدد الأولاد = 5 × 20 = 100.",
+   "id": "q-gra-quan-0049"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 3 : 7، وعدد البنات 154. كم عدد الأولاد؟",
+   "options": [
+    "66",
+    "69",
+    "70",
+    "77"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 154 ÷ 7 = 22، وعدد الأولاد = 3 × 22 = 66.",
+   "id": "q-gra-quan-0050"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 7 : 9، وعدد البنات 207. كم عدد الأولاد؟",
+   "options": [
+    "169",
+    "161",
+    "170",
+    "168"
+   ],
+   "answer": 1,
+   "explanation": "قيمة الجزء الواحد = 207 ÷ 9 = 23، وعدد الأولاد = 7 × 23 = 161.",
+   "id": "q-gra-quan-0051"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 3 : 7، وعدد البنات 91. كم عدد الأولاد؟",
+   "options": [
+    "43",
+    "42",
+    "39",
+    "46"
+   ],
+   "answer": 2,
+   "explanation": "قيمة الجزء الواحد = 91 ÷ 7 = 13، وعدد الأولاد = 3 × 13 = 39.",
+   "id": "q-gra-quan-0052"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 2 : 3، وعدد البنات 75. كم عدد الأولاد؟",
+   "options": [
+    "53",
+    "52",
+    "54",
+    "50"
+   ],
+   "answer": 3,
+   "explanation": "قيمة الجزء الواحد = 75 ÷ 3 = 25، وعدد الأولاد = 2 × 25 = 50.",
+   "id": "q-gra-quan-0053"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 2 : 5، وعدد البنات 65. كم عدد الأولاد؟",
+   "options": [
+    "28",
+    "31",
+    "26",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "قيمة الجزء الواحد = 65 ÷ 5 = 13، وعدد الأولاد = 2 × 13 = 26.",
+   "id": "q-gra-quan-0054"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 3 : 7، وعدد البنات 112. كم عدد الأولاد؟",
+   "options": [
+    "48",
+    "51",
+    "56",
+    "52"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 112 ÷ 7 = 16، وعدد الأولاد = 3 × 16 = 48.",
+   "id": "q-gra-quan-0055"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 3 : 5، وعدد البنات 40. كم عدد الأولاد؟",
+   "options": [
+    "24",
+    "27",
+    "28",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 40 ÷ 5 = 8، وعدد الأولاد = 3 × 8 = 24.",
+   "id": "q-gra-quan-0056"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 5 : 8، وعدد البنات 176. كم عدد الأولاد؟",
+   "options": [
+    "115",
+    "116",
+    "110",
+    "88"
+   ],
+   "answer": 2,
+   "explanation": "قيمة الجزء الواحد = 176 ÷ 8 = 22، وعدد الأولاد = 5 × 22 = 110.",
+   "id": "q-gra-quan-0057"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 4 : 5، وعدد البنات 40. كم عدد الأولاد؟",
+   "options": [
+    "32",
+    "37",
+    "20",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 40 ÷ 5 = 8، وعدد الأولاد = 4 × 8 = 32.",
+   "id": "q-gra-quan-0058"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 3 : 7، وعدد البنات 14. كم عدد الأولاد؟",
+   "options": [
+    "9",
+    "6",
+    "10",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "قيمة الجزء الواحد = 14 ÷ 7 = 2، وعدد الأولاد = 3 × 2 = 6.",
+   "id": "q-gra-quan-0059"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 2 : 5، وعدد البنات 50. كم عدد الأولاد؟",
+   "options": [
+    "20",
+    "22",
+    "25",
+    "23"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 50 ÷ 5 = 10، وعدد الأولاد = 2 × 10 = 20.",
+   "id": "q-gra-quan-0060"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 4 : 5، وعدد البنات 105. كم عدد الأولاد؟",
+   "options": [
+    "84",
+    "88",
+    "90",
+    "89"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 105 ÷ 5 = 21، وعدد الأولاد = 4 × 21 = 84.",
+   "id": "q-gra-quan-0061"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 5 : 7، وعدد البنات 147. كم عدد الأولاد؟",
+   "options": [
+    "105",
+    "110",
+    "111",
+    "112"
+   ],
+   "answer": 0,
+   "explanation": "قيمة الجزء الواحد = 147 ÷ 7 = 21، وعدد الأولاد = 5 × 21 = 105.",
+   "id": "q-gra-quan-0062"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "ratio",
+   "difficulty": 3,
+   "prompt": "نسبة عدد الأولاد إلى البنات في صف هي 5 : 8، وعدد البنات 144. كم عدد الأولاد؟",
+   "options": [
+    "96",
+    "95",
+    "90",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "قيمة الجزء الواحد = 144 ÷ 8 = 18، وعدد الأولاد = 5 × 18 = 90.",
+   "id": "q-gra-quan-0063"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 55. ما أكبر هذه الأعداد؟",
+   "options": [
+    "57",
+    "55",
+    "58",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "الأعداد هي 53 و54 و55 و56 و57، وأكبرها 57.",
+   "id": "q-gra-quan-0064"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 57. ما أكبر هذه الأعداد؟",
+   "options": [
+    "60",
+    "58",
+    "59",
+    "57"
+   ],
+   "answer": 2,
+   "explanation": "الأعداد هي 55 و56 و57 و58 و59، وأكبرها 59.",
+   "id": "q-gra-quan-0065"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 11. ما أكبر هذه الأعداد؟",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "الأعداد هي 9 و10 و11 و12 و13، وأكبرها 13.",
+   "id": "q-gra-quan-0066"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 41. ما أكبر هذه الأعداد؟",
+   "options": [
+    "42",
+    "41",
+    "43",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "الأعداد هي 39 و40 و41 و42 و43، وأكبرها 43.",
+   "id": "q-gra-quan-0067"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 15. ما أكبر هذه الأعداد؟",
+   "options": [
+    "18",
+    "17",
+    "16",
+    "15"
+   ],
+   "answer": 1,
+   "explanation": "الأعداد هي 13 و14 و15 و16 و17، وأكبرها 17.",
+   "id": "q-gra-quan-0068"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 67. ما أكبر هذه الأعداد؟",
+   "options": [
+    "68",
+    "70",
+    "67",
+    "69"
+   ],
+   "answer": 3,
+   "explanation": "الأعداد هي 65 و66 و67 و68 و69، وأكبرها 69.",
+   "id": "q-gra-quan-0069"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 46. ما أكبر هذه الأعداد؟",
+   "options": [
+    "46",
+    "48",
+    "49",
+    "47"
+   ],
+   "answer": 1,
+   "explanation": "الأعداد هي 44 و45 و46 و47 و48، وأكبرها 48.",
+   "id": "q-gra-quan-0070"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 51. ما أكبر هذه الأعداد؟",
+   "options": [
+    "52",
+    "51",
+    "54",
+    "53"
+   ],
+   "answer": 3,
+   "explanation": "الأعداد هي 49 و50 و51 و52 و53، وأكبرها 53.",
+   "id": "q-gra-quan-0071"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 28. ما أكبر هذه الأعداد؟",
+   "options": [
+    "28",
+    "31",
+    "29",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "الأعداد هي 26 و27 و28 و29 و30، وأكبرها 30.",
+   "id": "q-gra-quan-0072"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 78. ما أكبر هذه الأعداد؟",
+   "options": [
+    "81",
+    "80",
+    "79",
+    "78"
+   ],
+   "answer": 1,
+   "explanation": "الأعداد هي 76 و77 و78 و79 و80، وأكبرها 80.",
+   "id": "q-gra-quan-0073"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 35. ما أكبر هذه الأعداد؟",
+   "options": [
+    "35",
+    "38",
+    "36",
+    "37"
+   ],
+   "answer": 3,
+   "explanation": "الأعداد هي 33 و34 و35 و36 و37، وأكبرها 37.",
+   "id": "q-gra-quan-0074"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 20. ما أكبر هذه الأعداد؟",
+   "options": [
+    "21",
+    "20",
+    "22",
+    "23"
+   ],
+   "answer": 2,
+   "explanation": "الأعداد هي 18 و19 و20 و21 و22، وأكبرها 22.",
+   "id": "q-gra-quan-0075"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 39. ما أكبر هذه الأعداد؟",
+   "options": [
+    "42",
+    "41",
+    "39",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "الأعداد هي 37 و38 و39 و40 و41، وأكبرها 41.",
+   "id": "q-gra-quan-0076"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 53. ما أكبر هذه الأعداد؟",
+   "options": [
+    "54",
+    "53",
+    "56",
+    "55"
+   ],
+   "answer": 3,
+   "explanation": "الأعداد هي 51 و52 و53 و54 و55، وأكبرها 55.",
+   "id": "q-gra-quan-0077"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "avg_consecutive",
+   "difficulty": 3,
+   "prompt": "متوسط خمسة أعداد صحيحة متتالية هو 54. ما أكبر هذه الأعداد؟",
+   "options": [
+    "57",
+    "56",
+    "54",
+    "55"
+   ],
+   "answer": 1,
+   "explanation": "الأعداد هي 52 و53 و54 و55 و56، وأكبرها 56.",
+   "id": "q-gra-quan-0078"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 1000 كيلومتراً في 8 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "500",
+    "125",
+    "111",
+    "133"
+   ],
+   "answer": 1,
+   "explanation": "السرعة = المسافة ÷ الزمن = 1000 ÷ 8 = 125 كم/ساعة.",
+   "id": "q-gra-quan-0079"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 630 كيلومتراً في 6 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "105",
+    "90",
+    "111",
+    "315"
+   ],
+   "answer": 0,
+   "explanation": "السرعة = المسافة ÷ الزمن = 630 ÷ 6 = 105 كم/ساعة.",
+   "id": "q-gra-quan-0080"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 320 كيلومتراً في 4 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "84",
+    "64",
+    "160",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 320 ÷ 4 = 80 كم/ساعة.",
+   "id": "q-gra-quan-0081"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 960 كيلومتراً في 8 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "128",
+    "480",
+    "106",
+    "120"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 960 ÷ 8 = 120 كم/ساعة.",
+   "id": "q-gra-quan-0082"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 540 كيلومتراً في 4 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "108",
+    "139",
+    "270",
+    "135"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 540 ÷ 4 = 135 كم/ساعة.",
+   "id": "q-gra-quan-0083"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 90 كيلومتراً في 2 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "46",
+    "45",
+    "30",
+    "47"
+   ],
+   "answer": 1,
+   "explanation": "السرعة = المسافة ÷ الزمن = 90 ÷ 2 = 45 كم/ساعة.",
+   "id": "q-gra-quan-0084"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 220 كيلومتراً في 2 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "111",
+    "112",
+    "73",
+    "110"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 220 ÷ 2 = 110 كم/ساعة.",
+   "id": "q-gra-quan-0085"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 320 كيلومتراً في 8 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "160",
+    "35",
+    "40",
+    "48"
+   ],
+   "answer": 2,
+   "explanation": "السرعة = المسافة ÷ الزمن = 320 ÷ 8 = 40 كم/ساعة.",
+   "id": "q-gra-quan-0086"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 575 كيلومتراً في 5 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "287",
+    "120",
+    "95",
+    "115"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 575 ÷ 5 = 115 كم/ساعة.",
+   "id": "q-gra-quan-0087"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 525 كيلومتراً في 5 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "262",
+    "110",
+    "105",
+    "87"
+   ],
+   "answer": 2,
+   "explanation": "السرعة = المسافة ÷ الزمن = 525 ÷ 5 = 105 كم/ساعة.",
+   "id": "q-gra-quan-0088"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 400 كيلومتراً في 5 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "200",
+    "66",
+    "85",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 400 ÷ 5 = 80 كم/ساعة.",
+   "id": "q-gra-quan-0089"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 130 كيلومتراً في 2 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "65",
+    "66",
+    "67",
+    "43"
+   ],
+   "answer": 0,
+   "explanation": "السرعة = المسافة ÷ الزمن = 130 ÷ 2 = 65 كم/ساعة.",
+   "id": "q-gra-quan-0090"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 1125 كيلومتراً في 9 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "134",
+    "562",
+    "112",
+    "125"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 1125 ÷ 9 = 125 كم/ساعة.",
+   "id": "q-gra-quan-0091"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 540 كيلومتراً في 9 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "60",
+    "270",
+    "69",
+    "54"
+   ],
+   "answer": 0,
+   "explanation": "السرعة = المسافة ÷ الزمن = 540 ÷ 9 = 60 كم/ساعة.",
+   "id": "q-gra-quan-0092"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 210 كيلومتراً في 6 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "35",
+    "41",
+    "30",
+    "105"
+   ],
+   "answer": 0,
+   "explanation": "السرعة = المسافة ÷ الزمن = 210 ÷ 6 = 35 كم/ساعة.",
+   "id": "q-gra-quan-0093"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 440 كيلومتراً في 8 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "63",
+    "55",
+    "220",
+    "48"
+   ],
+   "answer": 1,
+   "explanation": "السرعة = المسافة ÷ الزمن = 440 ÷ 8 = 55 كم/ساعة.",
+   "id": "q-gra-quan-0094"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 770 كيلومتراً في 7 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "110",
+    "117",
+    "96",
+    "385"
+   ],
+   "answer": 0,
+   "explanation": "السرعة = المسافة ÷ الزمن = 770 ÷ 7 = 110 كم/ساعة.",
+   "id": "q-gra-quan-0095"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "speed",
+   "difficulty": 2,
+   "prompt": "قطع سائق مسافة 240 كيلومتراً في 3 ساعات. ما معدل سرعته بالكيلومتر في الساعة؟",
+   "options": [
+    "83",
+    "60",
+    "120",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "السرعة = المسافة ÷ الزمن = 240 ÷ 3 = 80 كم/ساعة.",
+   "id": "q-gra-quan-0096"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 90 ساعات، وينهيه عامل آخر في 60 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "36",
+    "37",
+    "35",
+    "150"
+   ],
+   "answer": 0,
+   "explanation": "في ساعة ينجز الأول 1/90 من العمل والثاني 1/60، ومجموعهما 1/36، فيحتاجان 36 ساعات.",
+   "id": "q-gra-quan-0097"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 24 ساعات، وينهيه عامل آخر في 8 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "6",
+    "5",
+    "32",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "في ساعة ينجز الأول 1/24 من العمل والثاني 1/8، ومجموعهما 1/6، فيحتاجان 6 ساعات.",
+   "id": "q-gra-quan-0098"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 100 ساعات، وينهيه عامل آخر في 25 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "125",
+    "19",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "في ساعة ينجز الأول 1/100 من العمل والثاني 1/25، ومجموعهما 1/20، فيحتاجان 20 ساعات.",
+   "id": "q-gra-quan-0099"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 24 ساعات، وينهيه عامل آخر في 12 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "8",
+    "9",
+    "36",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "في ساعة ينجز الأول 1/24 من العمل والثاني 1/12، ومجموعهما 1/8، فيحتاجان 8 ساعات.",
+   "id": "q-gra-quan-0100"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 40 ساعات، وينهيه عامل آخر في 40 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "19",
+    "80",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "في ساعة ينجز الأول 1/40 من العمل والثاني 1/40، ومجموعهما 1/20، فيحتاجان 20 ساعات.",
+   "id": "q-gra-quan-0101"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 120 ساعات، وينهيه عامل آخر في 80 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "49",
+    "48",
+    "47",
+    "200"
+   ],
+   "answer": 1,
+   "explanation": "في ساعة ينجز الأول 1/120 من العمل والثاني 1/80، ومجموعهما 1/48، فيحتاجان 48 ساعات.",
+   "id": "q-gra-quan-0102"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 45 ساعات، وينهيه عامل آخر في 30 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "75",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "explanation": "في ساعة ينجز الأول 1/45 من العمل والثاني 1/30، ومجموعهما 1/18، فيحتاجان 18 ساعات.",
+   "id": "q-gra-quan-0103"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 12 ساعات، وينهيه عامل آخر في 36 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "48"
+   ],
+   "answer": 1,
+   "explanation": "في ساعة ينجز الأول 1/12 من العمل والثاني 1/36، ومجموعهما 1/9، فيحتاجان 9 ساعات.",
+   "id": "q-gra-quan-0104"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 48 ساعات، وينهيه عامل آخر في 16 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "13",
+    "11",
+    "64",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "في ساعة ينجز الأول 1/48 من العمل والثاني 1/16، ومجموعهما 1/12، فيحتاجان 12 ساعات.",
+   "id": "q-gra-quan-0105"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "work",
+   "difficulty": 3,
+   "prompt": "ينهي عامل العمل في 20 ساعات، وينهيه عامل آخر في 60 ساعات. كم ساعة يحتاجان لإنجازه إذا عملا معاً؟",
+   "options": [
+    "15",
+    "80",
+    "14",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "في ساعة ينجز الأول 1/20 من العمل والثاني 1/60، ومجموعهما 1/15، فيحتاجان 15 ساعات.",
+   "id": "q-gra-quan-0106"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 7س + 16 = 37، فما قيمة س؟",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "7س = 37 − 16 = 21، إذن س = 21 ÷ 7 = 3.",
+   "id": "q-gra-quan-0107"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 8س + 29 = 69، فما قيمة س؟",
+   "options": [
+    "5",
+    "7",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "8س = 69 − 29 = 40، إذن س = 40 ÷ 8 = 5.",
+   "id": "q-gra-quan-0108"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 5س + 25 = 95، فما قيمة س؟",
+   "options": [
+    "11",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 2,
+   "explanation": "5س = 95 − 25 = 70، إذن س = 70 ÷ 5 = 14.",
+   "id": "q-gra-quan-0109"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 24 = 120، فما قيمة س؟",
+   "options": [
+    "10",
+    "8",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "12س = 120 − 24 = 96، إذن س = 96 ÷ 12 = 8.",
+   "id": "q-gra-quan-0110"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 16 = 52، فما قيمة س؟",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "12س = 52 − 16 = 36، إذن س = 36 ÷ 12 = 3.",
+   "id": "q-gra-quan-0111"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 3س + 19 = 46، فما قيمة س؟",
+   "options": [
+    "10",
+    "6",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "3س = 46 − 19 = 27، إذن س = 27 ÷ 3 = 9.",
+   "id": "q-gra-quan-0112"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 13 = 169، فما قيمة س؟",
+   "options": [
+    "12",
+    "13",
+    "15",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "12س = 169 − 13 = 156، إذن س = 156 ÷ 12 = 13.",
+   "id": "q-gra-quan-0113"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 11 = 83، فما قيمة س؟",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "12س = 83 − 11 = 72، إذن س = 72 ÷ 12 = 6.",
+   "id": "q-gra-quan-0114"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 3س + 14 = 53، فما قيمة س؟",
+   "options": [
+    "12",
+    "14",
+    "13",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "3س = 53 − 14 = 39، إذن س = 39 ÷ 3 = 13.",
+   "id": "q-gra-quan-0115"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 6 = 138، فما قيمة س؟",
+   "options": [
+    "13",
+    "12",
+    "11",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "12س = 138 − 6 = 132، إذن س = 132 ÷ 12 = 11.",
+   "id": "q-gra-quan-0116"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 4س + 28 = 40، فما قيمة س؟",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "4س = 40 − 28 = 12، إذن س = 12 ÷ 4 = 3.",
+   "id": "q-gra-quan-0117"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 11س + 22 = 77، فما قيمة س؟",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "11س = 77 − 22 = 55، إذن س = 55 ÷ 11 = 5.",
+   "id": "q-gra-quan-0118"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 5س + 18 = 38، فما قيمة س؟",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "5س = 38 − 18 = 20، إذن س = 20 ÷ 5 = 4.",
+   "id": "q-gra-quan-0119"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 12س + 23 = 191، فما قيمة س؟",
+   "options": [
+    "14",
+    "13",
+    "12",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "12س = 191 − 23 = 168، إذن س = 168 ÷ 12 = 14.",
+   "id": "q-gra-quan-0120"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 9س + 10 = 73، فما قيمة س؟",
+   "options": [
+    "9",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "9س = 73 − 10 = 63، إذن س = 63 ÷ 9 = 7.",
+   "id": "q-gra-quan-0121"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 2س + 19 = 49، فما قيمة س؟",
+   "options": [
+    "14",
+    "16",
+    "10",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "2س = 49 − 19 = 30، إذن س = 30 ÷ 2 = 15.",
+   "id": "q-gra-quan-0122"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 3س + 17 = 35، فما قيمة س؟",
+   "options": [
+    "7",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "3س = 35 − 17 = 18، إذن س = 18 ÷ 3 = 6.",
+   "id": "q-gra-quan-0123"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "linear",
+   "difficulty": 3,
+   "prompt": "إذا كان 2س + 18 = 22، فما قيمة س؟",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "2س = 22 − 18 = 4، إذن س = 4 ÷ 2 = 2.",
+   "id": "q-gra-quan-0124"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 26 سم وعرضه 25 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "676",
+    "51",
+    "102",
+    "650"
+   ],
+   "answer": 3,
+   "explanation": "المساحة = الطول × العرض = 26 × 25 = 650 سم².",
+   "id": "q-gra-quan-0125"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 10 سم وعرضه 23 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "230",
+    "240",
+    "33",
+    "66"
+   ],
+   "answer": 0,
+   "explanation": "المساحة = الطول × العرض = 10 × 23 = 230 سم².",
+   "id": "q-gra-quan-0126"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 17 سم وعرضه 17 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "34",
+    "289",
+    "68",
+    "306"
+   ],
+   "answer": 1,
+   "explanation": "المساحة = الطول × العرض = 17 × 17 = 289 سم².",
+   "id": "q-gra-quan-0127"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 22 سم وعرضه 7 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "29",
+    "58",
+    "176",
+    "154"
+   ],
+   "answer": 3,
+   "explanation": "المساحة = الطول × العرض = 22 × 7 = 154 سم².",
+   "id": "q-gra-quan-0128"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 20 سم وعرضه 19 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "39",
+    "400",
+    "380",
+    "78"
+   ],
+   "answer": 2,
+   "explanation": "المساحة = الطول × العرض = 20 × 19 = 380 سم².",
+   "id": "q-gra-quan-0129"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 8 سم وعرضه 24 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "32",
+    "200",
+    "64",
+    "192"
+   ],
+   "answer": 3,
+   "explanation": "المساحة = الطول × العرض = 8 × 24 = 192 سم².",
+   "id": "q-gra-quan-0130"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 7 سم وعرضه 6 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "42",
+    "49",
+    "13",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "المساحة = الطول × العرض = 7 × 6 = 42 سم².",
+   "id": "q-gra-quan-0131"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 6 سم وعرضه 6 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "42",
+    "12",
+    "36",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "المساحة = الطول × العرض = 6 × 6 = 36 سم².",
+   "id": "q-gra-quan-0132"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 11 سم وعرضه 19 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "220",
+    "30",
+    "209",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "المساحة = الطول × العرض = 11 × 19 = 209 سم².",
+   "id": "q-gra-quan-0133"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 15 سم وعرضه 24 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "39",
+    "78",
+    "375",
+    "360"
+   ],
+   "answer": 3,
+   "explanation": "المساحة = الطول × العرض = 15 × 24 = 360 سم².",
+   "id": "q-gra-quan-0134"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 8 سم وعرضه 25 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "200",
+    "208",
+    "33",
+    "66"
+   ],
+   "answer": 0,
+   "explanation": "المساحة = الطول × العرض = 8 × 25 = 200 سم².",
+   "id": "q-gra-quan-0135"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 12 سم وعرضه 4 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "32",
+    "48",
+    "60",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "المساحة = الطول × العرض = 12 × 4 = 48 سم².",
+   "id": "q-gra-quan-0136"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 15 سم وعرضه 6 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "105",
+    "42",
+    "90",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "المساحة = الطول × العرض = 15 × 6 = 90 سم².",
+   "id": "q-gra-quan-0137"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 14 سم وعرضه 17 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "62",
+    "31",
+    "252",
+    "238"
+   ],
+   "answer": 3,
+   "explanation": "المساحة = الطول × العرض = 14 × 17 = 238 سم².",
+   "id": "q-gra-quan-0138"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "rect",
+   "difficulty": 2,
+   "prompt": "مستطيل طوله 19 سم وعرضه 22 سم. ما مساحته بالسنتيمتر المربع؟",
+   "options": [
+    "41",
+    "418",
+    "82",
+    "437"
+   ],
+   "answer": 1,
+   "explanation": "المساحة = الطول × العرض = 19 × 22 = 418 سم².",
+   "id": "q-gra-quan-0139"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 60° و45°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "75°",
+    "120°",
+    "85°",
+    "15°"
+   ],
+   "answer": 0,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 60 − 45 = 75°.",
+   "id": "q-gra-quan-0140"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 55° و35°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "100°",
+    "80°",
+    "125°",
+    "90°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 55 − 35 = 90°.",
+   "id": "q-gra-quan-0141"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 45° و80°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "35°",
+    "65°",
+    "135°",
+    "55°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 45 − 80 = 55°.",
+   "id": "q-gra-quan-0142"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 60° و65°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "65°",
+    "55°",
+    "120°",
+    "35°"
+   ],
+   "answer": 1,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 60 − 65 = 55°.",
+   "id": "q-gra-quan-0143"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 80° و60°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "50°أ",
+    "50°",
+    "40°",
+    "100°"
+   ],
+   "answer": 2,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 80 − 60 = 40°.",
+   "id": "q-gra-quan-0144"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 65° و35°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "10°",
+    "90°",
+    "115°",
+    "80°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 65 − 35 = 80°.",
+   "id": "q-gra-quan-0145"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 85° و45°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "50°",
+    "95°",
+    "60°",
+    "40°"
+   ],
+   "answer": 0,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 85 − 45 = 50°.",
+   "id": "q-gra-quan-0146"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 65° و75°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "50°",
+    "50°أ",
+    "40°",
+    "115°"
+   ],
+   "answer": 2,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 65 − 75 = 40°.",
+   "id": "q-gra-quan-0147"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 30° و95°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "150°",
+    "35°",
+    "65°",
+    "55°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 30 − 95 = 55°.",
+   "id": "q-gra-quan-0148"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 60° و55°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "65°",
+    "120°",
+    "75°",
+    "25°"
+   ],
+   "answer": 0,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 60 − 55 = 65°.",
+   "id": "q-gra-quan-0149"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 40° و35°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "95°",
+    "115°",
+    "140°",
+    "105°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 40 − 35 = 105°.",
+   "id": "q-gra-quan-0150"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 25° و30°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "125°",
+    "115°",
+    "155°",
+    "135°"
+   ],
+   "answer": 0,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 25 − 30 = 125°.",
+   "id": "q-gra-quan-0151"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 25° و75°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "10°",
+    "80°",
+    "90°",
+    "155°"
+   ],
+   "answer": 1,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 25 − 75 = 80°.",
+   "id": "q-gra-quan-0152"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 85° و60°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "95°",
+    "35°",
+    "55°",
+    "45°"
+   ],
+   "answer": 1,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 85 − 60 = 35°.",
+   "id": "q-gra-quan-0153"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "triangle",
+   "difficulty": 2,
+   "prompt": "في مثلث قياس زاويتين 25° و90°. ما قياس الزاوية الثالثة؟",
+   "options": [
+    "155°",
+    "75°",
+    "25°",
+    "65°"
+   ],
+   "answer": 3,
+   "explanation": "مجموع زوايا المثلث 180°، إذن الزاوية الثالثة = 180 − 25 − 90 = 65°.",
+   "id": "q-gra-quan-0154"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 3.5 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "7.0",
+    "38.5",
+    "44",
+    "22"
+   ],
+   "answer": 3,
+   "explanation": "المحيط = 2 × (22/7) × 3.5 = 22 سم.",
+   "id": "q-gra-quan-0155"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 17.5 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "962.5",
+    "220",
+    "35.0",
+    "110"
+   ],
+   "answer": 3,
+   "explanation": "المحيط = 2 × (22/7) × 17.5 = 110 سم.",
+   "id": "q-gra-quan-0156"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 4.2 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "8.4",
+    "52.8",
+    "26.4",
+    "55.44"
+   ],
+   "answer": 2,
+   "explanation": "المحيط = 2 × (22/7) × 4.2 = 26.4 سم.",
+   "id": "q-gra-quan-0157"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 12.6 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "79.2",
+    "158.4",
+    "25.2",
+    "498.96"
+   ],
+   "answer": 0,
+   "explanation": "المحيط = 2 × (22/7) × 12.6 = 79.2 سم.",
+   "id": "q-gra-quan-0158"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 21 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "1386",
+    "42",
+    "132",
+    "264"
+   ],
+   "answer": 2,
+   "explanation": "المحيط = 2 × (22/7) × 21 = 132 سم.",
+   "id": "q-gra-quan-0159"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 8.4 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "52.8",
+    "16.8",
+    "221.76",
+    "105.6"
+   ],
+   "answer": 0,
+   "explanation": "المحيط = 2 × (22/7) × 8.4 = 52.8 سم.",
+   "id": "q-gra-quan-0160"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 28 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "2464",
+    "352",
+    "176",
+    "56"
+   ],
+   "answer": 2,
+   "explanation": "المحيط = 2 × (22/7) × 28 = 176 سم.",
+   "id": "q-gra-quan-0161"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 5.6 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "70.4",
+    "11.2",
+    "98.56",
+    "35.2"
+   ],
+   "answer": 3,
+   "explanation": "المحيط = 2 × (22/7) × 5.6 = 35.2 سم.",
+   "id": "q-gra-quan-0162"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "circle",
+   "difficulty": 3,
+   "prompt": "دائرة نصف قطرها 10.5 سم. ما محيطها بالسنتيمتر؟ (استخدم ط ≈ 22/7)",
+   "options": [
+    "346.5",
+    "66",
+    "132",
+    "21.0"
+   ],
+   "answer": 1,
+   "explanation": "المحيط = 2 × (22/7) × 10.5 = 66 سم.",
+   "id": "q-gra-quan-0163"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 3/8 من 240\n(ب) 2/5 من 130",
+   "options": [
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 90، (ب) = 52، إذن 90 أكبر من 52.",
+   "id": "q-gra-quan-0164"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 200\n(ب) 2/5 من 170",
+   "options": [
+    "الكميتان متساويتان",
+    "الكمية (ب) أكبر",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 2,
+   "explanation": "(أ) = 100، (ب) = 68، إذن 100 أكبر من 68.",
+   "id": "q-gra-quan-0165"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 240\n(ب) 2/5 من 60",
+   "options": [
+    "الكمية (ب) أكبر",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات",
+    "الكميتان متساويتان"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 120، (ب) = 24، إذن 120 أكبر من 24.",
+   "id": "q-gra-quan-0166"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 5/8 من 160\n(ب) 3/5 من 40",
+   "options": [
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (ب) أكبر"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 100، (ب) = 24، إذن 100 أكبر من 24.",
+   "id": "q-gra-quan-0167"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 5/8 من 160\n(ب) 3/5 من 100",
+   "options": [
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر"
+   ],
+   "answer": 3,
+   "explanation": "(أ) = 100، (ب) = 60، إذن 100 أكبر من 60.",
+   "id": "q-gra-quan-0168"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 7/10 من 50\n(ب) 2/3 من 240",
+   "options": [
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 2,
+   "explanation": "(أ) = 35، (ب) = 160، إذن 160 أكبر من 35.",
+   "id": "q-gra-quan-0169"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 130\n(ب) 2/5 من 120",
+   "options": [
+    "الكميتان متساويتان",
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر"
+   ],
+   "answer": 2,
+   "explanation": "(أ) = 65، (ب) = 48، إذن 65 أكبر من 48.",
+   "id": "q-gra-quan-0170"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 80\n(ب) 2/5 من 40",
+   "options": [
+    "الكمية (ب) أكبر",
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (أ) أكبر",
+    "الكميتان متساويتان"
+   ],
+   "answer": 2,
+   "explanation": "(أ) = 40، (ب) = 16، إذن 40 أكبر من 16.",
+   "id": "q-gra-quan-0171"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 5/8 من 200\n(ب) 3/5 من 60",
+   "options": [
+    "الكمية (ب) أكبر",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات",
+    "الكميتان متساويتان"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 125، (ب) = 36، إذن 125 أكبر من 36.",
+   "id": "q-gra-quan-0172"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 50\n(ب) 2/5 من 220",
+   "options": [
+    "الكمية (أ) أكبر",
+    "الكميتان متساويتان",
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (ب) أكبر"
+   ],
+   "answer": 3,
+   "explanation": "(أ) = 25، (ب) = 88، إذن 88 أكبر من 25.",
+   "id": "q-gra-quan-0173"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 210\n(ب) 2/5 من 50",
+   "options": [
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 105، (ب) = 20، إذن 105 أكبر من 20.",
+   "id": "q-gra-quan-0174"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 3/8 من 200\n(ب) 2/5 من 120",
+   "options": [
+    "الكمية (ب) أكبر",
+    "الكمية (أ) أكبر",
+    "الكميتان متساويتان",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 75، (ب) = 48، إذن 75 أكبر من 48.",
+   "id": "q-gra-quan-0175"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 3/5 من 40\n(ب) 2/3 من 60",
+   "options": [
+    "الكميتان متساويتان",
+    "الكمية (ب) أكبر",
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (أ) أكبر"
+   ],
+   "answer": 1,
+   "explanation": "(أ) = 24، (ب) = 40، إذن 40 أكبر من 24.",
+   "id": "q-gra-quan-0176"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 2/3 من 240\n(ب) 3/4 من 100",
+   "options": [
+    "لا يمكن التحديد من المعطيات",
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر"
+   ],
+   "answer": 3,
+   "explanation": "(أ) = 160، (ب) = 75، إذن 160 أكبر من 75.",
+   "id": "q-gra-quan-0177"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 1/2 من 60\n(ب) 2/5 من 110",
+   "options": [
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 0,
+   "explanation": "(أ) = 30، (ب) = 44، إذن 44 أكبر من 30.",
+   "id": "q-gra-quan-0178"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 5/8 من 40\n(ب) 3/5 من 50",
+   "options": [
+    "الكمية (ب) أكبر",
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 0,
+   "explanation": "(أ) = 25، (ب) = 30، إذن 30 أكبر من 25.",
+   "id": "q-gra-quan-0179"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 3/8 من 120\n(ب) 2/5 من 250",
+   "options": [
+    "لا يمكن التحديد من المعطيات",
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر"
+   ],
+   "answer": 3,
+   "explanation": "(أ) = 45، (ب) = 100، إذن 100 أكبر من 45.",
+   "id": "q-gra-quan-0180"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "compare",
+   "difficulty": 3,
+   "prompt": "قارن بين الكميتين:\n(أ) 5/8 من 40\n(ب) 3/5 من 120",
+   "options": [
+    "الكميتان متساويتان",
+    "الكمية (أ) أكبر",
+    "الكمية (ب) أكبر",
+    "لا يمكن التحديد من المعطيات"
+   ],
+   "answer": 2,
+   "explanation": "(أ) = 25، (ب) = 72، إذن 72 أكبر من 25.",
+   "id": "q-gra-quan-0181"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 13، 21، 29، 37، 45، 53، 61، ...؟",
+   "options": [
+    "68",
+    "122",
+    "69",
+    "77"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 8، فالعدد التالي = 61 + 8 = 69.",
+   "id": "q-gra-quan-0182"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 4، 13، 22، 31، 40، 49، ...؟",
+   "options": [
+    "67",
+    "98",
+    "57",
+    "58"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 9، فالعدد التالي = 49 + 9 = 58.",
+   "id": "q-gra-quan-0183"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 11، 16، 21، 26، 31، 36، ...؟",
+   "options": [
+    "72",
+    "41",
+    "46",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "المتتابعة حسابية بفرق ثابت 5، فالعدد التالي = 36 + 5 = 41.",
+   "id": "q-gra-quan-0184"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 17، 28، 39، 50، ...؟",
+   "options": [
+    "72",
+    "60",
+    "100",
+    "61"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 11، فالعدد التالي = 50 + 11 = 61.",
+   "id": "q-gra-quan-0185"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 13، 18، 23، 28، 33، 38، ...؟",
+   "options": [
+    "42",
+    "48",
+    "76",
+    "43"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 5، فالعدد التالي = 38 + 5 = 43.",
+   "id": "q-gra-quan-0186"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 6، 12، 18، 24، 30، 36، ...؟",
+   "options": [
+    "48",
+    "72",
+    "42",
+    "41"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 6، فالعدد التالي = 36 + 6 = 42.",
+   "id": "q-gra-quan-0187"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 10، 19، 28، 37، 46، 55، 64، ...؟",
+   "options": [
+    "128",
+    "72",
+    "82",
+    "73"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 9، فالعدد التالي = 64 + 9 = 73.",
+   "id": "q-gra-quan-0188"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 15، 20، 25، 30، 35، 40، 45، ...؟",
+   "options": [
+    "55",
+    "49",
+    "90",
+    "50"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 5، فالعدد التالي = 45 + 5 = 50.",
+   "id": "q-gra-quan-0189"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 8، 12، 16، 20، 24، 28، 32، ...؟",
+   "options": [
+    "64",
+    "40",
+    "36",
+    "35"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 4، فالعدد التالي = 32 + 4 = 36.",
+   "id": "q-gra-quan-0190"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 3، 5، 7، 9، 11، 13، 15، ...؟",
+   "options": [
+    "19",
+    "16",
+    "17",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 2، فالعدد التالي = 15 + 2 = 17.",
+   "id": "q-gra-quan-0191"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 10، 16، 22، 28، 34، ...؟",
+   "options": [
+    "39",
+    "68",
+    "40",
+    "46"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 6، فالعدد التالي = 34 + 6 = 40.",
+   "id": "q-gra-quan-0192"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 6، 8، 10، 12، 14، 16، 18، 20، ...؟",
+   "options": [
+    "24",
+    "40",
+    "21",
+    "22"
+   ],
+   "answer": 3,
+   "explanation": "المتتابعة حسابية بفرق ثابت 2، فالعدد التالي = 20 + 2 = 22.",
+   "id": "q-gra-quan-0193"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 2، 13، 24، 35، 46، ...؟",
+   "options": [
+    "57",
+    "68",
+    "92",
+    "56"
+   ],
+   "answer": 0,
+   "explanation": "المتتابعة حسابية بفرق ثابت 11، فالعدد التالي = 46 + 11 = 57.",
+   "id": "q-gra-quan-0194"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 4، 15، 26، 37، 48، ...؟",
+   "options": [
+    "58",
+    "96",
+    "59",
+    "70"
+   ],
+   "answer": 2,
+   "explanation": "المتتابعة حسابية بفرق ثابت 11، فالعدد التالي = 48 + 11 = 59.",
+   "id": "q-gra-quan-0195"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "sequence",
+   "difficulty": 3,
+   "prompt": "ما العدد التالي في المتتابعة: 8، 11، 14، 17، 20، 23، 26، 29، ...؟",
+   "options": [
+    "32",
+    "58",
+    "35",
+    "31"
+   ],
+   "answer": 0,
+   "explanation": "المتتابعة حسابية بفرق ثابت 3، فالعدد التالي = 29 + 3 = 32.",
+   "id": "q-gra-quan-0196"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/6 من 54؟",
+   "options": [
+    "18",
+    "45",
+    "10",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "54 ÷ 6 = 9، ثم 9 × 1 = 9.",
+   "id": "q-gra-quan-0197"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 3/4 من 44؟",
+   "options": [
+    "12",
+    "33",
+    "44",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "44 ÷ 4 = 11، ثم 11 × 3 = 33.",
+   "id": "q-gra-quan-0198"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/2 من 30؟",
+   "options": [
+    "16",
+    "15",
+    "17",
+    "30"
+   ],
+   "answer": 1,
+   "explanation": "30 ÷ 2 = 15، ثم 15 × 1 = 15.",
+   "id": "q-gra-quan-0199"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 6/7 من 203؟",
+   "options": [
+    "203",
+    "30",
+    "29",
+    "174"
+   ],
+   "answer": 3,
+   "explanation": "203 ÷ 7 = 29، ثم 29 × 6 = 174.",
+   "id": "q-gra-quan-0200"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 2/3 من 114؟",
+   "options": [
+    "39",
+    "114",
+    "38",
+    "76"
+   ],
+   "answer": 3,
+   "explanation": "114 ÷ 3 = 38، ثم 38 × 2 = 76.",
+   "id": "q-gra-quan-0201"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/2 من 68؟",
+   "options": [
+    "68",
+    "36",
+    "34",
+    "35"
+   ],
+   "answer": 2,
+   "explanation": "68 ÷ 2 = 34، ثم 34 × 1 = 34.",
+   "id": "q-gra-quan-0202"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/4 من 136؟",
+   "options": [
+    "34",
+    "68",
+    "35",
+    "102"
+   ],
+   "answer": 0,
+   "explanation": "136 ÷ 4 = 34، ثم 34 × 1 = 34.",
+   "id": "q-gra-quan-0203"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/5 من 85؟",
+   "options": [
+    "18",
+    "17",
+    "68",
+    "34"
+   ],
+   "answer": 1,
+   "explanation": "85 ÷ 5 = 17، ثم 17 × 1 = 17.",
+   "id": "q-gra-quan-0204"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 3/4 من 108؟",
+   "options": [
+    "28",
+    "108",
+    "81",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "108 ÷ 4 = 27، ثم 27 × 3 = 81.",
+   "id": "q-gra-quan-0205"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 7/9 من 198؟",
+   "options": [
+    "176",
+    "22",
+    "154",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "198 ÷ 9 = 22، ثم 22 × 7 = 154.",
+   "id": "q-gra-quan-0206"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/4 من 140؟",
+   "options": [
+    "70",
+    "36",
+    "35",
+    "105"
+   ],
+   "answer": 2,
+   "explanation": "140 ÷ 4 = 35، ثم 35 × 1 = 35.",
+   "id": "q-gra-quan-0207"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 4/5 من 50؟",
+   "options": [
+    "40",
+    "50",
+    "11",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "50 ÷ 5 = 10، ثم 10 × 4 = 40.",
+   "id": "q-gra-quan-0208"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/4 من 100؟",
+   "options": [
+    "26",
+    "25",
+    "50",
+    "75"
+   ],
+   "answer": 1,
+   "explanation": "100 ÷ 4 = 25، ثم 25 × 1 = 25.",
+   "id": "q-gra-quan-0209"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 1/4 من 124؟",
+   "options": [
+    "93",
+    "62",
+    "32",
+    "31"
+   ],
+   "answer": 3,
+   "explanation": "124 ÷ 4 = 31، ثم 31 × 1 = 31.",
+   "id": "q-gra-quan-0210"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "fraction_of",
+   "difficulty": 2,
+   "prompt": "ما قيمة 2/8 من 304؟",
+   "options": [
+    "38",
+    "228",
+    "76",
+    "114"
+   ],
+   "answer": 2,
+   "explanation": "304 ÷ 8 = 38، ثم 38 × 2 = 76.",
+   "id": "q-gra-quan-0211"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 32 و48؟",
+   "options": [
+    "48",
+    "96",
+    "1536",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "التحليل: 32 = 2 × 2 × 2 × 2 × 2 و48 = 2 × 2 × 2 × 2 × 3، والمضاعف المشترك الأصغر = 96.",
+   "id": "q-gra-quan-0212"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 8 و12؟",
+   "options": [
+    "24",
+    "12",
+    "96",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "التحليل: 8 = 2 × 2 × 2 و12 = 2 × 2 × 3، والمضاعف المشترك الأصغر = 24.",
+   "id": "q-gra-quan-0213"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 30 و40؟",
+   "options": [
+    "120",
+    "10",
+    "60",
+    "1200"
+   ],
+   "answer": 0,
+   "explanation": "التحليل: 30 = 2 × 3 × 5 و40 = 2 × 2 × 2 × 5، والمضاعف المشترك الأصغر = 120.",
+   "id": "q-gra-quan-0214"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 48 و72؟",
+   "options": [
+    "3456",
+    "24",
+    "144",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "التحليل: 48 = 2 × 2 × 2 × 2 × 3 و72 = 2 × 2 × 2 × 3 × 3، والمضاعف المشترك الأصغر = 144.",
+   "id": "q-gra-quan-0215"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 10 و15؟",
+   "options": [
+    "5",
+    "150",
+    "15",
+    "30"
+   ],
+   "answer": 3,
+   "explanation": "التحليل: 10 = 2 × 5 و15 = 3 × 5، والمضاعف المشترك الأصغر = 30.",
+   "id": "q-gra-quan-0216"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 24 و36؟",
+   "options": [
+    "864",
+    "36",
+    "12",
+    "72"
+   ],
+   "answer": 3,
+   "explanation": "التحليل: 24 = 2 × 2 × 2 × 3 و36 = 2 × 2 × 3 × 3، والمضاعف المشترك الأصغر = 72.",
+   "id": "q-gra-quan-0217"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 20 و30؟",
+   "options": [
+    "30",
+    "600",
+    "60",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "التحليل: 20 = 2 × 2 × 5 و30 = 2 × 3 × 5، والمضاعف المشترك الأصغر = 60.",
+   "id": "q-gra-quan-0218"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 18 و24؟",
+   "options": [
+    "432",
+    "72",
+    "6",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "التحليل: 18 = 2 × 3 × 3 و24 = 2 × 2 × 2 × 3، والمضاعف المشترك الأصغر = 72.",
+   "id": "q-gra-quan-0219"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "lcm",
+   "difficulty": 3,
+   "prompt": "ما المضاعف المشترك الأصغر للعددين 12 و16؟",
+   "options": [
+    "24",
+    "48",
+    "192",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "التحليل: 12 = 2 × 2 × 3 و16 = 2 × 2 × 2 × 2، والمضاعف المشترك الأصغر = 48.",
+   "id": "q-gra-quan-0220"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 3^8 × 3^1 ÷ 3^8؟",
+   "options": [
+    "3",
+    "1",
+    "19683",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 3^(8 + 1 − 8) = 3^1 = 3.",
+   "id": "q-gra-quan-0221"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 5^5 × 5^2 ÷ 5^2؟",
+   "options": [
+    "5",
+    "3125",
+    "78125",
+    "15625"
+   ],
+   "answer": 1,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 5^(5 + 2 − 2) = 5^5 = 3125.",
+   "id": "q-gra-quan-0222"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 5^5 × 5^1 ÷ 5^4؟",
+   "options": [
+    "15625",
+    "2",
+    "125",
+    "25"
+   ],
+   "answer": 3,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 5^(5 + 1 − 4) = 5^2 = 25.",
+   "id": "q-gra-quan-0223"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 3^5 × 3^2 ÷ 3^2؟",
+   "options": [
+    "2187",
+    "243",
+    "729",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 3^(5 + 2 − 2) = 3^5 = 243.",
+   "id": "q-gra-quan-0224"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 3^3 × 3^4 ÷ 3^6؟",
+   "options": [
+    "9",
+    "3",
+    "2187",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 3^(3 + 4 − 6) = 3^1 = 3.",
+   "id": "q-gra-quan-0225"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 10^7 × 10^1 ÷ 10^4؟",
+   "options": [
+    "100000000",
+    "10000",
+    "4",
+    "100000"
+   ],
+   "answer": 1,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 10^(7 + 1 − 4) = 10^4 = 10000.",
+   "id": "q-gra-quan-0226"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 5^3 × 5^2 ÷ 5^4؟",
+   "options": [
+    "25",
+    "5",
+    "1",
+    "3125"
+   ],
+   "answer": 1,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 5^(3 + 2 − 4) = 5^1 = 5.",
+   "id": "q-gra-quan-0227"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 5^8 × 5^5 ÷ 5^4؟",
+   "options": [
+    "1220703125",
+    "9",
+    "1953125",
+    "9765625"
+   ],
+   "answer": 2,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 5^(8 + 5 − 4) = 5^9 = 1953125.",
+   "id": "q-gra-quan-0228"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 3^8 × 3^3 ÷ 3^10؟",
+   "options": [
+    "3",
+    "1",
+    "9",
+    "177147"
+   ],
+   "answer": 0,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 3^(8 + 3 − 10) = 3^1 = 3.",
+   "id": "q-gra-quan-0229"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 4^2 × 4^3 ÷ 4^3؟",
+   "options": [
+    "16",
+    "1024",
+    "2",
+    "64"
+   ],
+   "answer": 0,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 4^(2 + 3 − 3) = 4^2 = 16.",
+   "id": "q-gra-quan-0230"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "exponent",
+   "difficulty": 3,
+   "prompt": "ما قيمة 4^4 × 4^1 ÷ 4^2؟",
+   "options": [
+    "64",
+    "256",
+    "3",
+    "1024"
+   ],
+   "answer": 0,
+   "explanation": "نجمع الأسس عند الضرب ونطرح عند القسمة: 4^(4 + 1 − 2) = 4^3 = 64.",
+   "id": "q-gra-quan-0231"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 1 متر؟",
+   "options": [
+    "100",
+    "10",
+    "1000",
+    "200"
+   ],
+   "answer": 0,
+   "explanation": "المتر = 100 سنتيمتر، إذن 1 × 100 = 100 سم.",
+   "id": "q-gra-quan-0232"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 13 متر؟",
+   "options": [
+    "1300",
+    "1400",
+    "130",
+    "13000"
+   ],
+   "answer": 0,
+   "explanation": "المتر = 100 سنتيمتر، إذن 13 × 100 = 1300 سم.",
+   "id": "q-gra-quan-0233"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 16 متر؟",
+   "options": [
+    "1700",
+    "1600",
+    "160",
+    "16000"
+   ],
+   "answer": 1,
+   "explanation": "المتر = 100 سنتيمتر، إذن 16 × 100 = 1600 سم.",
+   "id": "q-gra-quan-0234"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 2 متر؟",
+   "options": [
+    "300",
+    "20",
+    "200",
+    "2000"
+   ],
+   "answer": 2,
+   "explanation": "المتر = 100 سنتيمتر، إذن 2 × 100 = 200 سم.",
+   "id": "q-gra-quan-0235"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 6 متر؟",
+   "options": [
+    "60",
+    "6000",
+    "700",
+    "600"
+   ],
+   "answer": 3,
+   "explanation": "المتر = 100 سنتيمتر، إذن 6 × 100 = 600 سم.",
+   "id": "q-gra-quan-0236"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 5 متر؟",
+   "options": [
+    "600",
+    "50",
+    "500",
+    "5000"
+   ],
+   "answer": 2,
+   "explanation": "المتر = 100 سنتيمتر، إذن 5 × 100 = 500 سم.",
+   "id": "q-gra-quan-0237"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 22 متر؟",
+   "options": [
+    "220",
+    "2200",
+    "22000",
+    "2300"
+   ],
+   "answer": 1,
+   "explanation": "المتر = 100 سنتيمتر، إذن 22 × 100 = 2200 سم.",
+   "id": "q-gra-quan-0238"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 18 متر؟",
+   "options": [
+    "1900",
+    "180",
+    "1800",
+    "18000"
+   ],
+   "answer": 2,
+   "explanation": "المتر = 100 سنتيمتر، إذن 18 × 100 = 1800 سم.",
+   "id": "q-gra-quan-0239"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "convert",
+   "difficulty": 2,
+   "prompt": "كم سنتيمتراً في 4 متر؟",
+   "options": [
+    "4000",
+    "400",
+    "500",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "المتر = 100 سنتيمتر، إذن 4 × 100 = 400 سم.",
+   "id": "q-gra-quan-0240"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 17 سنة وعمر ابنه 5 سنة. بعد كم سنة يصبح عمر الأب 3 أضعاف عمر ابنه؟",
+   "options": [
+    "2",
+    "1",
+    "5",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "بعد س سنة: 17 + س = 3 × (5 + س)، وبحل المعادلة س = 1.",
+   "id": "q-gra-quan-0241"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 92 سنة وعمر ابنه 14 سنة. بعد كم سنة يصبح عمر الأب 4 أضعاف عمر ابنه؟",
+   "options": [
+    "12",
+    "14",
+    "10",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "بعد س سنة: 92 + س = 4 × (14 + س)، وبحل المعادلة س = 12.",
+   "id": "q-gra-quan-0242"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 88 سنة وعمر ابنه 15 سنة. بعد كم سنة يصبح عمر الأب 2 أضعاف عمر ابنه؟",
+   "options": [
+    "56",
+    "58",
+    "62",
+    "60"
+   ],
+   "answer": 1,
+   "explanation": "بعد س سنة: 88 + س = 2 × (15 + س)، وبحل المعادلة س = 58.",
+   "id": "q-gra-quan-0243"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 107 سنة وعمر ابنه 22 سنة. بعد كم سنة يصبح عمر الأب 2 أضعاف عمر ابنه؟",
+   "options": [
+    "61",
+    "63",
+    "67",
+    "65"
+   ],
+   "answer": 1,
+   "explanation": "بعد س سنة: 107 + س = 2 × (22 + س)، وبحل المعادلة س = 63.",
+   "id": "q-gra-quan-0244"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 81 سنة وعمر ابنه 13 سنة. بعد كم سنة يصبح عمر الأب 5 أضعاف عمر ابنه؟",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "بعد س سنة: 81 + س = 5 × (13 + س)، وبحل المعادلة س = 4.",
+   "id": "q-gra-quan-0245"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 42 سنة وعمر ابنه 6 سنة. بعد كم سنة يصبح عمر الأب 5 أضعاف عمر ابنه؟",
+   "options": [
+    "3",
+    "5",
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "بعد س سنة: 42 + س = 5 × (6 + س)، وبحل المعادلة س = 3.",
+   "id": "q-gra-quan-0246"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 56 سنة وعمر ابنه 11 سنة. بعد كم سنة يصبح عمر الأب 2 أضعاف عمر ابنه؟",
+   "options": [
+    "38",
+    "36",
+    "32",
+    "34"
+   ],
+   "answer": 3,
+   "explanation": "بعد س سنة: 56 + س = 2 × (11 + س)، وبحل المعادلة س = 34.",
+   "id": "q-gra-quan-0247"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 50 سنة وعمر ابنه 8 سنة. بعد كم سنة يصبح عمر الأب 4 أضعاف عمر ابنه؟",
+   "options": [
+    "8",
+    "10",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "بعد س سنة: 50 + س = 4 × (8 + س)، وبحل المعادلة س = 6.",
+   "id": "q-gra-quan-0248"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "age",
+   "difficulty": 3,
+   "prompt": "عمر أب 56 سنة وعمر ابنه 16 سنة. بعد كم سنة يصبح عمر الأب 3 أضعاف عمر ابنه؟",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "بعد س سنة: 56 + س = 3 × (16 + س)، وبحل المعادلة س = 4.",
+   "id": "q-gra-quan-0249"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 3 عمال عملاً في 8 أيام. كم يوماً يحتاج 2 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "13",
+    "24",
+    "12",
+    "-1"
+   ],
+   "answer": 2,
+   "explanation": "العمل = 3 × 8 = 24 يوم عمل، وبقسمته على 2 عمال نحصل على 12 أيام.",
+   "id": "q-gra-quan-0250"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 10 عمال عملاً في 13 أيام. كم يوماً يحتاج 2 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "130",
+    "66",
+    "-8",
+    "65"
+   ],
+   "answer": 3,
+   "explanation": "العمل = 10 × 13 = 130 يوم عمل، وبقسمته على 2 عمال نحصل على 65 أيام.",
+   "id": "q-gra-quan-0251"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 9 عمال عملاً في 12 أيام. كم يوماً يحتاج 12 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "10",
+    "18",
+    "3",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "العمل = 9 × 12 = 108 يوم عمل، وبقسمته على 12 عمال نحصل على 9 أيام.",
+   "id": "q-gra-quan-0252"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 9 عمال عملاً في 24 أيام. كم يوماً يحتاج 18 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "9",
+    "24",
+    "13",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "العمل = 9 × 24 = 216 يوم عمل، وبقسمته على 18 عمال نحصل على 12 أيام.",
+   "id": "q-gra-quan-0253"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 8 عمال عملاً في 17 أيام. كم يوماً يحتاج 2 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "136",
+    "68",
+    "69",
+    "-6"
+   ],
+   "answer": 1,
+   "explanation": "العمل = 8 × 17 = 136 يوم عمل، وبقسمته على 2 عمال نحصل على 68 أيام.",
+   "id": "q-gra-quan-0254"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 12 عمال عملاً في 20 أيام. كم يوماً يحتاج 10 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "48",
+    "-2",
+    "25",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "العمل = 12 × 20 = 240 يوم عمل، وبقسمته على 10 عمال نحصل على 24 أيام.",
+   "id": "q-gra-quan-0255"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 5 عمال عملاً في 10 أيام. كم يوماً يحتاج 2 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "25",
+    "50",
+    "-3",
+    "26"
+   ],
+   "answer": 0,
+   "explanation": "العمل = 5 × 10 = 50 يوم عمل، وبقسمته على 2 عمال نحصل على 25 أيام.",
+   "id": "q-gra-quan-0256"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 8 عمال عملاً في 18 أيام. كم يوماً يحتاج 16 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "8",
+    "18",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "العمل = 8 × 18 = 144 يوم عمل، وبقسمته على 16 عمال نحصل على 9 أيام.",
+   "id": "q-gra-quan-0257"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 8 عمال عملاً في 19 أيام. كم يوماً يحتاج 8 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "38",
+    "0",
+    "19",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "العمل = 8 × 19 = 152 يوم عمل، وبقسمته على 8 عمال نحصل على 19 أيام.",
+   "id": "q-gra-quan-0258"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "workers",
+   "difficulty": 3,
+   "prompt": "ينجز 7 عمال عملاً في 16 أيام. كم يوماً يحتاج 7 عاملاً لإنجاز العمل نفسه بمعدل العمل ذاته؟",
+   "options": [
+    "0",
+    "32",
+    "16",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "العمل = 7 × 16 = 112 يوم عمل، وبقسمته على 7 عمال نحصل على 16 أيام.",
+   "id": "q-gra-quan-0259"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "data",
+   "difficulty": 2,
+   "prompt": "ما متوسط المبيعات الشهرية؟",
+   "options": [
+    "60",
+    "55",
+    "70",
+    "65"
+   ],
+   "answer": 0,
+   "explanation": "المجموع 300 ÷ 5 = 60.",
+   "passage": "مبيعات متجر خلال خمسة أشهر (بالوحدة):\nمحرم: 75\nصفر: 45\nربيع أول: 25\nربيع آخر: 65\nجمادى أول: 90",
+   "id": "q-gra-quan-0260"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "data",
+   "difficulty": 2,
+   "prompt": "كم مجموع المبيعات في الأشهر الخمسة؟",
+   "options": [
+    "335",
+    "325",
+    "670",
+    "340"
+   ],
+   "answer": 0,
+   "explanation": "المجموع = 85 + 75 + 50 + 45 + 80 = 335.",
+   "passage": "مبيعات متجر خلال خمسة أشهر (بالوحدة):\nمحرم: 85\nصفر: 75\nربيع أول: 50\nربيع آخر: 45\nجمادى أول: 80",
+   "id": "q-gra-quan-0261"
+  },
+  {
+   "track": "graduates",
+   "section": "quant",
+   "type": "data",
+   "difficulty": 2,
+   "prompt": "في أي شهر كانت المبيعات أعلى؟",
+   "options": [
+    "صفر",
+    "ربيع آخر",
+    "محرم",
+    "ربيع أول"
+   ],
+   "answer": 0,
+   "explanation": "أعلى قيمة هي 90 وهي لشهر صفر.",
+   "passage": "مبيعات متجر خلال خمسة أشهر (بالوحدة):\nمحرم: 20\nصفر: 90\nربيع أول: 70\nربيع آخر: 35\nجمادى أول: 75",
+   "id": "q-gra-quan-0262"
+  }
+ ]
+}
