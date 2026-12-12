@@ -156,6 +156,10 @@ class Strings {
       'type_age': 'Word problems',
       'type_workers': 'Proportions',
       'type_data': 'Data interpretation',
+      'featureBank': 'Every question comes with a written explanation.',
+      'featureMock': 'A full mock in the real exam shape, section by section.',
+      'featureErrors': 'Missed questions wait in your notebook until you get them right.',
+      'trackLabel': 'Track',
     },
     'ar': {
       'appName': 'قدرات: تدريب واختبارات',
@@ -289,6 +293,10 @@ class Strings {
       'type_age': 'المسائل اللفظية',
       'type_workers': 'التناسب',
       'type_data': 'تحليل البيانات',
+      'featureBank': 'كل سؤال مع شرح مكتوب له.',
+      'featureMock': 'محاكاة كاملة بالشكل الرسمي، قسماً بعد قسم.',
+      'featureErrors': 'السؤال الذي تخطئ فيه يبقى في دفترك حتى تجيب عنه صحيحاً.',
+      'trackLabel': 'المسار',
     },
   };
 }

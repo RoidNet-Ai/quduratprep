@@ -79,6 +79,13 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
                     icon: Icons.school_outlined,
                     title: s.t('ob1Title'),
                     body: s.t('ob1Body'),
+                    footer: Column(
+                      children: [
+                        _Feature(icon: Icons.menu_book_outlined, text: s.t('featureBank')),
+                        _Feature(icon: Icons.timer_outlined, text: s.t('featureMock')),
+                        _Feature(icon: Icons.error_outline, text: s.t('featureErrors')),
+                      ],
+                    ),
                   ),
                   _Step(
                     icon: Icons.timer_outlined,
@@ -223,6 +230,24 @@ class _Step extends StatelessWidget {
       ),
     );
   }
+}
+
+class _Feature extends StatelessWidget {
+  const _Feature({required this.icon, required this.text});
+  final IconData icon;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 10),
+        child: Row(
+          children: [
+            Icon(icon, size: 22, color: AppColors.teal),
+            const SizedBox(width: 10),
+            Expanded(child: Text(text, style: const TextStyle(fontSize: 15, height: 1.5))),
+          ],
+        ),
+      );
 }
 
 class _TrackCard extends StatelessWidget {

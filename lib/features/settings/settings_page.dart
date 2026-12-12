@@ -35,6 +35,16 @@ class SettingsPage extends ConsumerWidget {
             onSelectionChanged: (v) => ref.read(progressProvider.notifier).setLocale(v.first),
           ),
           const SizedBox(height: 18),
+          _Section(title: s.t('trackLabel')),
+          SegmentedButton<String>(
+            segments: [
+              ButtonSegment(value: 'general', label: Text(s.t('trackGeneral'))),
+              ButtonSegment(value: 'graduates', label: Text(s.t('trackGraduates'))),
+            ],
+            selected: {progress.track},
+            onSelectionChanged: (v) => ref.read(progressProvider.notifier).setTrack(v.first),
+          ),
+          const SizedBox(height: 18),
           _Section(title: s.t('theme')),
           SegmentedButton<String>(
             segments: [
