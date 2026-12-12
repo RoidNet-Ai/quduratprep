@@ -12,6 +12,19 @@ shot() {
   echo "captured $1"
 }
 
+# A screenshot of the same screen twice means the walk did not move: that is a
+# failed run, not evidence, so it stops here instead of uploading duplicates.
+expect_change() {
+  local prev="$1" next="$2"
+  local a b
+  a=$(md5sum "$out/$prev.png" | cut -d' ' -f1)
+  b=$(md5sum "$out/$next.png" | cut -d' ' -f1)
+  if [ "$a" = "$b" ]; then
+    echo "FAILED: $next is identical to $prev - the app did not reach the next screen"
+    exit 1
+  fi
+}
+
 tap() {
   adb shell input tap "$1" "$2" || true
   sleep "${3:-2}"
@@ -28,7 +41,7 @@ W=${size%x*}
 H=${size#*x}
 echo "screen ${W}x${H}"
 cx=$((W / 2))
-bottom=$((H - 90))
+bottom=$((H - 125))
 tab=$((H - 60))
 
 echo "installing"
@@ -42,25 +55,33 @@ shot 01-intro-welcome
 # Intro: the primary button sits at the bottom of every step.
 tap "$cx" "$bottom" 3
 shot 02-intro-exam-shape
+expect_change 01-intro-welcome 02-intro-exam-shape
 tap "$cx" "$bottom" 3
 shot 03-intro-track
+expect_change 02-intro-exam-shape 03-intro-track
 tap "$cx" "$bottom" 3
 shot 04-intro-exam-date
+expect_change 03-intro-track 04-intro-exam-date
 tap "$cx" "$bottom" 4
 shot 05-independence-note
+expect_change 04-intro-exam-date 05-independence-note
 
 # Accept the note, then the subscription screen at the end of the intro.
 tap "$cx" "$bottom" 3
 shot 06-paywall
+expect_change 05-independence-note 06-paywall
 tap "$cx" "$bottom" 4
 shot 07-home
+expect_change 06-paywall 07-home
 
 # Practice: one question, the answer check, and the explanation.
 tap "$cx" "$((H * 45 / 100))" 4
 shot 08-practice-question
+expect_change 07-home 08-practice-question
 tap "$cx" "$((H * 45 / 100))" 2
 tap "$cx" "$((H * 78 / 100))" 3
 shot 09-practice-feedback
+expect_change 08-practice-question 09-practice-feedback
 
 # Error notebook tab (middle) and settings tab (left in RTL).
 tap "$((cx))" "$tab" 3
