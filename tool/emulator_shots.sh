@@ -31,26 +31,31 @@ press() {
   esac
 }
 
-# Tap until the screen changes; if it never does, fail the run with the device's
-# own view dump attached so the next fix is based on evidence, not guesswork.
+# Tap until the screen changes. The attempts move up the screen as well as
+# changing gesture type, because a target near the window's bottom edge can sit
+# inside the system bar's touch strip on some emulator images. If nothing works,
+# fail the run and attach the device's own view dump so the next fix is based on
+# evidence rather than another guess.
 advance() {
-  local prev="$1" next="$2" y="${3:-$bottom}" x="${4:-$cx}" attempt mode
-  for attempt in 1 2 3 4; do
+  local prev="$1" next="$2" y="${3:-$bottom}" x="${4:-$cx}" attempt mode ty
+  for attempt in 1 2 3 4 5; do
     case $attempt in
-      1|4) mode=tap ;;
-      2) mode=hold ;;
-      3) mode=up ;;
+      1) mode=tap; ty=$y ;;
+      2) mode=hold; ty=$y ;;
+      3) mode=tap; ty=$((y - 70)) ;;
+      4) mode=tap; ty=$((y - 150)) ;;
+      5) mode=tap; ty=$((y - 220)) ;;
     esac
-    press "$x" "$y" "$mode"
+    press "$x" "$ty" "$mode"
     sleep 3
     adb exec-out screencap -p > "$out/$next.png" || true
     if ! same "$prev" "$next"; then
-      echo "advanced to $next (attempt $attempt, $mode)"
+      echo "advanced to $next (attempt $attempt, $mode at y=$ty)"
       return 0
     fi
-    echo "no change for $next, attempt $attempt ($mode)"
+    echo "no change for $next, attempt $attempt ($mode at y=$ty)"
   done
-  echo "FAILED: $next is identical to $prev after four taps - the app did not reach that screen"
+  echo "FAILED: $next is identical to $prev after five taps - the app did not reach that screen"
   adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
   adb shell cat /sdcard/ui.xml > "$out/ui-dump.xml" 2>/dev/null || true
   adb shell dumpsys window 2>/dev/null | grep -E "mCurrentFocus|mFocusedApp" > "$out/focus.txt" || true
