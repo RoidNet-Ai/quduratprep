@@ -51,3 +51,15 @@ test/failures/
 # Firebase config is fetched in CI, never committed
 android/app/google-services.json
 ios/Runner/GoogleService-Info.plist
+
+# Never commit signing or service credentials (public repo)
+android/key.properties
+*.jks
+*.keystore
+*.p12
+*.p8
+**/service-account*.json
+**/*service_account*.json
+.env
+.env.*
+secrets.json

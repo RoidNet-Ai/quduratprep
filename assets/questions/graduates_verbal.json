@@ -195,6 +195,134 @@
    "section": "verbal"
   },
   {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "الفرضية : التجربة = الدعوى : ؟",
+   "options": [
+    "الشهادة",
+    "الرفض",
+    "الإثبات",
+    "النقاش"
+   ],
+   "answer": 2,
+   "explanation": "العلاقة ما يحتاج تحققاً: الفرضية تُختبر بالتجربة، والدعوى تُختبر بالإثبات؛ «النقاش» وسيلة لا غاية.",
+   "id": "q-gra-verb-0013",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "التوازن : الاستقرار = المرونة : ؟",
+   "options": [
+    "التكيف",
+    "الانكسار",
+    "الضعف",
+    "التغير"
+   ],
+   "answer": 0,
+   "explanation": "التوازن يؤدي إلى الاستقرار، والمرونة تؤدي إلى التكيف؛ «التغير» قد ينتج عن المرونة لكنه ليس غايتها.",
+   "id": "q-gra-verb-0014",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "المؤشر : الظاهرة = العَرَض : ؟",
+   "options": [
+    "المرض",
+    "الشفاء",
+    "الألم",
+    "الدواء"
+   ],
+   "answer": 0,
+   "explanation": "العلاقة ما يدل على ما هو أعمق: المؤشر يدل على الظاهرة، والعرَض يدل على المرض؛ «الألم» عرَض لا ما يدل عليه.",
+   "id": "q-gra-verb-0015",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "النظرية : التفسير = الخريطة : ؟",
+   "options": [
+    "القياس",
+    "الرسم",
+    "الموقع",
+    "التوجيه"
+   ],
+   "answer": 3,
+   "explanation": "العلاقة أداة وغايتها: النظرية تفسّر، والخريطة توجّه؛ «الرسم» شكل الخريطة لا غايتها.",
+   "id": "q-gra-verb-0016",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "المراجعة : الدقة = التدقيق : ؟",
+   "options": [
+    "الموثوقية",
+    "السرعة",
+    "الكمية",
+    "الشهرة"
+   ],
+   "answer": 0,
+   "explanation": "المراجعة ترفع الدقة، والتدقيق يرفع الموثوقية؛ «السرعة» قد تنخفض مع التدقيق.",
+   "id": "q-gra-verb-0017",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "الاحتكار : المنافسة = الانغلاق : ؟",
+   "options": [
+    "الانفتاح",
+    "الرقابة",
+    "التعاون",
+    "التنظيم"
+   ],
+   "answer": 0,
+   "explanation": "العلاقة تضاد: الاحتكار ضد المنافسة، والانغلاق ضد الانفتاح؛ «التنظيم» ليس نقيض الانغلاق.",
+   "id": "q-gra-verb-0018",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "الاستقراء : الجزئيات = الاستنباط : ؟",
+   "options": [
+    "التجارب",
+    "الملاحظات",
+    "الأمثلة",
+    "الكليات"
+   ],
+   "answer": 3,
+   "explanation": "الاستقراء ينتقل من الجزئيات إلى قاعدة، والاستنباط ينطلق من الكليات؛ «الملاحظات» مادة الاستقراء لا الاستنباط.",
+   "id": "q-gra-verb-0019",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "analogy",
+   "difficulty": 3,
+   "prompt": "التراكم : التضخم = الاستنزاف : ؟",
+   "options": [
+    "الوفرة",
+    "الاستقرار",
+    "الندرة",
+    "النمو"
+   ],
+   "answer": 2,
+   "explanation": "العلاقة عملية ونتيجتها الاقتصادية: التراكم يقود إلى التضخم، والاستنزاف يقود إلى الندرة؛ «الوفرة» نقيض النتيجة.",
+   "id": "q-gra-verb-0020",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
    "type": "odd_one_out",
    "difficulty": 2,
    "prompt": "استنتاج، تحليل، تفسير، تخمين",
@@ -206,7 +334,7 @@
    ],
    "answer": 0,
    "explanation": "التخمين لا يقوم على دليل، والبقية عمليات عقلية منهجية.",
-   "id": "q-gra-verb-0013",
+   "id": "q-gra-verb-0021",
    "track": "graduates",
    "section": "verbal"
   },
@@ -222,7 +350,7 @@
    ],
    "answer": 1,
    "explanation": "الرأي موقف شخصي، والبقية مصطلحات في منهج البحث.",
-   "id": "q-gra-verb-0014",
+   "id": "q-gra-verb-0022",
    "track": "graduates",
    "section": "verbal"
   },
@@ -238,7 +366,7 @@
    ],
    "answer": 2,
    "explanation": "الفقرة وحدة نصية، والبقية مصطلحات في البحث الكمي.",
-   "id": "q-gra-verb-0015",
+   "id": "q-gra-verb-0023",
    "track": "graduates",
    "section": "verbal"
   },
@@ -254,7 +382,7 @@
    ],
    "answer": 0,
    "explanation": "التحيز ضد الموضوعية والحياد، والبقية صفات مرغوبة في البحث.",
-   "id": "q-gra-verb-0016",
+   "id": "q-gra-verb-0024",
    "track": "graduates",
    "section": "verbal"
   },
@@ -270,7 +398,7 @@
    ],
    "answer": 0,
    "explanation": "المصدر مرجع خارجي، والبقية أجزاء داخل الكتاب.",
-   "id": "q-gra-verb-0017",
+   "id": "q-gra-verb-0025",
    "track": "graduates",
    "section": "verbal"
   },
@@ -286,7 +414,7 @@
    ],
    "answer": 1,
    "explanation": "الرواية عمل أدبي، والبقية أعمال علمية.",
-   "id": "q-gra-verb-0018",
+   "id": "q-gra-verb-0026",
    "track": "graduates",
    "section": "verbal"
   },
@@ -302,7 +430,7 @@
    ],
    "answer": 3,
    "explanation": "القياس عملية أشمل، والبقية أدوات جمع بيانات.",
-   "id": "q-gra-verb-0019",
+   "id": "q-gra-verb-0027",
    "track": "graduates",
    "section": "verbal"
   },
@@ -318,7 +446,7 @@
    ],
    "answer": 2,
    "explanation": "المصادفة ليست علاقة تفسيرية، والبقية علاقات تحليلية.",
-   "id": "q-gra-verb-0020",
+   "id": "q-gra-verb-0028",
    "track": "graduates",
    "section": "verbal"
   },
@@ -334,7 +462,7 @@
    ],
    "answer": 0,
    "explanation": "المقابلة بين السلع والعقول تجعل المطلوب تنمية العقول.",
-   "id": "q-gra-verb-0021",
+   "id": "q-gra-verb-0029",
    "track": "graduates",
    "section": "verbal"
   },
@@ -350,7 +478,7 @@
    ],
    "answer": 1,
    "explanation": "الفهم يبدأ من ترتيب الفكرة وتوضيحها.",
-   "id": "q-gra-verb-0022",
+   "id": "q-gra-verb-0030",
    "track": "graduates",
    "section": "verbal"
   },
@@ -366,7 +494,7 @@
    ],
    "answer": 3,
    "explanation": "شرط «إذا احترم أطرافه أدب الحوار» يرجّح المعنى الإيجابي، أي بنّاء.",
-   "id": "q-gra-verb-0023",
+   "id": "q-gra-verb-0031",
    "track": "graduates",
    "section": "verbal"
   },
@@ -382,7 +510,7 @@
    ],
    "answer": 0,
    "explanation": "ضياع فرصة التحسن نتيجة الرفض غير المميّز للنقد.",
-   "id": "q-gra-verb-0024",
+   "id": "q-gra-verb-0032",
    "track": "graduates",
    "section": "verbal"
   },
@@ -398,7 +526,7 @@
    ],
    "answer": 3,
    "explanation": "الأمانة العلمية في الإشارة إلى المصادر تعني توثيقها.",
-   "id": "q-gra-verb-0025",
+   "id": "q-gra-verb-0033",
    "track": "graduates",
    "section": "verbal"
   },
@@ -414,7 +542,7 @@
    ],
    "answer": 2,
    "explanation": "النهي عن التوقف بسبب الخوف يقتضي الإقدام على المحاولة، أي خوضها.",
-   "id": "q-gra-verb-0026",
+   "id": "q-gra-verb-0034",
    "track": "graduates",
    "section": "verbal"
   },
@@ -430,7 +558,7 @@
    ],
    "answer": 2,
    "explanation": "المعرفة الواسعة تجعل الحكم أبطأ وأدق، وهذا ما يقتضيه السياق.",
-   "id": "q-gra-verb-0027",
+   "id": "q-gra-verb-0035",
    "track": "graduates",
    "section": "verbal"
   },
@@ -446,7 +574,103 @@
    ],
    "answer": 3,
    "explanation": "الخطة تحتاج التزاماً بالتنفيذ ليكون لها قيمة.",
-   "id": "q-gra-verb-0028",
+   "id": "q-gra-verb-0036",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "لا تُبنى القرارات الكبيرة على ___ واحد مهما كان قوياً.",
+   "options": [
+    "اجتماع",
+    "مؤشر",
+    "تقرير",
+    "تحليل"
+   ],
+   "answer": 1,
+   "explanation": "«مؤشر» مفرد يصلح للتحذير من الاعتماد عليه وحده؛ «تحليل» و«تقرير» أوسع ولا يظهر خطؤها بنفس الوضوح.",
+   "id": "q-gra-verb-0037",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "إن لم تُحدد المشكلة بدقة فكل حل ___ إلى مكانها.",
+   "options": [
+    "يصل",
+    "ينتهي",
+    "يعود",
+    "ينتقل"
+   ],
+   "answer": 2,
+   "explanation": "الحل الذي لا يعالج المشكلة المحددة يعيدها؛ «ينتقل» يوحي بتغيير لا بعودة.",
+   "id": "q-gra-verb-0038",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "كل نظام يسمح بالاستثناءات بلا ضابط يفقد ___ مع الوقت.",
+   "options": [
+    "مبانيه",
+    "هيبته",
+    "أفراده",
+    "موارده"
+   ],
+   "answer": 1,
+   "explanation": "الاستثناءات غير المضبوطة تُضعف الهيبة والسلطة؛ «موارده» لا تتأثر بهذا السبب مباشرة.",
+   "id": "q-gra-verb-0039",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "القراءة النقدية لا تعني رفض النص بل ___ افتراضاته.",
+   "options": [
+    "تكرار",
+    "فحص",
+    "تجاهل",
+    "إهمال"
+   ],
+   "answer": 1,
+   "explanation": "النقد يعني فحص الافتراضات لا رفضها؛ «تجاهل» هو الرفض نفسه بصيغة أخرى.",
+   "id": "q-gra-verb-0040",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "الأرقام بلا سياق قد ___ أكثر مما توضح.",
+   "options": [
+    "تُساعد",
+    "تُضلل",
+    "تُنير",
+    "تُقنع"
+   ],
+   "answer": 1,
+   "explanation": "الأرقام المجردة قد تُضلل، وهو المعنى المقصود في مقابل «توضح».",
+   "id": "q-gra-verb-0041",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "sentence_completion",
+   "difficulty": 3,
+   "prompt": "لا يصبح الاتفاق ممكناً إلا إذا كان لكل طرف ___ أن يتراجع.",
+   "options": [
+    "هامش",
+    "سبب",
+    "دافع",
+    "وعد"
+   ],
+   "answer": 0,
+   "explanation": "إمكانية التراجع تحتاج مساحة، أي هامشاً؛ «وعد» لا يعبر عن المساحة المتاحة.",
+   "id": "q-gra-verb-0042",
    "track": "graduates",
    "section": "verbal"
   },
@@ -462,7 +686,7 @@
    ],
    "answer": 0,
    "explanation": "من راجع ودقق وتأكد لا ينشر عملاً يعلم أن فيه أخطاء.",
-   "id": "q-gra-verb-0029",
+   "id": "q-gra-verb-0043",
    "track": "graduates",
    "section": "verbal"
   },
@@ -478,7 +702,7 @@
    ],
    "answer": 1,
    "explanation": "الاستثمار والتدريب يهدفان إلى زيادة الإنتاج، فلا يستقيم أن ينخفض إلى النصف.",
-   "id": "q-gra-verb-0030",
+   "id": "q-gra-verb-0044",
    "track": "graduates",
    "section": "verbal"
   },
@@ -494,7 +718,7 @@
    ],
    "answer": 1,
    "explanation": "مضاعفة المياه المخصصة للزراعة تناقض خطة تقليل الاستهلاك.",
-   "id": "q-gra-verb-0031",
+   "id": "q-gra-verb-0045",
    "track": "graduates",
    "section": "verbal"
   },
@@ -510,7 +734,71 @@
    ],
    "answer": 2,
    "explanation": "معاقبة السائل تناقض حرص المعلم على فهم طلابه وإجابته عن أسئلتهم.",
-   "id": "q-gra-verb-0032",
+   "id": "q-gra-verb-0046",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "قدم الباحث نتائج دراسته في مؤتمر، وأجاب عن أسئلة الحاضرين بدقة، ونشر البحث في مجلة محكمة، ثم رفض نشر بياناته للتحقق منها.",
+   "options": [
+    "رفض",
+    "نتائج",
+    "محكمة",
+    "بدقة"
+   ],
+   "answer": 0,
+   "explanation": "رفض إتاحة البيانات للتحقق يناقض النشر في مجلة محكمة والدفاع الدقيق عن النتائج.",
+   "id": "q-gra-verb-0047",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "خفّض المصنع استهلاكه للطاقة، وأعاد تدوير نفاياته، وقلّل ساعات التشغيل، ثم زادت انبعاثاته بنسبة كبيرة.",
+   "options": [
+    "أعاد",
+    "زادت",
+    "قلّل",
+    "خفّض"
+   ],
+   "answer": 1,
+   "explanation": "كل الإجراءات السابقة تقلل الانبعاثات، فلا يستقيم أن تزيد بعدها بنسبة كبيرة.",
+   "id": "q-gra-verb-0048",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "تعهد المسؤول بزيادة الشفافية، فنشر تقارير دورية، وفتح الباب للأسئلة، ثم منع الصحفيين من حضور الاجتماعات.",
+   "options": [
+    "تعهد",
+    "دورية",
+    "منع",
+    "الأسئلة"
+   ],
+   "answer": 2,
+   "explanation": "منع الصحفيين من الحضور يناقض تعهد الشفافية وفتح الباب للأسئلة.",
+   "id": "q-gra-verb-0049",
+   "track": "graduates",
+   "section": "verbal"
+  },
+  {
+   "type": "contextual_error",
+   "difficulty": 3,
+   "prompt": "دُرّب الفريق على الإسعافات الأولية، وتأكد من وجود حقيبة إسعاف كاملة، ووضع خطة إخلاء، ثم ترك المصابين بلا إسعاف عند أول حادث.",
+   "options": [
+    "كاملة",
+    "خطة",
+    "بلا إسعاف",
+    "دُرّب"
+   ],
+   "answer": 2,
+   "explanation": "التدريب وحقيبة الإسعاف وخطة الإخلاء كلها تناقض ترك المصابين بلا إسعاف.",
+   "id": "q-gra-verb-0050",
    "track": "graduates",
    "section": "verbal"
   },
@@ -527,7 +815,7 @@
    ],
    "answer": 3,
    "explanation": "النص يذكر أن العمل المرن «يرفع الرضا الوظيفي ويقلل الانقطاع عن العمل».",
-   "id": "q-gra-verb-0033",
+   "id": "q-gra-verb-0051",
    "track": "graduates",
    "section": "verbal"
   },
@@ -544,7 +832,7 @@
    ],
    "answer": 2,
    "explanation": "النص يذكر أنه «يضعف أحياناً التواصل غير الرسمي بين الفرق».",
-   "id": "q-gra-verb-0034",
+   "id": "q-gra-verb-0052",
    "track": "graduates",
    "section": "verbal"
   },
@@ -561,7 +849,7 @@
    ],
    "answer": 1,
    "explanation": "النص ينص على أنها تفعل ذلك «لا لإثبات الانضباط بل لصناعة مساحة يلتقي فيها الموظفون».",
-   "id": "q-gra-verb-0035",
+   "id": "q-gra-verb-0053",
    "track": "graduates",
    "section": "verbal"
   },
@@ -578,7 +866,7 @@
    ],
    "answer": 3,
    "explanation": "الخلاصة في آخر النص: المرونة تنجح حين تُصمم معها لحظات لقاء مقصودة.",
-   "id": "q-gra-verb-0036",
+   "id": "q-gra-verb-0054",
    "track": "graduates",
    "section": "verbal"
   }
