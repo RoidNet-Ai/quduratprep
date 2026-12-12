@@ -27,7 +27,10 @@ void main() {
       for (final q in items) {
         final id = q['id'] as String;
         expect(ids.add(id), isTrue, reason: 'duplicate id $id in $path');
-        expect(prompts.add('${q['prompt']}'), isTrue, reason: 'duplicate prompt in $path: ${q['prompt']}');
+        // Reading questions legitimately repeat wording across passages, so the
+        // uniqueness key for them is the passage plus the prompt.
+        final key = q['type'] == 'reading' ? '${q['passage']}|${q['prompt']}' : '${q['prompt']}';
+        expect(prompts.add(key), isTrue, reason: 'duplicate prompt in $path: ${q['prompt']}');
 
         final options = (q['options'] as List).cast<String>();
         expect(options.length, 4, reason: 'id $id');

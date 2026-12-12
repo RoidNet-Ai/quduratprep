@@ -101,17 +101,27 @@ tap "$cx" "$bottom" 3
 shot 09-practice-feedback
 expect_change 08b-option-selected 09-practice-feedback
 
+# Leave the practice session (it is a full-screen route, so back, not a tab).
+adb shell input keyevent 4 || true
+sleep 3
+shot 09b-back-home
+expect_change 09-practice-feedback 09b-back-home
+
 # Error notebook tab (middle) and settings tab (left in RTL).
-tap "$((cx))" "$tab" 3
+tap "$cx" "$tab" 3
 shot 10-error-notebook
+expect_change 09b-back-home 10-error-notebook
 tap "$((W / 6))" "$tab" 3
 shot 11-settings
+expect_change 10-error-notebook 11-settings
 
 # A full mock: intro screen and the first real section question.
 tap "$((W * 5 / 6))" "$tab" 3
 tap "$cx" "$((H * 61 / 100))" 4
 shot 12-mock-intro
+expect_change 11-settings 12-mock-intro
 tap "$cx" "$bottom" 5
 shot 13-mock-section-one
+expect_change 12-mock-intro 13-mock-section-one
 
 ls -la "$out"
