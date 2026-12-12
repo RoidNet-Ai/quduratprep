@@ -162,7 +162,7 @@ echo "reached 09b-back-home: the view tree carries the home screen's weakest-typ
 # Bottom tabs, which sit at $tab: home on the right in RTL, the error notebook
 # in the middle and settings on the left.
 advance 09b-back-home 10-error-notebook "دفتر الأخطاء" "$tab" "$cx"
-advance 10-error-notebook 11-settings "تصفير" "$tab" "$((W / 6))"
+advance 10-error-notebook 11-settings "سياسة الخصوصية" "$tab" "$((W / 6))"
 
 # Back to home, then a full mock: its intro and the first section question.
 advance 11-settings 12-home-again "أضعف الأنواع" "$tab" "$((W * 5 / 6))"
