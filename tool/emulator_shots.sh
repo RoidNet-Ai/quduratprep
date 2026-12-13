@@ -63,6 +63,26 @@ tap_option() {
   return 1
 }
 
+# scroll_to <anchor text> [up|down] [max swipes]
+# Swipes in small steps until the anchor is in the view tree. A long list cannot
+# be reached with one blind swipe: the heading that a single swipe was tuned to
+# lands off screen the moment the content above it changes height.
+scroll_to() {
+  local anchor="$1" dir="${2:-up}" tries="${3:-8}" i
+  for i in $(seq 1 "$tries"); do
+    if on_screen "$anchor"; then
+      return 0
+    fi
+    if [ "$dir" = up ]; then
+      adb shell input swipe "$((W/2))" 1600 "$((W/2))" 900 250 || true
+    else
+      adb shell input swipe "$((W/2))" 900 "$((W/2))" 1600 250 || true
+    fi
+    sleep 1
+  done
+  on_screen "$anchor"
+}
+
 # advance <next shot> <anchor text> <label of the control that leads there>
 # Taps the control by its label, then requires the anchor string to be on screen.
 # A step whose anchor never appears fails the run and attaches the view dump.
@@ -322,22 +342,32 @@ echo "reached 17-mock-results: the view tree carries the results title"
 # The mistakes list. A score alone is the old dead end; the results screen has
 # to hand back the questions that went wrong, and a section opened from there
 # has to land in practice. Both are asserted on the view tree, not on pixels.
-adb shell input swipe 540 1800 540 900 300 || true
-sleep 1
+scroll_to "أخطاؤك" up 8 || fail "the results screen has no mistakes section"
 shot 18-mock-mistakes
-on_screen "أخطاؤك" || fail "the results screen has no mistakes section; see 18-mock-mistakes.png"
 echo "reached 18-mock-mistakes: the results screen carries the mistakes heading"
 
-if tap_label "أعد هذا القسم"; then
-  sleep 3
-  if on_screen "تحقق من الإجابة"; then
-    shot 19-mock-review-practice
-    echo "reached 19-mock-review-practice: a section opened from the mistakes list lands in practice"
+if scroll_to "أعد هذا القسم" up 8; then
+  # The end of the list: the back-to-home button only exists below it.
+  scroll_to "العودة إلى الرئيسية" up 14 || fail "the mistakes list never reached the end of the results screen"
+  shot 18b-mock-mistakes-bottom
+  echo "reached 18b-mock-mistakes-bottom: the list runs to the end of the results screen"
+
+  scroll_to "أعد هذا القسم" down 14 || fail "the redo control went missing on the way back up the mistakes list"
+  if tap_label "أعد هذا القسم"; then
+    sleep 3
+    if on_screen "تحقق من الإجابة"; then
+      shot 19-mock-review-practice
+      echo "reached 19-mock-review-practice: a section opened from the mistakes list lands in practice"
+    else
+      fail "the redo control on the mistakes list did not open practice; see 18-mock-mistakes.png"
+    fi
   else
-    fail "the redo control on the mistakes list did not open practice; see 18-mock-mistakes.png"
+    fail "the redo control could not be tapped"
   fi
 elif on_screen "كل إجاباتك صحيحة، لا شيء للمراجعة."; then
   echo "NOTE: this sitting had no wrong answers, so the redo path was not exercised on this run"
+  scroll_to "العودة إلى الرئيسية" up 14 || fail "the results screen never reached its end"
+  shot 18b-mock-mistakes-bottom
 else
   fail "the mistakes list showed neither a card to redo nor the no-mistakes line"
 fi
