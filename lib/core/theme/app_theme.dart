@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Study identity: deep teal ink, warm paper, amber accent. Rounded cards,
@@ -14,6 +15,18 @@ class AppColors {
 }
 
 class AppTheme {
+  /// The system bar style that matches the page behind the transparent app bar.
+  static SystemUiOverlayStyle overlayStyle(Brightness brightness) {
+    final dark = brightness == Brightness.dark;
+    return SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      statusBarIconBrightness: dark ? Brightness.light : Brightness.dark,
+      statusBarBrightness: dark ? Brightness.dark : Brightness.light,
+      systemNavigationBarColor: dark ? const Color(0xFF0B1E1C) : AppColors.paper,
+      systemNavigationBarIconBrightness: dark ? Brightness.light : Brightness.dark,
+    );
+  }
+
   static ThemeData build(Brightness brightness, {bool arabic = false}) {
     final dark = brightness == Brightness.dark;
     final scheme = ColorScheme.fromSeed(
@@ -40,6 +53,11 @@ class AppTheme {
         backgroundColor: Colors.transparent,
         foregroundColor: dark ? AppColors.paper : AppColors.ink,
         elevation: 0,
+        // The bar is transparent over the page, so Flutter cannot infer the
+        // surface it sits on and would draw light icons over the cream page,
+        // which nearly hides the clock and battery. State the style explicitly
+        // and follow the page colour in both themes.
+        systemOverlayStyle: overlayStyle(brightness),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
