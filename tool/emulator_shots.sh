@@ -205,11 +205,15 @@ button_ready() {
   return 1
 }
 
-# Press the button that leaves this question, whichever label it carries.
+# Press the button that leaves this question, using the dump already in hand so
+# a question costs one view dump instead of two. The mock is 120 questions, and
+# every dump is about a second and a half.
 press_forward() {
-  local label
+  local label xy
   for label in "السؤال التالي" "أنهِ القسم" "متابعة" "واعرض النتيجة"; do
-    if tap_label "$label"; then
+    if xy=$(python3 tool/find_node.py "$out/ui-now.xml" "$label"); then
+      set -- $xy
+      adb shell input tap "$1" "$2" || true
       return 0
     fi
   done
@@ -221,11 +225,17 @@ press_forward() {
 # a different height for a one-line and a two-line question, so it is never a
 # coordinate in this script.
 answer_section() {
-  local i answered option
+  local i answered option xy
   for i in $(seq 1 24); do
     answered=0
     for option in 1 2 3 4; do
-      tap_option "$option" || fail "no answer option on question $i of the section"
+      # The dump from the previous step already shows this question.
+      if xy=$(python3 tool/find_option.py "$out/ui-now.xml" "$option"); then
+        set -- $xy
+        adb shell input tap "$1" "$2" || true
+      else
+        fail "no answer option $option on question $i of the section"
+      fi
       sleep 0.5
       dump_ui
       if button_ready; then
@@ -236,6 +246,8 @@ answer_section() {
     [ "$answered" = 1 ] || fail "no answer would register on question $i of the section"
     press_forward || fail "no button to leave question $i of the section"
     sleep 0.8
+    # Leave the next question's view tree ready for the next iteration.
+    dump_ui
   done
   # The last answer records 24 results before the next screen appears.
   sleep 4
