@@ -120,11 +120,14 @@ class HomePage extends ConsumerWidget {
                           spacing: 8,
                           runSpacing: 8,
                           children: [
+                            // A chip reads as a control, so it acts like one:
+                            // it opens a practice set of that type.
                             for (final type in weak)
-                              Chip(
+                              ActionChip(
                                 label: Text(s.typeLabel(type)),
                                 backgroundColor: AppColors.teal.withValues(alpha: 0.1),
                                 side: BorderSide.none,
+                                onPressed: () => context.push('/practice', extra: PracticeArgs(mode: 'type', type: type)),
                               ),
                           ],
                         ),

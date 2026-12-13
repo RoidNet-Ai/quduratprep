@@ -58,11 +58,23 @@ class ErrorsPage extends ConsumerWidget {
                 spacing: 8,
                 runSpacing: 8,
                 children: [
+                  // Tapping a type drills only those mistakes, so the count
+                  // chips are controls rather than decoration.
                   for (final entry in byType.entries)
-                    Chip(
+                    ActionChip(
                       label: Text('${s.typeLabel(entry.key)}${s.t('sep')}${s.d('${entry.value}')}'),
                       backgroundColor: AppColors.sand,
                       side: BorderSide.none,
+                      onPressed: () => context.push(
+                        '/practice',
+                        extra: PracticeArgs(
+                          mode: 'errors',
+                          ids: [
+                            for (final q in items)
+                              if (q.type == entry.key) q.id,
+                          ],
+                        ),
+                      ),
                     ),
                 ],
               ),

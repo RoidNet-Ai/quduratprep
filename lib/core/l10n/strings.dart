@@ -21,6 +21,8 @@ class Strings {
   /// The Arabic table, for the guard test that keeps Latin digits out of it.
   static Map<String, String> get arabicTable => _table['ar']!;
 
+  static Map<String, String> get englishTable => _table['en']!;
+
   String typeLabel(String type) => t('type_$type');
 
   static const Map<String, Map<String, String>> _table = {
@@ -157,6 +159,14 @@ class Strings {
       'type_age': 'Word problems',
       'type_workers': 'Proportions',
       'type_data': 'Data interpretation',
+      'type_successive_pct': 'Successive percentages',
+      'type_mixture': 'Mixtures',
+      'type_avg_speed': 'Speed and distance',
+      'type_clock_angle': 'Clock angles',
+      'type_alt_series': 'Alternating series',
+      'type_venn': 'Sets',
+      'type_probability': 'Probability',
+      'type_profit': 'Profit and cost',
       'featureBank': 'Every question comes with a written explanation.',
       'featureMock': 'A full mock in the real exam shape, section by section.',
       'featureErrors': 'Missed questions wait in your notebook until you get them right.',
@@ -295,6 +305,14 @@ class Strings {
       'type_age': 'المسائل اللفظية',
       'type_workers': 'التناسب',
       'type_data': 'تحليل البيانات',
+      'type_successive_pct': 'النسب المتتالية',
+      'type_mixture': 'المزائج',
+      'type_avg_speed': 'السرعة والمسافة',
+      'type_clock_angle': 'زوايا الساعة',
+      'type_alt_series': 'المتتابعات',
+      'type_venn': 'المجموعات',
+      'type_probability': 'الاحتمالات',
+      'type_profit': 'الربح والتكلفة',
       'featureBank': 'كل سؤال مع شرح مكتوب له.',
       'featureMock': 'محاكاة كاملة بالشكل الرسمي، قسماً بعد قسم.',
       'featureErrors': 'السؤال الذي تخطئ فيه يبقى في دفترك حتى تجيب عنه صحيحاً.',

@@ -26,6 +26,12 @@ class SessionBuilder {
     return scored.take(limit).map((e) => e.key).toList();
   }
 
+  /// A set drawn from one question type, for a weakest-type chip.
+  List<Question> ofType(String type, {int count = 20}) {
+    final pool = _pool.where((q) => q.type == type).toList()..shuffle(_random);
+    return pool.take(count).toList();
+  }
+
   /// A daily set: a few known mistakes first, then a weighted mix.
   List<Question> daily({int count = 20}) {
     final picked = <Question>[];

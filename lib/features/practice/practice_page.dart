@@ -10,11 +10,15 @@ import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 
 class PracticeArgs {
-  const PracticeArgs({this.mode = 'daily', this.ids});
+  const PracticeArgs({this.mode = 'daily', this.ids, this.type});
 
-  /// 'daily' builds a mixed set; 'errors' works the notebook.
+  /// 'daily' builds a mixed set; 'errors' works the notebook; 'type' drills one
+  /// question type, which is what a weakest-type chip on the home screen asks for.
   final String mode;
   final List<String>? ids;
+
+  /// The question type to drill when [mode] is 'type'.
+  final String? type;
 }
 
 /// One question at a time, feedback and explanation after the check, and the
@@ -43,6 +47,8 @@ class _PracticePageState extends ConsumerState<PracticePage> {
       _session = widget.args.ids!.map((id) => byId[id]).whereType<Question>().toList();
     } else if (widget.args.mode == 'errors') {
       _session = builder.fromErrors();
+    } else if (widget.args.mode == 'type' && widget.args.type != null) {
+      _session = builder.ofType(widget.args.type!);
     } else {
       _session = builder.daily();
     }

@@ -4,6 +4,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:quduratprep/core/l10n/strings.dart';
 
 const _files = [
   'assets/questions/general_verbal.json',
@@ -96,6 +97,27 @@ void main() {
         final data = jsonDecode(await rootBundle.loadString('assets/questions/${track}_$section.json')) as Map<String, dynamic>;
         expect((data['items'] as List), isNotEmpty, reason: '$track $section');
       }
+    }
+  });
+
+  test('every question type has its own label', () async {
+    // A type without a label renders its raw key in the chips, which is how
+    // "type_clock_angle" reached a screen once.
+    final types = <String>{};
+    for (final path in _files) {
+      final raw = await rootBundle.loadString(path);
+      final items = (jsonDecode(raw) as Map<String, dynamic>)['items'] as List;
+      for (final item in items) {
+        types.add((item as Map<String, dynamic>)['type'] as String);
+      }
+    }
+    expect(types, isNotEmpty);
+    for (final type in types) {
+      final arabic = Strings.arabicTable['type_$type'];
+      final english = Strings.englishTable['type_$type'];
+      expect(arabic, isNotNull, reason: 'no Arabic label for question type $type');
+      expect(arabic, isNot('type_$type'), reason: 'the Arabic label for $type is its own key');
+      expect(english, isNotNull, reason: 'no English label for question type $type');
     }
   });
 }
