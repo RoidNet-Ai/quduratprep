@@ -84,9 +84,10 @@ List<String> _silentTargets(WidgetTester tester) {
   return offenders;
 }
 
-Future<void> _answerSection(WidgetTester tester) async {
+Future<void> _answerSection(WidgetTester tester, {bool correct = true}) async {
   for (var i = 0; i < 24; i++) {
-    await tester.tap(find.text('أ').first);
+    // The synthetic question's answer is the first option, so 'ب' is wrong.
+    await tester.tap(find.text(correct ? 'أ' : 'ب').first);
     await tester.pump(const Duration(milliseconds: 30));
     final next = find.text('السؤال التالي').evaluate().isNotEmpty
         ? find.text('السؤال التالي')
@@ -108,8 +109,14 @@ void main() {
     await tester.tap(find.text('ابدأ القسم الأول'));
     await tester.pumpAndSettle();
 
+    // Sections one, three and five answered right, two and four answered wrong,
+    // so every row has its own expected number rather than all five agreeing
+    // with a total that could still be right if two rows were swapped.
+    // Deliberately not a palindrome, so a reversed or shifted list of sections
+    // cannot pass by accident.
+    const correctPerSection = [true, false, false, true, false];
     for (var section = 0; section < 5; section++) {
-      await _answerSection(tester);
+      await _answerSection(tester, correct: correctPerSection[section]);
       if (section < 4) {
         expect(find.text('انتهى القسم'), findsOneWidget, reason: 'section ${section + 1} did not end');
         await tester.tap(find.text('ابدأ القسم التالي'));
@@ -119,9 +126,19 @@ void main() {
 
     expect(find.text('نتيجة المحاكاة'), findsOneWidget, reason: 'the results screen did not render');
     _expectNoLatinDigits(tester, 'results');
-    // Every question was answered with its correct option, so the score must be
-    // 120 of 120: a score that renders but is wrong is its own defect.
-    expect(find.textContaining('١٢٠ من ١٢٠'), findsOneWidget, reason: 'the score does not match the answers');
+    // Two sections right and three wrong: 48 of 120 overall, and each row must
+    // carry its own section's number.
+    expect(find.textContaining('٤٨ من ١٢٠'), findsOneWidget, reason: 'the total does not match the answers');
+    // Row by row, in order: a section's number landing on another section's row
+    // still adds up to the same total, so the order is what has to hold.
+    final rowPattern = RegExp(r'^[٠-٩]+/[٠-٩]+$');
+    final rows = tester
+        .widgetList<Text>(find.byType(Text))
+        .map((w) => w.data ?? '')
+        .where(rowPattern.hasMatch)
+        .toList();
+    expect(rows, ['٢٤/٢٤', '٠/٢٤', '٠/٢٤', '٢٤/٢٤', '٠/٢٤'],
+        reason: 'the per-section rows do not match the answers per section: $rows');
   });
 
   testWidgets('the practice exit dialog is named and reads plainly', (tester) async {
