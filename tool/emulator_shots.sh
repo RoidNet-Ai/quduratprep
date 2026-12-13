@@ -11,7 +11,7 @@ set -uo pipefail
 
 pkg=com.roidnet.quduratprep
 out=build/emulator-shots
-mkdir -p "$out"
+mkdir -p "$out" "$out/dumps"
 
 shot() {
   adb exec-out screencap -p > "$out/$1.png" || true
@@ -27,13 +27,6 @@ dump_ui() {
 on_screen() {
   dump_ui
   python3 tool/has_text.py "$out/ui-now.xml" "$1"
-}
-
-# Two captures are the same screen when the app area matches. The status bar and
-# the system button strip are cropped out: the clock ticks every minute, and a
-# minute rolling over must never look like navigation.
-same() {
-  python3 tool/same_screen.py "$out/$1.png" "$out/$2.png"
 }
 
 # A real tap, then a same-point press if the emulator drops the first one.
@@ -72,6 +65,7 @@ advance() {
     adb exec-out screencap -p > "$out/$next.png" || true
     if on_screen "$anchor"; then
       echo "reached $next: the view tree carries \"$anchor\" (attempt $attempt, $mode at $x,$ty)"
+      cp "$out/ui-now.xml" "$out/dumps/$next.xml" 2>/dev/null || true
       return 0
     fi
     echo "not $next yet, attempt $attempt ($mode at $x,$ty): \"$anchor\" is not on screen"
