@@ -11,16 +11,20 @@ BOUNDS = re.compile(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]")
 OPTION = re.compile(r"^[أ-ي]\s*\n")
 
 
-def main(path: str) -> int:
+def main(path: str, index: int = 1) -> int:
     try:
         root = ET.parse(path).getroot()
     except Exception:
         return 1
+    seen = 0
     for node in root.iter("node"):
         blob = ((node.get("text") or "") + "\n" + (node.get("content-desc") or "")).strip()
         if OPTION.match(blob):
             match = BOUNDS.match(node.get("bounds") or "")
             if not match:
+                continue
+            seen += 1
+            if seen < index:
                 continue
             left, top, right, bottom = (int(v) for v in match.groups())
             print((left + right) // 2, (top + bottom) // 2)
@@ -29,4 +33,4 @@ def main(path: str) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 1))

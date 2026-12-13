@@ -51,11 +51,11 @@ tap_label() {
   return 1
 }
 
-# Tap the first answer option on screen, wherever the layout put it.
+# Tap the nth answer option on screen, wherever the layout put it.
 tap_option() {
-  local xy
+  local index="${1:-1}" xy
   dump_ui
-  if xy=$(python3 tool/find_option.py "$out/ui-now.xml"); then
+  if xy=$(python3 tool/find_option.py "$out/ui-now.xml" "$index"); then
     set -- $xy
     adb shell input tap "$1" "$2" || true
     return 0
@@ -196,12 +196,13 @@ echo "the mock clock counted down from $first to $second"
 # a different height for a one-line and a two-line question, so it is never a
 # coordinate in this script.
 answer_section() {
-  local i answered
+  local i answered option
   for i in $(seq 1 24); do
     answered=0
-    for _ in 1 2 3; do
-      tap_option || fail "no answer option on question $i of the section"
+    for option in 1 2 3 4; do
+      tap_option "$option" || fail "no answer option on question $i of the section"
       sleep 0.5
+      dump_ui
       if python3 tool/button_state.py "$out/ui-now.xml" "السؤال التالي" ||
          python3 tool/button_state.py "$out/ui-now.xml" "واعرض النتيجة"; then
         answered=1
