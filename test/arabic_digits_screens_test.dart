@@ -107,6 +107,8 @@ void main() {
         final texts = <String>[
           item['prompt'] as String? ?? '',
           item['explanation'] as String? ?? '',
+          item['passage'] as String? ?? '',
+          item['passage'] as String? ?? '',
           ...(item['options'] as List? ?? const []).cast<String>(),
         ];
         for (final text in texts) {

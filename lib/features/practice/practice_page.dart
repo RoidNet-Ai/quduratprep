@@ -134,7 +134,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
                       Container(
                         padding: const EdgeInsets.all(16),
                         decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
-                        child: Text(q.passage!, style: const TextStyle(fontSize: 15, height: 1.9)),
+                        child: Text(s.d(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
                       ),
                     ],
                     const SizedBox(height: 12),

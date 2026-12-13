@@ -257,7 +257,7 @@ class _MockPageState extends ConsumerState<MockPage> {
             padding: const EdgeInsets.all(16),
             margin: const EdgeInsets.only(bottom: 12),
             decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
-            child: Text(q.passage!, style: const TextStyle(fontSize: 15, height: 1.9)),
+            child: Text(s.d(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
           ),
         Text(s.d(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
         const SizedBox(height: 18),

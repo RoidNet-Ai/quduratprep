@@ -16,8 +16,14 @@ void main() {
     expect(ar.count(11, 'question'), '١١ سؤالاً');
     expect(ar.count(20, 'question'), '٢٠ سؤالاً');
     expect(ar.count(100, 'question'), '١٠٠ سؤالاً');
-    // 103 is few again in Arabic, because the rule looks at the last two digits.
+    // Only the number one itself is one: a hundred and one is not, and a
+    // hundred and two is not the dual either. The rule reads the last two
+    // digits, so 103 is few again.
+    expect(ar.count(101, 'question'), '١٠١ سؤالاً');
+    expect(ar.count(102, 'question'), '١٠٢ سؤالاً');
     expect(ar.count(103, 'question'), '١٠٣ أسئلة');
+    expect(ar.count(201, 'minute'), '٢٠١ دقيقة');
+    expect(ar.count(102, 'day'), '١٠٢ يوماً');
   });
 
   test('minutes and days follow the same rule', () {
