@@ -28,7 +28,17 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
-      - run: flutter build apk --debug
+      # Maven Central rate-limits a fresh runner (HTTP 429 on the Kotlin plugin
+      # BOM), which fails a build that is fine. One clean retry, the same as the
+      # emulator job; a real build error still fails.
+      - name: Build debug APK
+        run: |
+          flutter build apk --debug || {
+            echo "first build failed, retrying once after clean"
+            flutter clean
+            flutter pub get
+            flutter build apk --debug
+          }
 
   # Manual only: the real app on a real Android, screenshots as the evidence.
   emulator:
