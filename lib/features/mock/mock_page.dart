@@ -139,7 +139,7 @@ class _MockPageState extends ConsumerState<MockPage> {
         title: Text(s.t('mockTitle')),
         leading: _phase == _Phase.done
             ? null
-            : IconButton(icon: const Icon(Icons.close), onPressed: () => _confirmExit(s)),
+            : IconButton(tooltip: s.t('close'), icon: const Icon(Icons.close), onPressed: () => _confirmExit(s)),
         actions: [
           if (_phase == _Phase.question)
             Padding(

@@ -84,7 +84,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.args.mode == 'errors' ? s.t('reviewErrors') : s.t('practiceTitle')),
-        leading: IconButton(icon: const Icon(Icons.close), onPressed: () => _confirmExit(context, s)),
+        leading: IconButton(tooltip: s.t('close'), icon: const Icon(Icons.close), onPressed: () => _confirmExit(context, s)),
       ),
       body: bankAsync.when(
         loading: () => Center(child: Text(s.t('loading'))),
