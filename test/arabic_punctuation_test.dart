@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:quduratprep/core/l10n/digits.dart';
 import 'package:quduratprep/core/l10n/strings.dart';
 
 /// Two Arabic punctuation traps: a sentence that ends on the Arabic comma
@@ -43,7 +44,10 @@ void main() {
     Strings.arabicTable.forEach((key, value) {
       if (key == 'sep') return;
       checked++;
-      final problems = _problems(value);
+      // Check the string as the student reads it: through the digit converter,
+      // which is where a full stop once turned into a decimal separator.
+      final shown = arabicDigits(value);
+      final problems = _problems(value) + _problems(shown);
       if (problems.isNotEmpty) failures.add('$key: ${problems.join(', ')}');
     });
     expect(checked, greaterThan(100));

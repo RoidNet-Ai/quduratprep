@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'package:flutter/services.dart';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -68,6 +70,40 @@ void main() {
     _expectNoLatinDigits(tester, 'home');
   });
 
+
+  test('every bank string is Arabic-Indic once formatted', () async {
+    // The bank is an asset file, not code: its text reaches the screen through
+    // the digit formatter or not at all. This checks the formatter on every
+    // string in the bank, so a screen nobody remembered to visit cannot hide a
+    // Latin digit inside a question.
+    final s = Strings('ar');
+    var checked = 0;
+    final offenders = <String>[];
+    for (final path in const [
+      'assets/questions/general_verbal.json',
+      'assets/questions/general_quant.json',
+      'assets/questions/graduates_verbal.json',
+      'assets/questions/graduates_quant.json',
+    ]) {
+      final raw = await rootBundle.loadString(path);
+      final items = (jsonDecode(raw) as Map<String, dynamic>)['items'] as List;
+      for (final item in items.cast<Map<String, dynamic>>()) {
+        final texts = <String>[
+          item['prompt'] as String? ?? '',
+          item['explanation'] as String? ?? '',
+          ...(item['options'] as List? ?? const []).cast<String>(),
+        ];
+        for (final text in texts) {
+          checked++;
+          final shown = s.d(text);
+          if (_latinDigit.hasMatch(shown)) offenders.add('${item['id']}: $shown');
+        }
+      }
+    }
+    expect(checked, greaterThan(4000));
+    expect(offenders, isEmpty, reason: offenders.take(5).join(' | '));
+  });
+
   testWidgets('the practice question screen shows no Latin digits', (tester) async {
     await _pump(
       tester,
@@ -79,5 +115,38 @@ void main() {
     // digits; say that plainly instead of reporting it as a digit defect.
     expect(find.text('تحقق من الإجابة'), findsOneWidget, reason: 'the practice screen did not render a question');
     _expectNoLatinDigits(tester, 'practice');
+  });
+
+  testWidgets('the mock question screen shows no Latin digits', (tester) async {
+    await _pump(
+      tester,
+      const Progress(onboarded: true, disclaimerAccepted: true, localeCode: 'ar'),
+    );
+    await tester.tap(find.text('ابدأ المحاكاة'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('ابدأ القسم الأول'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('السؤال'), findsWidgets, reason: 'the mock question did not render');
+    _expectNoLatinDigits(tester, 'mock question');
+  });
+
+  testWidgets('the notebook shows no Latin digits in a question it lists', (tester) async {
+    // The notebook renders bank text straight from the asset, which is where a
+    // missing conversion hides: pick a quantitative question so the prompt is
+    // certain to carry digits.
+    final bank = (await tester.runAsync(Bank.load))!;
+    final question = bank.track('general').firstWhere((q) => RegExp(r'[0-9]').hasMatch(q.prompt));
+    await _pump(
+      tester,
+      Progress(
+        onboarded: true,
+        disclaimerAccepted: true,
+        localeCode: 'ar',
+        wrongIds: [question.id],
+      ),
+    );
+    await tester.tap(find.text('أخطائي'));
+    await tester.pumpAndSettle();
+    _expectNoLatinDigits(tester, 'error notebook');
   });
 }

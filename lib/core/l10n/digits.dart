@@ -5,16 +5,19 @@
 /// student reads.
 const List<String> arabicIndicDigits = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
 
-/// Converts every ASCII digit (and the decimal point) in [value] to the
-/// Arabic-Indic form. Percent signs and thousands separators are kept as the
-/// Arabic convention expects them.
+/// Converts every ASCII digit in [value] to the Arabic-Indic form, and the
+/// decimal point to ٫ only when it sits between two digits. A full stop that
+/// ends a sentence stays a full stop: turning every dot into a decimal
+/// separator makes Arabic sentences end in a comma-shaped mark.
 String arabicDigits(String value) {
   final buffer = StringBuffer();
-  for (final char in value.split('')) {
+  final chars = value.split('');
+  for (var i = 0; i < chars.length; i++) {
+    final char = chars[i];
     final code = char.codeUnitAt(0);
     if (code >= 0x30 && code <= 0x39) {
       buffer.write(arabicIndicDigits[code - 0x30]);
-    } else if (char == '.') {
+    } else if (char == '.' && i > 0 && i + 1 < chars.length && _isAsciiDigit(chars[i - 1]) && _isAsciiDigit(chars[i + 1])) {
       buffer.write('٫');
     } else if (char == '%') {
       buffer.write('٪');
@@ -23,6 +26,11 @@ String arabicDigits(String value) {
     }
   }
   return buffer.toString();
+}
+
+bool _isAsciiDigit(String char) {
+  final code = char.codeUnitAt(0);
+  return code >= 0x30 && code <= 0x39;
 }
 
 /// True when [value] contains any Latin digit, used by the guard test.

@@ -100,7 +100,7 @@ class _ErrorTile extends ConsumerWidget {
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
         title: Text(
-          question.prompt.replaceAll('\n', ' '),
+          s.d(question.prompt.replaceAll('\n', ' ')),
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
           style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600, height: 1.5),
