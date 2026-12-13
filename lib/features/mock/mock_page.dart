@@ -341,7 +341,7 @@ class _MockPageState extends ConsumerState<MockPage> {
                   ),
                 ),
                 const SizedBox(width: 10),
-                Text(s.d('${_sectionCorrect[i]}/24'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                Text(s.d('${_sectionCorrect[i]}/${AppConfig.questionsPerSection}'), style: const TextStyle(fontWeight: FontWeight.w800)),
               ],
             ),
           ),
