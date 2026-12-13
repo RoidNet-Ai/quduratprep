@@ -191,6 +191,31 @@ if [ "$first" -lt 0 ] || [ "$second" -lt 0 ] || [ "$second" -ge "$first" ]; then
 fi
 echo "the mock clock counted down from $first to $second"
 
+# The button that leaves a question is labelled by position: السؤال التالي while
+# questions remain, أنهِ القسم on the last question of a section, واعرض النتيجة on
+# the last question of the mock. Any of them turning enabled proves the answer
+# registered.
+button_ready() {
+  local label
+  for label in "السؤال التالي" "أنهِ القسم" "متابعة" "واعرض النتيجة"; do
+    if python3 tool/button_state.py "$out/ui-now.xml" "$label"; then
+      return 0
+    fi
+  done
+  return 1
+}
+
+# Press the button that leaves this question, whichever label it carries.
+press_forward() {
+  local label
+  for label in "السؤال التالي" "أنهِ القسم" "متابعة" "واعرض النتيجة"; do
+    if tap_label "$label"; then
+      return 0
+    fi
+  done
+  return 1
+}
+
 # Answer a whole section: select an option, prove the next button turned enabled,
 # then press that button at the centre the view tree reports. The button sits at
 # a different height for a one-line and a two-line question, so it is never a
@@ -203,16 +228,13 @@ answer_section() {
       tap_option "$option" || fail "no answer option on question $i of the section"
       sleep 0.5
       dump_ui
-      if python3 tool/button_state.py "$out/ui-now.xml" "السؤال التالي" ||
-         python3 tool/button_state.py "$out/ui-now.xml" "واعرض النتيجة"; then
+      if button_ready; then
         answered=1
         break
       fi
     done
     [ "$answered" = 1 ] || fail "no answer would register on question $i of the section"
-    if ! tap_label "السؤال التالي"; then
-      tap_label "واعرض النتيجة" || fail "no next button on question $i of the section"
-    fi
+    press_forward || fail "no button to leave question $i of the section"
     sleep 0.8
   done
   # The last answer records 24 results before the next screen appears.

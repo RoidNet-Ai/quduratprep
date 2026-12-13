@@ -293,7 +293,11 @@ class _MockPageState extends ConsumerState<MockPage> {
         const SizedBox(height: 10),
         FilledButton(
           onPressed: _selected == null ? null : _next,
-          child: Text(_index + 1 >= AppConfig.questionsPerSection ? s.t('continueLabel') : s.t('nextQuestion')),
+          child: Text(
+            _index + 1 < AppConfig.questionsPerSection
+                ? s.t('nextQuestion')
+                : (_section + 1 >= AppConfig.mockSections ? s.t('submitMock') : s.t('endSection')),
+          ),
         ),
       ],
     );
