@@ -157,6 +157,30 @@ advance 07-home "أضعف الأنواع" "متابعة"
 advance 08-practice-question "تحقق من الإجابة" "ابدأ التدريب"
 sleep 2
 shot 08a-practice-settled
+
+# The options sit in a list above the pinned check button. Scroll that list to
+# its end and prove the last option clears the button: an option that can never
+# be fully read is a question the student answers blind. The comparison is
+# geometric, from the view tree, not a guess about a screenshot.
+adb shell input swipe "$((W/2))" 1500 "$((W/2))" 600 250 || true
+sleep 1
+adb shell input swipe "$((W/2))" 1500 "$((W/2))" 600 250 || true
+sleep 1
+shot 08c-practice-bottom
+dump_ui
+opt_box=$(python3 tool/option_box.py "$out/ui-now.xml" 4) || fail "the fourth option is not on screen after scrolling the options to the end"
+btn_box=$(python3 tool/node_box.py "$out/ui-now.xml" "تحقق من الإجابة") || fail "no check button after scrolling the options"
+read -r _ _ _ opt_bottom <<< "$opt_box"
+read -r _ btn_top _ _ <<< "$btn_box"
+echo "fourth option bottom ${opt_bottom}, check button top ${btn_top}"
+[ "$opt_bottom" -le "$btn_top" ] || fail "the fourth option runs under the check button (option bottom ${opt_bottom}, button top ${btn_top}): the last answer cannot be read in full"
+echo "reached 08c-practice-bottom: the fourth option clears the pinned check button"
+# Back to the top of the question for the next step.
+adb shell input swipe "$((W/2))" 600 "$((W/2))" 1500 250 || true
+sleep 1
+adb shell input swipe "$((W/2))" 600 "$((W/2))" 1500 250 || true
+sleep 1
+
 select_option
 advance 09-practice-feedback "الشرح" "تحقق من الإجابة"
 
