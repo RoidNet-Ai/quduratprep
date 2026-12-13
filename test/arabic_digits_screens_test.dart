@@ -75,6 +75,9 @@ void main() {
     );
     await tester.tap(find.text('ابدأ التدريب'));
     await tester.pumpAndSettle();
+    // A screen that failed to build shows its error text, which carries Latin
+    // digits; say that plainly instead of reporting it as a digit defect.
+    expect(find.text('تحقق من الإجابة'), findsOneWidget, reason: 'the practice screen did not render a question');
     _expectNoLatinDigits(tester, 'practice');
   });
 }

@@ -14,6 +14,8 @@ import 'package:quduratprep/core/state/app_state.dart';
 /// an InkWell around an Icon as readily as an IconButton, which is how a card
 /// or a row gets written.
 List<String> silentTapTargets(WidgetTester tester) {
+  // The root owner has no semantics; the view's does.
+  // ignore: deprecated_member_use
   final owner = tester.binding.pipelineOwner.semanticsOwner;
   if (owner == null) return ['semantics tree is not available'];
   final offenders = <String>[];
