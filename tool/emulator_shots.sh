@@ -178,32 +178,50 @@ if [ "$first" -lt 0 ] || [ "$second" -lt 0 ] || [ "$second" -ge "$first" ]; then
 fi
 echo "the mock clock counted down from $first to $second"
 
-# Answer a whole section: pick the first option, then the next button, 24 times.
-# No screenshots inside the loop; the section break at the end is the proof.
+# Tap the control carrying a label, using the centre the view tree reports. The
+# next button moves with the length of the question, so a fixed y drifts off it.
+tap_label() {
+  local label="$1" xy
+  dump_ui
+  if xy=$(python3 tool/find_node.py "$out/ui-now.xml" "$label"); then
+    set -- $xy
+    adb shell input tap "$1" "$2" || true
+    return 0
+  fi
+  return 1
+}
+
+# Answer a whole section: select an option, prove the next button turned enabled,
+# then press it. The button sits at a different height for a one-line and a
+# two-line question, so its position comes from the view tree, never from a guess.
 answer_section() {
-  local i
+  local i y xy answered
   for i in $(seq 1 24); do
-    adb shell input tap "$cx" 722 || true
-    sleep 0.4
-    adb shell input tap "$cx" 1556 || true
-    sleep 0.7
+    answered=0
+    for y in 900 1010 800 1120; do
+      adb shell input tap "$cx" "$y" || true
+      sleep 0.4
+      dump_ui
+      if python3 tool/button_state.py "$out/ui-now.xml" "السؤال التالي" ||
+         python3 tool/button_state.py "$out/ui-now.xml" "واعرض النتيجة"; then
+        answered=1
+        break
+      fi
+    done
+    [ "$answered" = 1 ] || fail "no answer would register on question $i of the section"
+    if xy=$(python3 tool/find_node.py "$out/ui-now.xml" "السؤال التالي"); then
+      set -- $xy
+      adb shell input tap "$1" "$2" || true
+    elif xy=$(python3 tool/find_node.py "$out/ui-now.xml" "واعرض النتيجة"); then
+      set -- $xy
+      adb shell input tap "$1" "$2" || true
+    else
+      fail "no next button on question $i of the section"
+    fi
+    sleep 0.8
   done
   # The last answer records 24 results before the next screen appears.
   sleep 4
-}
-
-# Leave the section break. The button sits at the bottom of that screen; if the
-# break is still there afterwards, try a little higher before giving up.
-continue_section() {
-  local y
-  for y in "$bottom" "$((bottom - 90))" "$((bottom - 180))"; do
-    adb shell input tap "$cx" "$y" || true
-    sleep 3
-    if ! on_screen "انتهى القسم"; then
-      return 0
-    fi
-  done
-  fail "the section break would not clear"
 }
 
 # Section one ends after its twenty-fourth answer.
