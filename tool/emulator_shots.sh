@@ -170,6 +170,20 @@ echo "reached 09b-back-home: the view tree carries the home screen's weakest-typ
 # The bottom tabs carry their own labels, so they are tapped like anything else.
 advance 10-error-notebook "دفتر الأخطاء" "أخطائي"
 advance 11-settings "سياسة الخصوصية" "الإعدادات"
+# The dark theme, on the device, with the status bar following it. A theme is a
+# fact about pixels, so the frame's own brightness is the check: the light frame
+# must be light and the dark frame must be dark, or the theme did not apply.
+light=$(python3 tool/frame_luma.py "$out/11-settings.png")
+[ "$light" -gt 150 ] || fail "the light settings frame is not light (luma $light)"
+tap_label "داكن" || fail "no dark theme option on the settings screen"
+sleep 3
+shot 11b-settings-dark
+dark=$(python3 tool/frame_luma.py "$out/11b-settings-dark.png")
+[ "$dark" -lt 110 ] || fail "the dark theme frame is not dark (luma $dark)"
+echo "theme frames: light $light, dark $dark"
+tap_label "حسب النظام" || fail "no system theme option on the settings screen"
+sleep 3
+
 advance 12-home-again "أضعف الأنواع" "الرئيسية"
 advance 13-mock-intro "محاكاة بالشكل الرسمي" "ابدأ المحاكاة"
 advance 14-mock-section-one "القسم ١ من ٥" "ابدأ القسم الأول"
