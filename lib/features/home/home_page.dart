@@ -3,12 +3,12 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/billing/billing.dart';
-import '../../core/config/app_config.dart';
 import '../../core/data/bank.dart';
 import '../../core/data/session.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
+import '../paywall/free_limits.dart';
 import '../practice/practice_page.dart';
 
 class HomePage extends ConsumerWidget {
@@ -26,7 +26,7 @@ class HomePage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final s = context.s;
     final progress = ref.watch(progressProvider);
-    final billing = ref.watch(billingProvider);
+    ref.watch(billingProvider); // the free limits follow the store connection
     final bankAsync = ref.watch(bankProvider);
 
     return Scaffold(
@@ -40,8 +40,8 @@ class HomePage extends ConsumerWidget {
           final builder = SessionBuilder(bank, progress);
           final weak = builder.weakestTypes();
           final days = _daysLeft(progress.examDate);
-          final freePracticeUsed = billing.gating && progress.answeredToday >= AppConfig.freeQuestionsPerDay;
-          final freeMockUsed = billing.gating && progress.mocks.length >= AppConfig.freeMockExams;
+          final freePracticeUsed = FreeLimits.practiceUsed(ref);
+          final freeMockUsed = FreeLimits.mockUsed(ref);
 
           return ListView(
             padding: const EdgeInsets.fromLTRB(18, 4, 18, 28),
@@ -73,7 +73,7 @@ class HomePage extends ConsumerWidget {
                 action: s.t('startPractice'),
                 onTap: () async {
                   if (freePracticeUsed) {
-                    await _showLimit(context, ref, s.t('limitTitle'), s.t('limitBody'));
+                    await FreeLimits.showQuestionsUsed(context);
                     return;
                   }
                   if (context.mounted) context.push('/practice', extra: const PracticeArgs());
@@ -88,7 +88,7 @@ class HomePage extends ConsumerWidget {
                 action: freeMockUsed ? s.t('mockLocked') : s.t('startMock'),
                 onTap: () async {
                   if (freeMockUsed) {
-                    await _showLimit(context, ref, s.t('mockLimitTitle'), s.t('mockLimitBody'));
+                    await FreeLimits.showMockUsed(context);
                     return;
                   }
                   if (context.mounted) context.push('/mock');
@@ -148,26 +148,6 @@ class HomePage extends ConsumerWidget {
     );
   }
 
-  Future<void> _showLimit(BuildContext context, WidgetRef ref, String title, String body) async {
-    final s = context.s;
-    await showDialog<void>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(title),
-        content: Text(body),
-        actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(s.t('notNow'))),
-          FilledButton(
-            onPressed: () {
-              Navigator.pop(ctx);
-              context.push('/paywall');
-            },
-            child: Text(s.t('subscribe')),
-          ),
-        ],
-      ),
-    );
-  }
 }
 
 class _ActionCard extends StatelessWidget {

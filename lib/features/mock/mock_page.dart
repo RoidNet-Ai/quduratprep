@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/bank.dart';
 import '../../core/data/session.dart';
@@ -14,6 +15,7 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../practice/practice_page.dart';
+import '../paywall/free_limits.dart';
 import 'mock_review.dart';
 
 class MockArgs {
@@ -136,6 +138,7 @@ class _MockPageState extends ConsumerState<MockPage> {
   @override
   Widget build(BuildContext context) {
     final s = context.s;
+    ref.watch(billingProvider); // the free mock limit follows the store connection
     final bankAsync = ref.watch(bankProvider);
     return Scaffold(
       appBar: AppBar(
@@ -176,6 +179,10 @@ class _MockPageState extends ConsumerState<MockPage> {
   }
 
   Widget _intro(BuildContext context, Strings s, Bank bank) {
+    // The one free mock is checked here, at the start button, not only on the
+    // home card that opens this screen: a link into /mock must meet the same
+    // limit as a tap on the card.
+    final locked = FreeLimits.mockUsed(ref);
     return Padding(
       padding: const EdgeInsets.all(24),
       child: Column(
@@ -196,6 +203,10 @@ class _MockPageState extends ConsumerState<MockPage> {
           const Spacer(),
           FilledButton(
             onPressed: () {
+              if (locked) {
+                FreeLimits.showMockUsed(context);
+                return;
+              }
               final builder = SessionBuilder(
                 bank,
                 ref.read(progressProvider),
@@ -203,7 +214,7 @@ class _MockPageState extends ConsumerState<MockPage> {
               );
               _start(builder.mockSections());
             },
-            child: Text(s.t('mockStart')),
+            child: Text(locked ? s.t('mockLocked') : s.t('mockStart')),
           ),
         ],
       ),

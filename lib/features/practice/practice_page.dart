@@ -2,12 +2,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/billing/billing.dart';
 import '../../core/data/bank.dart';
 import '../../core/data/session.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
+import '../paywall/free_limits.dart';
 
 class PracticeArgs {
   const PracticeArgs({this.mode = 'daily', this.ids, this.type});
@@ -54,7 +56,14 @@ class _PracticePageState extends ConsumerState<PracticePage> {
     }
   }
 
-  Future<void> _check() async {
+  Future<void> _check(BuildContext context) async {
+    // The free limit is checked here, at the answer, not only on the home card
+    // that opened this set: a student who started with nineteen free questions
+    // left must not get a whole set out of the twenty-first.
+    if (FreeLimits.practiceUsed(ref)) {
+      await FreeLimits.showQuestionsUsed(context);
+      return;
+    }
     final q = _session![_index];
     final correct = _selected == q.answer;
     setState(() {
@@ -80,6 +89,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
   @override
   Widget build(BuildContext context) {
     final s = context.s;
+    ref.watch(billingProvider); // the free limit follows the store connection
     final bankAsync = ref.watch(bankProvider);
     return Scaffold(
       appBar: AppBar(
@@ -90,6 +100,11 @@ class _PracticePageState extends ConsumerState<PracticePage> {
         loading: () => Center(child: Text(s.t('loading'))),
         error: (e, _) => Center(child: Text('$e')),
         data: (bank) {
+          // Reached from a notification or a link rather than the home card, the
+          // set still refuses to open on a used-up day.
+          if (_session == null && FreeLimits.practiceUsed(ref)) {
+            return _limit(context, s);
+          }
           _build(bank);
           final session = _session ?? const <Question>[];
           if (session.isEmpty) {
@@ -180,7 +195,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
                         child: Text(_index + 1 >= session.length ? s.t('seeResults') : s.t('nextQuestion')),
                       )
                     : FilledButton(
-                        onPressed: _selected == null ? null : _check,
+                        onPressed: _selected == null ? null : () => _check(context),
                         child: Text(s.t('checkAnswer')),
                       ),
               ),
@@ -209,6 +224,33 @@ class _PracticePageState extends ConsumerState<PracticePage> {
           Text(s.t('accuracy'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16)),
           const SizedBox(height: 28),
           FilledButton(onPressed: () => context.go('/home'), child: Text(s.t('backToHome'))),
+        ],
+      ),
+    );
+  }
+
+  /// The day's free questions are used up: the set does not open, and the way
+  /// out is the paywall or the home screen, not a question the student answers
+  /// and is then refused at.
+  Widget _limit(BuildContext context, Strings s) {
+    return Padding(
+      padding: const EdgeInsets.all(24),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const Icon(Icons.hourglass_empty, size: 64, color: AppColors.amber),
+          const SizedBox(height: 18),
+          Text(
+            s.t('limitTitle'),
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 10),
+          Text(s.t('limitBody'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, height: 1.7)),
+          const SizedBox(height: 26),
+          FilledButton(onPressed: () => context.push('/paywall'), child: Text(s.t('subscribe'))),
+          TextButton(onPressed: () => context.go('/home'), child: Text(s.t('backToHome'))),
         ],
       ),
     );
