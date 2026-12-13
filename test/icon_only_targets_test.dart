@@ -89,7 +89,13 @@ void main() {
       tester,
       const Progress(onboarded: true, disclaimerAccepted: true, localeCode: 'ar'),
     );
+    expect(find.text('أضعف الأنواع'), findsOneWidget, reason: 'the home screen did not render');
     expect(silentTapTargets(tester), isEmpty, reason: 'home');
+    // A lazy list only builds what is visible, so the bottom gets its own pass.
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, -600));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('سؤالاً'), findsWidgets, reason: 'never reached the bottom of home');
+    expect(silentTapTargets(tester), isEmpty, reason: 'home (bottom)');
 
     await tester.tap(find.text('ابدأ التدريب'));
     await tester.pumpAndSettle();
@@ -102,11 +108,17 @@ void main() {
 
     await tester.tap(find.text('أخطائي'));
     await tester.pumpAndSettle();
+    expect(find.text('دفتر الأخطاء'), findsOneWidget, reason: 'the notebook did not render');
     expect(silentTapTargets(tester), isEmpty, reason: 'error notebook');
 
     await tester.tap(find.text('الإعدادات'));
     await tester.pumpAndSettle();
+    expect(find.text('سياسة الخصوصية'), findsOneWidget, reason: 'the settings screen did not render');
     expect(silentTapTargets(tester), isEmpty, reason: 'settings');
+    await tester.drag(find.byType(ListView).first, const Offset(0, -700));
+    await tester.pumpAndSettle();
+    expect(find.text('تصفير تقدّمي'), findsWidgets, reason: 'never reached the bottom of settings');
+    expect(silentTapTargets(tester), isEmpty, reason: 'settings (bottom)');
 
     // The about screen, one row down the settings list. The subscription row
     // only exists when the store is connected, so this test cannot reach the

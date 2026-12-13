@@ -39,6 +39,20 @@ Future<void> _pump(WidgetTester tester, Progress progress) async {
   await tester.pumpAndSettle();
 }
 
+/// Scroll the screen to its end in steps, checking every frame it shows. A
+/// lazy list only builds what is visible, so a check at the top says nothing
+/// about the rest of the screen.
+Future<void> _expectNoLatinDigitsDown(WidgetTester tester, String where, Finder last) async {
+  for (var i = 0; i < 6; i++) {
+    if (last.evaluate().isNotEmpty) break;
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, -400));
+    await tester.pumpAndSettle();
+    _expectNoLatinDigits(tester, '$where (scrolled ${i + 1})');
+  }
+  expect(last, findsWidgets, reason: 'never reached the bottom of $where');
+  _expectNoLatinDigits(tester, '$where (bottom)');
+}
+
 void _expectNoLatinDigits(WidgetTester tester, String where) {
   final offenders = <String>[];
   for (final widget in tester.widgetList<Text>(find.byType(Text))) {
@@ -67,7 +81,9 @@ void main() {
         examDate: DateTime.now().add(const Duration(days: 12)).toIso8601String().substring(0, 10),
       ),
     );
+    expect(find.text('أضعف الأنواع'), findsOneWidget, reason: 'the home screen did not render');
     _expectNoLatinDigits(tester, 'home');
+    await _expectNoLatinDigitsDown(tester, 'home', find.textContaining('سؤالاً'));
   });
 
 
@@ -148,5 +164,19 @@ void main() {
     await tester.tap(find.text('أخطائي'));
     await tester.pumpAndSettle();
     _expectNoLatinDigits(tester, 'error notebook');
+  });
+
+  testWidgets('the scrolled check fails loudly when it cannot reach its subject', (tester) async {
+    await _pump(
+      tester,
+      const Progress(onboarded: true, disclaimerAccepted: true, localeCode: 'ar'),
+    );
+    var failed = false;
+    try {
+      await _expectNoLatinDigitsDown(tester, 'home', find.text('نص لا وجود له'));
+    } on TestFailure {
+      failed = true;
+    }
+    expect(failed, isTrue, reason: 'a check that never finds its subject must fail, not pass');
   });
 }
