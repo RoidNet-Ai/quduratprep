@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -195,7 +196,11 @@ class _MockPageState extends ConsumerState<MockPage> {
           const Spacer(),
           FilledButton(
             onPressed: () {
-              final builder = SessionBuilder(bank, ref.read(progressProvider));
+              final builder = SessionBuilder(
+                bank,
+                ref.read(progressProvider),
+                AppConfig.mockSeed > 0 ? Random(AppConfig.mockSeed) : null,
+              );
               _start(builder.mockSections());
             },
             child: Text(s.t('mockStart')),

@@ -64,11 +64,11 @@ jobs:
           # Two questions per section, so the walk can reach the section break,
           # every section and the results screen in one job. The release shape
           # stays at 24 and is covered by the tests in the checks job.
-          flutter build apk --debug --dart-define=QUESTIONS_PER_SECTION=2 || {
+          flutter build apk --debug --dart-define=QUESTIONS_PER_SECTION=2 --dart-define=MOCK_SEED=7 || {
             echo "first build failed, retrying once after clean"
             flutter clean
             flutter pub get
-            flutter build apk --debug --dart-define=QUESTIONS_PER_SECTION=2
+            flutter build apk --debug --dart-define=QUESTIONS_PER_SECTION=2 --dart-define=MOCK_SEED=7
           }
       # The walk compares screenshots with the status bar cropped out, so a
       # ticking clock cannot pass for a screen change.

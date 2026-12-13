@@ -28,6 +28,12 @@ class AppConfig {
   /// this, so it is always 24.
   static const int questionsPerSection =
       int.fromEnvironment('QUESTIONS_PER_SECTION', defaultValue: 24);
+
+  /// The emulator walk draws a mock and photographs it, so the same questions
+  /// have to come up on every run or two builds' frames cannot be compared: the
+  /// scores, the mistakes list and the cards all change with the draw. A release
+  /// build leaves this at zero and draws a fresh sitting each time.
+  static const int mockSeed = int.fromEnvironment('MOCK_SEED', defaultValue: 0);
   static const int sectionSeconds = 25 * 60;
 
   static String get website => 'https://roidnet.com/?utm_source=$packageSuffix';
