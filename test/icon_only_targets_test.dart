@@ -108,6 +108,17 @@ void main() {
     await tester.pumpAndSettle();
     expect(silentTapTargets(tester), isEmpty, reason: 'settings');
 
+    // The about screen, one row down the settings list. The subscription row
+    // only exists when the store is connected, so this test cannot reach the
+    // paywall; the device walk covers that screen instead.
+    await tester.drag(find.byType(ListView).first, const Offset(0, -500));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('ملاحظة الاستقلالية'));
+    await tester.pumpAndSettle();
+    expect(silentTapTargets(tester), isEmpty, reason: 'about');
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+
     await tester.tap(find.text('الرئيسية'));
     await tester.pumpAndSettle();
     await tester.tap(find.text('ابدأ المحاكاة'));
