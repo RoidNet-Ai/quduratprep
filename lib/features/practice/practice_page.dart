@@ -134,11 +134,11 @@ class _PracticePageState extends ConsumerState<PracticePage> {
                       Container(
                         padding: const EdgeInsets.all(16),
                         decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
-                        child: Text(s.d(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
+                        child: Text(s.m(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
                       ),
                     ],
                     const SizedBox(height: 12),
-                    Text(s.d(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
+                    Text(s.m(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
                     const SizedBox(height: 18),
                     for (var i = 0; i < q.options.length; i++)
                       _OptionButton(
@@ -164,7 +164,7 @@ class _PracticePageState extends ConsumerState<PracticePage> {
                           children: [
                             Text(s.t('explanationLabel'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
                             const SizedBox(height: 8),
-                            Text(s.d(q.explanation), style: const TextStyle(fontSize: 15, height: 1.9)),
+                            Text(s.m(q.explanation), style: const TextStyle(fontSize: 15, height: 1.9)),
                           ],
                         ),
                       ),
@@ -284,7 +284,7 @@ class _OptionButton extends StatelessWidget {
                 child: Text(const ['أ', 'ب', 'ج', 'د'][index], style: const TextStyle(fontWeight: FontWeight.w800)),
               ),
               const SizedBox(width: 14),
-              Expanded(child: Text(s.d(text), style: const TextStyle(fontSize: 17, height: 1.5))),
+              Expanded(child: Text(s.m(text), style: const TextStyle(fontSize: 17, height: 1.5))),
             ],
           ),
         ),

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'digits.dart';
+import 'math_text.dart';
 
 /// String table. Every user-facing word goes through here.
 class Strings {
@@ -17,6 +18,10 @@ class Strings {
 
   /// A numeral the student will read: Arabic-Indic in Arabic.
   String d(String value) => code == 'ar' ? arabicDigits(value) : value;
+
+  /// Bank text that may carry arithmetic: the digits formatted, and every
+  /// expression held left to right inside the right-to-left paragraph.
+  String m(String value) => isolateMath(d(value));
 
   /// The Arabic table, for the guard test that keeps Latin digits out of it.
   static Map<String, String> get arabicTable => _table['ar']!;

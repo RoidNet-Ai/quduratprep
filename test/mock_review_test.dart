@@ -30,7 +30,7 @@ Question _numbered(int n) => Question(
       prompt: 'سؤال رقم $n',
       options: const ['١١', '١٢', '١٣', '١٤'],
       answer: n % 4,
-      explanation: 'شرح السؤال رقم $n: القسمة تعطي الناتج الصحيح.',
+      explanation: 'شرح السؤال رقم $n: القسمة ٣٠ ÷ ٢ = ١٥ تعطي الناتج.',
     );
 
 String _toArabic(int n) {
@@ -217,6 +217,18 @@ void main() {
         reason: 'card ${i + 1} carries another question\'s explanation',
       );
     }
+    // Arithmetic inside an explanation is held left to right, so the working a
+    // student checks reads in the order it was written rather than backwards.
+    final explained = tester
+        .widgetList<Text>(find.byType(Text))
+        .map((w) => w.data ?? '')
+        .where((d) => d.contains('القسمة'))
+        .toList();
+    expect(explained, isNotEmpty, reason: 'no explanation rendered on the mistakes list');
+    for (final d in explained) {
+      expect(d.contains('\u2066٣٠ ÷ ٢ = ١٥'), isTrue, reason: 'the working is not held left to right: $d');
+    }
+
     _expectNoLatinDigits(tester, 'mistakes list');
   });
 

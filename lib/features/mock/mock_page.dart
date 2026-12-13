@@ -259,9 +259,9 @@ class _MockPageState extends ConsumerState<MockPage> {
             padding: const EdgeInsets.all(16),
             margin: const EdgeInsets.only(bottom: 12),
             decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
-            child: Text(s.d(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
+            child: Text(s.m(q.passage!), style: const TextStyle(fontSize: 15, height: 1.9)),
           ),
-        Text(s.d(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
+        Text(s.m(q.prompt), style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.5)),
         const SizedBox(height: 18),
         for (var i = 0; i < q.options.length; i++)
           Padding(
@@ -286,7 +286,7 @@ class _MockPageState extends ConsumerState<MockPage> {
                       style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16),
                     ),
                     const SizedBox(width: 14),
-                    Expanded(child: Text(s.d(q.options[i]), style: const TextStyle(fontSize: 17, height: 1.5))),
+                    Expanded(child: Text(s.m(q.options[i]), style: const TextStyle(fontSize: 17, height: 1.5))),
                   ],
                 ),
               ),
@@ -422,7 +422,7 @@ class _MockPageState extends ConsumerState<MockPage> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(s.d(q.prompt), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.6)),
+                Text(s.m(q.prompt), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.6)),
                 const SizedBox(height: 10),
                 Text(
                   s.t('yourAnswer', {'a': _answerText(s, q, m.given)}),
@@ -436,7 +436,7 @@ class _MockPageState extends ConsumerState<MockPage> {
                 const SizedBox(height: 10),
                 Text(s.t('explanationLabel'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
                 const SizedBox(height: 4),
-                Text(s.d(q.explanation), style: const TextStyle(fontSize: 14, height: 1.8)),
+                Text(s.m(q.explanation), style: const TextStyle(fontSize: 14, height: 1.8)),
               ],
             ),
           ),
@@ -450,7 +450,7 @@ class _MockPageState extends ConsumerState<MockPage> {
   /// they left when the clock ran out.
   String _answerText(Strings s, Question q, int? option) {
     if (option == null || option < 0 || option >= q.options.length) return s.t('notAnswered');
-    return '${const ['أ', 'ب', 'ج', 'د'][option]} · ${s.d(q.options[option])}';
+    return '${const ['أ', 'ب', 'ج', 'د'][option]} · ${s.m(q.options[option])}';
   }
 
   Future<void> _confirmExit(Strings s) async {
