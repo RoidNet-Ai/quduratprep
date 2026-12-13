@@ -59,7 +59,7 @@ class HomePage extends ConsumerWidget {
                       const Icon(Icons.event_available_outlined, color: AppColors.ink),
                       const SizedBox(width: 12),
                       Text(
-                        s.t('daysLeft', {'n': '${days < 0 ? 0 : days}'}),
+                        s.t('daysLeft', {'n': s.count(days < 0 ? 0 : days, 'day')}),
                         style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
                       ),
                     ],
@@ -69,7 +69,7 @@ class HomePage extends ConsumerWidget {
                 icon: Icons.edit_note,
                 title: s.t('practiceTitle'),
                 body: s.t('practiceBody'),
-                footer: '${s.d('20')} ${s.t('questionsLabel')}${s.t('sep')}${s.d('10')} ${s.t('minutesLabel')}',
+                footer: '${s.count(20, 'question')}${s.t('sep')}${s.count(10, 'minute')}',
                 action: s.t('startPractice'),
                 onTap: () async {
                   if (freePracticeUsed) {
@@ -137,7 +137,7 @@ class HomePage extends ConsumerWidget {
               ),
               const SizedBox(height: 10),
               Text(
-                '${s.d('${bank.track(progress.track).length}')} ${s.t('questionsLabel')}${s.t('sep')}${progress.track == 'graduates' ? s.t('trackGraduates') : s.t('trackGeneral')}',
+                '${s.count(bank.track(progress.track).length, 'question')}${s.t('sep')}${progress.track == 'graduates' ? s.t('trackGraduates') : s.t('trackGeneral')}',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: AppColors.tealSoft.withValues(alpha: 0.8), fontWeight: FontWeight.w700),
               ),

@@ -25,6 +25,36 @@ class Strings {
 
   String typeLabel(String type) => t('type_$type');
 
+  /// A count with its noun in the form the number requires. Arabic changes the
+  /// noun with the number: one takes the singular, two its own dual form, three
+  /// to ten the plural, eleven and up the accusative singular. A fixed noun
+  /// concatenated to a number is wrong at most values, so counts come from here.
+  String count(int n, String unit) {
+    final forms = (_counts[code] ?? _counts['en']!)[unit]!;
+    if (code == 'ar') {
+      if (n == 1) return forms[0]; // سؤال واحد
+      if (n == 2) return forms[1]; // سؤالان
+      final mod = n % 100;
+      final word = (mod >= 3 && mod <= 10) ? forms[2] : forms[3];
+      return '${d('$n')} $word';
+    }
+    return '$n ${n == 1 ? forms[0] : forms[1]}';
+  }
+
+  static const Map<String, Map<String, List<String>>> _counts = {
+    'en': {
+      'question': ['question', 'questions'],
+      'minute': ['minute', 'minutes'],
+      'day': ['day', 'days'],
+    },
+    'ar': {
+      // one, two, three-to-ten, eleven and up
+      'question': ['سؤال واحد', 'سؤالان', 'أسئلة', 'سؤالاً'],
+      'minute': ['دقيقة واحدة', 'دقيقتان', 'دقائق', 'دقيقة'],
+      'day': ['يوم واحد', 'يومان', 'أيام', 'يوماً'],
+    },
+  };
+
   static const Map<String, Map<String, String>> _table = {
     'en': {
       'appName': 'Qudurat: GAT Practice',
@@ -135,7 +165,7 @@ class Strings {
       'sep': ' · ',
       'weakestTypes': 'Weakest types',
       'noData': 'Answer a few questions to see this.',
-      'daysLeft': '{n} days to your exam',
+      'daysLeft': '{n} to your exam',
       'type_analogy': 'Verbal analogy',
       'type_odd_one_out': 'Odd word out',
       'type_sentence_completion': 'Sentence completion',
@@ -283,7 +313,7 @@ class Strings {
       'sep': '، ',
       'weakestTypes': 'أضعف الأنواع',
       'noData': 'أجب عن بعض الأسئلة ليظهر هذا.',
-      'daysLeft': 'بقي {n} يوماً على اختبارك',
+      'daysLeft': 'بقي {n} على اختبارك',
       'type_analogy': 'التناظر اللفظي',
       'type_odd_one_out': 'المفردة الشاذة',
       'type_sentence_completion': 'إكمال الجمل',
