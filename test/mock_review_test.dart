@@ -171,6 +171,18 @@ void main() {
     _expectNoLatinDigits(tester, 'results');
     expect(find.text('أخطاؤك'), findsOneWidget, reason: 'the mistakes section is missing');
 
+    // A score is a fraction and reads numerator first. Left in the paragraph's
+    // direction it comes out as "٢/٠" for nought of two, which a student reads
+    // as two of nought. The emulator frame showed exactly that; this holds it.
+    final fractions = tester
+        .widgetList<Text>(find.byType(Text))
+        .where((w) => RegExp(r'^[٠-٩]+/[٠-٩]+$').hasMatch(w.data ?? ''))
+        .toList();
+    expect(fractions, isNotEmpty, reason: 'the per-section scores are missing from the results screen');
+    for (final f in fractions) {
+      expect(f.textDirection, TextDirection.ltr, reason: 'the score ${f.data} follows the paragraph direction and reads backwards');
+    }
+
     final expectedPrompts = wrong.map((w) => 'سؤال رقم ${_toArabic(w.n)}').toList();
 
     // The order first: a reversed, sorted or padded list fails on this line

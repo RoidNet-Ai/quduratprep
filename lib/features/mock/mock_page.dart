@@ -13,6 +13,7 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../practice/practice_page.dart';
+import 'mock_review.dart';
 
 class MockArgs {
   const MockArgs();
@@ -342,7 +343,14 @@ class _MockPageState extends ConsumerState<MockPage> {
                   ),
                 ),
                 const SizedBox(width: 10),
-                Text(s.d('${_sectionCorrect[i]}/${AppConfig.questionsPerSection}'), style: const TextStyle(fontWeight: FontWeight.w800)),
+                // A score reads numerator first. Left to the paragraph's
+                // direction it comes out as "٢/٠" for nought of two, which
+                // reads as two of nought.
+                Text(
+                  s.d('${_sectionCorrect[i]}/${AppConfig.questionsPerSection}'),
+                  textDirection: TextDirection.ltr,
+                  style: const TextStyle(fontWeight: FontWeight.w800),
+                ),
               ],
             ),
           ),
@@ -370,16 +378,16 @@ class _MockPageState extends ConsumerState<MockPage> {
   /// worked explanation. This is the screen's real job; a score alone tells a
   /// student where they stand and not what to do next.
   List<Widget> _mistakes(BuildContext context, Strings s) {
-    final sections = _sections ?? const <List<Question>>[];
-    final wrong = <int, List<Question>>{};
-    var count = 0;
-    for (var i = 0; i < sections.length; i++) {
-      for (final q in sections[i]) {
-        if (_answers[q.id] == q.answer) continue;
-        wrong.putIfAbsent(i, () => <Question>[]).add(q);
-        count++;
-      }
+    final mistakes = mockMistakes(
+      sections: _sections ?? const <List<Question>>[],
+      answers: _answers,
+      perSection: AppConfig.questionsPerSection,
+    );
+    final wrong = <int, List<MockMistake>>{};
+    for (final m in mistakes) {
+      wrong.putIfAbsent(m.section, () => <MockMistake>[]).add(m);
     }
+    final count = mistakes.length;
     final widgets = <Widget>[
       Text(s.t('mistakesTitle'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
       const SizedBox(height: 6),
@@ -399,12 +407,13 @@ class _MockPageState extends ConsumerState<MockPage> {
             ),
           ),
           TextButton(
-            onPressed: () => context.go('/practice', extra: PracticeArgs(ids: entry.value.map((q) => q.id).toList())),
+            onPressed: () => context.go('/practice', extra: PracticeArgs(ids: entry.value.map((m) => m.question.id).toList())),
             child: Text(s.t('reviewSection')),
           ),
         ],
       ));
-      for (final q in entry.value) {
+      for (final m in entry.value) {
+        final q = m.question;
         widgets.add(Padding(
           padding: const EdgeInsets.only(bottom: 10),
           child: Container(
@@ -416,7 +425,7 @@ class _MockPageState extends ConsumerState<MockPage> {
                 Text(s.d(q.prompt), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.6)),
                 const SizedBox(height: 10),
                 Text(
-                  s.t('yourAnswer', {'a': _answerText(s, q, _answers[q.id])}),
+                  s.t('yourAnswer', {'a': _answerText(s, q, m.given)}),
                   style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700),
                 ),
                 const SizedBox(height: 4),
