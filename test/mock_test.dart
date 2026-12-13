@@ -4,12 +4,22 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:quduratprep/core/config/app_config.dart';
 import 'package:quduratprep/core/data/bank.dart';
 import 'package:quduratprep/core/data/session.dart';
 import 'package:quduratprep/core/models/question.dart';
 import 'package:quduratprep/core/state/app_state.dart';
 
 void main() {
+  test('a release build keeps the real exam shape', () {
+    // The emulator walk builds with a shorter section through a dart-define so
+    // it can reach the results screen in one job. That must never leak into a
+    // build a student installs.
+    expect(AppConfig.questionsPerSection, 24);
+    expect(AppConfig.mockSections, 5);
+    expect(AppConfig.sectionSeconds, 25 * 60);
+  });
+
   TestWidgetsFlutterBinding.ensureInitialized();
 
   for (final track in ['general', 'graduates']) {

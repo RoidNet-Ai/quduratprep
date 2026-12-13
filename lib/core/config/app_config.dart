@@ -20,7 +20,14 @@ class AppConfig {
 
   /// Real exam shape (ETEC guide): 5 sections of 24 questions, 125 minutes.
   static const int mockSections = 5;
-  static const int questionsPerSection = 24;
+
+  /// The real exam has 24 questions in each of its five sections. The emulator
+  /// walk builds with a shorter section so it can drive the whole mock - the
+  /// section break, every section and the results screen - inside one job,
+  /// without answering 120 questions to reach them. A release build never sets
+  /// this, so it is always 24.
+  static const int questionsPerSection =
+      int.fromEnvironment('QUESTIONS_PER_SECTION', defaultValue: 24);
   static const int sectionSeconds = 25 * 60;
 
   static String get website => 'https://roidnet.com/?utm_source=$packageSuffix';

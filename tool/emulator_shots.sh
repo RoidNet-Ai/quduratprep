@@ -172,7 +172,7 @@ advance 10-error-notebook "دفتر الأخطاء" "أخطائي"
 advance 11-settings "سياسة الخصوصية" "الإعدادات"
 advance 12-home-again "أضعف الأنواع" "الرئيسية"
 advance 13-mock-intro "محاكاة بالشكل الرسمي" "ابدأ المحاكاة"
-advance 14-mock-section-one "من ٢٤" "ابدأ القسم الأول"
+advance 14-mock-section-one "القسم ١ من ٥" "ابدأ القسم الأول"
 
 # The clock has to move: two frames twenty-five seconds apart, lower on the
 # second one. A timer that renders 24:57 and never ticks looks fine in one frame.
@@ -224,9 +224,14 @@ press_forward() {
 # then press that button at the centre the view tree reports. The button sits at
 # a different height for a one-line and a two-line question, so it is never a
 # coordinate in this script.
+# The emulator build uses a two-question section (see AppConfig), so the walk
+# reaches the section break and the results screen without answering 120
+# questions. The release shape stays at 24 and the tests hold it there.
+section_questions=2
+
 answer_section() {
   local i answered option xy
-  for i in $(seq 1 24); do
+  for i in $(seq 1 "$section_questions"); do
     answered=0
     for option in 1 2 3 4; do
       # The dump from the previous step already shows this question.
@@ -256,20 +261,20 @@ answer_section() {
 # Section one ends after its twenty-fourth answer.
 answer_section
 shot 15-section-break
-on_screen "انتهى القسم" || fail "the first section did not end after 24 answers; see 15-section-break.png"
+on_screen "انتهى القسم" || fail "the first section did not end after $section_questions answers; see 15-section-break.png"
 echo "reached 15-section-break: the view tree carries the section-break title"
 
 advance 16-mock-section-two "القسم ٢" "ابدأ القسم التالي"
 
 # Sections two to four, then the fifth, which ends the whole mock.
 answer_section
-on_screen "انتهى القسم" || fail "section two did not end after 24 answers"
+on_screen "انتهى القسم" || fail "section two did not end after $section_questions answers"
 advance 16b-mock-section-three "القسم ٣" "ابدأ القسم التالي"
 answer_section
-on_screen "انتهى القسم" || fail "section three did not end after 24 answers"
+on_screen "انتهى القسم" || fail "section three did not end after $section_questions answers"
 advance 16c-mock-section-four "القسم ٤" "ابدأ القسم التالي"
 answer_section
-on_screen "انتهى القسم" || fail "section four did not end after 24 answers"
+on_screen "انتهى القسم" || fail "section four did not end after $section_questions answers"
 advance 16d-mock-section-five "القسم ٥" "ابدأ القسم التالي"
 answer_section
 shot 17-mock-results
