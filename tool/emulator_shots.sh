@@ -79,22 +79,20 @@ advance() {
   fail "$next never showed \"$anchor\" after five taps; last screen saved as $next.png"
 }
 
-# Taps answer options until one visibly responds.
+# Taps answer options until the check button turns enabled. That state change is
+# a fact about the app; a pixel diff is not, because a tap that misses changes
+# nothing and a frame that is still animating changes too much.
 select_option() {
-  local ref="$1" y
-  for y in 769 830 890 950 1010 1070; do
+  local y
+  for y in 722 800 880 960 1040 1120; do
     adb shell input tap "$cx" "$y" || true
     sleep 2
-    adb exec-out screencap -p > "$out/tmp-option.png" || true
-    sleep 1
-    adb exec-out screencap -p > "$out/08b-option-selected.png" || true
-    # A real selection changes the screen and then holds still; a transition
-    # frame changes and keeps changing, so both checks are required.
-    if ! same "$ref" tmp-option && same tmp-option 08b-option-selected; then
-      echo "option selected at y=$y"
+    if on_screen "تحقق من الإجابة" && python3 tool/button_state.py "$out/ui-now.xml" "تحقق من الإجابة"; then
+      echo "an answer is selected (option at y=$y), the check button is enabled"
+      adb exec-out screencap -p > "$out/08b-option-selected.png" || true
       return 0
     fi
-    echo "no stable change at y=$y"
+    echo "no answer registered at y=$y"
   done
   fail "no answer option responded to a tap"
 }
