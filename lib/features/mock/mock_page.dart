@@ -12,6 +12,7 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
+import '../practice/practice_page.dart';
 
 class MockArgs {
   const MockArgs();
@@ -345,6 +346,8 @@ class _MockPageState extends ConsumerState<MockPage> {
               ],
             ),
           ),
+        const SizedBox(height: 22),
+        ..._mistakes(context, s),
         const SizedBox(height: 16),
         Text(s.t('mockNote'), style: TextStyle(fontSize: 13, color: AppColors.tealSoft.withValues(alpha: 0.9), height: 1.6)),
         const SizedBox(height: 20),
@@ -360,6 +363,85 @@ class _MockPageState extends ConsumerState<MockPage> {
         ),
       ],
     );
+  }
+
+  /// The mistakes list: every question the student got wrong or left blank, in
+  /// the order they met it, with the answer they gave, the right one, and the
+  /// worked explanation. This is the screen's real job; a score alone tells a
+  /// student where they stand and not what to do next.
+  List<Widget> _mistakes(BuildContext context, Strings s) {
+    final sections = _sections ?? const <List<Question>>[];
+    final wrong = <int, List<Question>>{};
+    var count = 0;
+    for (var i = 0; i < sections.length; i++) {
+      for (final q in sections[i]) {
+        if (_answers[q.id] == q.answer) continue;
+        wrong.putIfAbsent(i, () => <Question>[]).add(q);
+        count++;
+      }
+    }
+    final widgets = <Widget>[
+      Text(s.t('mistakesTitle'), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+      const SizedBox(height: 6),
+      Text(
+        count == 0 ? s.t('mistakesNone') : s.count(count, 'question'),
+        style: TextStyle(fontSize: 14, color: AppColors.tealSoft.withValues(alpha: 0.9)),
+      ),
+    ];
+    for (final entry in wrong.entries) {
+      widgets.add(const SizedBox(height: 14));
+      widgets.add(Row(
+        children: [
+          Expanded(
+            child: Text(
+              s.t('sectionOf', {'i': '${entry.key + 1}', 'n': '${AppConfig.mockSections}'}),
+              style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
+            ),
+          ),
+          TextButton(
+            onPressed: () => context.go('/practice', extra: PracticeArgs(ids: entry.value.map((q) => q.id).toList())),
+            child: Text(s.t('reviewSection')),
+          ),
+        ],
+      ));
+      for (final q in entry.value) {
+        widgets.add(Padding(
+          padding: const EdgeInsets.only(bottom: 10),
+          child: Container(
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(color: AppColors.sand, borderRadius: BorderRadius.circular(18)),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(s.d(q.prompt), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.6)),
+                const SizedBox(height: 10),
+                Text(
+                  s.t('yourAnswer', {'a': _answerText(s, q, _answers[q.id])}),
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  s.t('correctAnswerLabel', {'a': _answerText(s, q, q.answer)}),
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 10),
+                Text(s.t('explanationLabel'), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14)),
+                const SizedBox(height: 4),
+                Text(s.d(q.explanation), style: const TextStyle(fontSize: 14, height: 1.8)),
+              ],
+            ),
+          ),
+        ));
+      }
+    }
+    return widgets;
+  }
+
+  /// An option as the student reads it: its letter and its text, or the blank
+  /// they left when the clock ran out.
+  String _answerText(Strings s, Question q, int? option) {
+    if (option == null || option < 0 || option >= q.options.length) return s.t('notAnswered');
+    return '${const ['أ', 'ب', 'ج', 'د'][option]} · ${s.d(q.options[option])}';
   }
 
   Future<void> _confirmExit(Strings s) async {

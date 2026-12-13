@@ -295,4 +295,27 @@ shot 17-mock-results
 on_screen "نتيجة المحاكاة" || fail "the mock did not reach its results screen after five sections; see 17-mock-results.png"
 echo "reached 17-mock-results: the view tree carries the results title"
 
+# The mistakes list. A score alone is the old dead end; the results screen has
+# to hand back the questions that went wrong, and a section opened from there
+# has to land in practice. Both are asserted on the view tree, not on pixels.
+adb shell input swipe 540 1800 540 900 300 || true
+sleep 1
+shot 18-mock-mistakes
+on_screen "أخطاؤك" || fail "the results screen has no mistakes section; see 18-mock-mistakes.png"
+echo "reached 18-mock-mistakes: the results screen carries the mistakes heading"
+
+if tap_label "أعد هذا القسم"; then
+  sleep 3
+  if on_screen "تحقق من الإجابة"; then
+    shot 19-mock-review-practice
+    echo "reached 19-mock-review-practice: a section opened from the mistakes list lands in practice"
+  else
+    fail "the redo control on the mistakes list did not open practice; see 18-mock-mistakes.png"
+  fi
+elif on_screen "كل إجاباتك صحيحة، لا شيء للمراجعة."; then
+  echo "NOTE: this sitting had no wrong answers, so the redo path was not exercised on this run"
+else
+  fail "the mistakes list showed neither a card to redo nor the no-mistakes line"
+fi
+
 ls -la "$out"

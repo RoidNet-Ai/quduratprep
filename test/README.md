@@ -33,3 +33,9 @@ checked nothing.
 7. **Run `tool/check.sh` before every push.** It is the same analyze and test CI
    runs, under `pipefail`, because piping analyze through `tail` hides its exit
    code and turns a red build into a green local run.
+
+8. **A list that pairs two things must prove the pairing.** The mistakes list
+   after a mock pairs a question with the answer given and with its explanation.
+   A card that shows a neighbour's explanation, or a right answer that is
+   actually the one the student picked, still reads as a plausible card. Assert
+   the pairing card by card, against the answers fed in, not just the count.
