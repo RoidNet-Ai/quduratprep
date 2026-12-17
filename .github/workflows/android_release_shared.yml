@@ -1,23 +1,16 @@
 name: Android release (shared workflow)
 on:
+  push:
+    branches: [ci/shared-release, ci/shared-release-key]
   workflow_dispatch:
-    inputs:
-      version_name:
-        required: true
-        default: '1.0.0'
-      version_code:
-        required: true
-        default: '1'
-      key_in_build:
-        description: 'The app carries its own RevenueCat public key'
-        required: true
-        default: 'true'
 jobs:
   release:
     uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-android-release.yml@main
     with:
-      version_name: ${{ inputs.version_name }}
-      version_code: ${{ inputs.version_code }}
+      version_name: '0.0.1'
+      version_code: '1'
       build_type: apk
-      key_in_build: ${{ inputs.key_in_build == 'true' }}
+      # This branch proves the guard: an app with no key and no built-in key
+      # must fail before anything is compiled.
+      key_in_build: ${{ github.ref_name == 'ci/shared-release-key' }}
     secrets: inherit
