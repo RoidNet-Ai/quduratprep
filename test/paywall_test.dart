@@ -63,6 +63,33 @@ const _yearly = Package(
   PresentedOfferingContext('default', null, null),
 );
 
+const _monthlyIos = Package(
+  'qudurat_monthly_pkg',
+  PackageType.monthly,
+  StoreProduct(
+    'com.roidnet.quduratprep.qudurat_monthly',
+    'monthly subscription',
+    'Monthly',
+    29.99,
+    '29.99 SAR',
+    'SAR',
+  ),
+  PresentedOfferingContext('default', null, null),
+);
+const _yearlyIos = Package(
+  'qudurat_yearly_pkg',
+  PackageType.annual,
+  StoreProduct(
+    'com.roidnet.quduratprep.qudurat_yearly',
+    'yearly subscription',
+    'Yearly',
+    199.99,
+    '199.99 SAR',
+    'SAR',
+  ),
+  PresentedOfferingContext('default', null, null),
+);
+
 Future<_FakeBilling> _pump(
   WidgetTester tester,
   BillingState billing, {
@@ -100,6 +127,23 @@ Finder _cardHolding(String text) =>
     find.ancestor(of: find.text(text), matching: find.byType(InkWell)).first;
 
 void main() {
+  testWidgets('the App Store product ids land on the right plan', (
+    tester,
+  ) async {
+    // On iOS the store id carries the bundle prefix, so a paywall that only
+    // compares bare ids would show the monthly price on both cards.
+    await _pump(
+      tester,
+      const BillingState(
+        configured: true,
+        offerings: [_monthlyIos, _yearlyIos],
+      ),
+    );
+
+    expect(find.text('29.99 SAR'), findsOneWidget);
+    expect(find.text('199.99 SAR'), findsOneWidget);
+  });
+
   testWidgets('each plan card carries its own store price', (tester) async {
     await _pump(tester, const BillingState(configured: true, offerings: [_monthly, _yearly]));
 

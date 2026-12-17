@@ -21,11 +21,21 @@ class PaywallPage extends ConsumerStatefulWidget {
 class _PaywallPageState extends ConsumerState<PaywallPage> {
   int _selected = 0;
 
+  /// True for a product id whatever the store calls it: Google Play uses the
+  /// bare id (plus the base plan after a colon for a subscription) and the App
+  /// Store puts the bundle prefix in front.
+  static bool _is(Package package, String productId) {
+    final id = package.storeProduct.identifier;
+    return id == productId ||
+        id.startsWith('$productId:') ||
+        id.endsWith('.$productId');
+  }
+
   Package? _package(BillingState billing, int index) {
     final list = billing.offerings;
     if (list.isEmpty) return null;
-    final monthly = list.where((p) => p.storeProduct.identifier == BillingConfig.monthly).toList();
-    final yearly = list.where((p) => p.storeProduct.identifier == BillingConfig.yearly).toList();
+    final monthly = list.where((p) => _is(p, BillingConfig.monthly)).toList();
+    final yearly = list.where((p) => _is(p, BillingConfig.yearly)).toList();
     final ordered = [...monthly, ...yearly];
     if (ordered.isEmpty) return list.first;
     return index < ordered.length ? ordered[index] : ordered.first;

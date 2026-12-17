@@ -2,15 +2,24 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
-/// RevenueCat keys arrive at build time:
-/// `--dart-define=RC_ANDROID_KEY=goog_xxx --dart-define=RC_IOS_KEY=appl_xxx`.
-/// Without a key for the platform billing stays off, nothing is gated and no
-/// paywall is shown, so a build without keys never locks a student out.
+/// RevenueCat public SDK keys. A public key is made to ship inside the app:
+/// it can only read this project's offerings, never the account, so the app's
+/// own key is built in and `--dart-define` still overrides it for a test-store
+/// build. Without a key for the platform billing stays off, nothing is gated
+/// and no paywall is shown, so a build with no key never locks a student out.
 class BillingConfig {
   BillingConfig._();
 
-  static const String androidKey = String.fromEnvironment('RC_ANDROID_KEY');
-  static const String iosKey = String.fromEnvironment('RC_IOS_KEY');
+  static const String _androidDefine = String.fromEnvironment('RC_ANDROID_KEY');
+  static const String _iosDefine = String.fromEnvironment('RC_IOS_KEY');
+  static const String _androidBuiltIn = 'goog_ovubBXHeMeBfIoVLDQxRdYxSHWL';
+  static const String _iosBuiltIn = 'appl_FdwGmeQKyahQqBBOwohwfDCaqtL';
+
+  /// An empty `--dart-define` (a workflow passing an unset secret) must not
+  /// blank the key: it falls back to the built-in one.
+  static const String androidKey =
+      _androidDefine == '' ? _androidBuiltIn : _androidDefine;
+  static const String iosKey = _iosDefine == '' ? _iosBuiltIn : _iosDefine;
   static const String entitlement = 'pro';
 
   /// Product ids (Play, App Store and RevenueCat must match).
