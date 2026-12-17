@@ -24,7 +24,7 @@ class AboutPage extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const Icon(Icons.verified_outlined, size: 56, color: AppColors.teal),
+              const Icon(Icons.info_outline, size: 56, color: AppColors.teal),
               const SizedBox(height: 18),
               Text(s.t('disclaimerTitle'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800)),
               const SizedBox(height: 14),

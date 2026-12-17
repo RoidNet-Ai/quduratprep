@@ -88,7 +88,7 @@ class Strings {
       'examDateBody': 'We count the days left and build a daily plan around them. You can change it later.',
       'examDateNone': 'I have not booked yet',
       'disclaimerTitle': 'Before you start',
-      'disclaimerBody': 'This app is independent practice material. It is not affiliated with, endorsed by or connected to the Education and Training Evaluation Commission or the National Center for Assessment (Qiyas). Questions are written for practice; your official score comes from the test itself.',
+      'disclaimerBody': 'Qudurat: GAT Practice contains practice questions written by RoidNet in the published format of the Qudurat General Aptitude Test (GAT). They are NOT official exam questions, and no one outside the Education and Training Evaluation Commission and the National Center for Assessment (Qiyas) knows the exact questions on your test.\n\nThe test format and its sections change over time. Always confirm the current format with the Commission and with Qiyas before relying on it.\n\nQudurat: GAT Practice is an independent app. It is not affiliated with, endorsed by or connected to the Education and Training Evaluation Commission or the National Center for Assessment (Qiyas). Questions are written for practice; your official score comes from the test itself.',
       'accept': 'I understand',
       'homeTitle': 'Today',
       'practiceTitle': 'Practice',
