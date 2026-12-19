@@ -5,11 +5,16 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# One run per branch: a second dispatch queues behind the first instead of
-# stacking emulators on the account's paid minutes.
+# One run per branch and event. A second push supersedes the first: the older
+# run cannot be read by anyone once a newer commit exists, so cancelling it is
+# free, and leaving it running is not. A dispatch still queues behind whatever
+# is in flight, because a manual run is started to be read.
+#
+# Measured before this: 66 overlapping run pairs on main in the last 100 runs,
+# 361 minutes of runs that had already been superseded when they started.
 concurrency:
   group: ci-${{ github.ref }}-${{ github.event_name }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   # Every push: analysis, tests and a debug APK. Cheap, no emulator.
@@ -28,6 +33,19 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
+      # The Gradle home is the same every run and every dependency in it comes
+      # from the committed wrapper and build files: caching it removes the cold
+      # download from a job that runs on every push. The key covers the files
+      # that can change what is resolved, so a real dependency change misses.
+      - name: Cache the Gradle home
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('android/**/*.gradle*', 'android/gradle/wrapper/gradle-wrapper.properties', 'pubspec.lock') }}
+          restore-keys: |
+            gradle-${{ runner.os }}-
       # Maven Central rate-limits a fresh runner (HTTP 429 on the Kotlin plugin
       # BOM), which fails a build that is fine. One clean retry, the same as the
       # emulator job; a real build error still fails.
