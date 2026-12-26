@@ -14,7 +14,8 @@ out=build/emulator-shots
 mkdir -p "$out" "$out/dumps"
 
 shot() {
-  adb exec-out screencap -p > "$out/$1.png" || true
+  for i in 1 2; do adb exec-out screencap -p > "$out/$1.png" 2>/dev/null; [ -s "$out/$1.png" ] && break; sleep 2; done
+  [ -s "$out/$1.png" ] || { echo "::error::screencap wrote nothing for $1 after two attempts"; exit 1; }
   echo "captured $1"
 }
 
