@@ -50,7 +50,35 @@ permissions:
   actions: read
 
 jobs:
+  # A release with no key must fail here, at the key, rather than build something
+  # signed with the wrong certificate. The gradle guard in this repo refuses too,
+  # but it refuses deep inside a build that has already spent minutes; this stops
+  # the dispatch in ten seconds and names the secrets that are missing.
+  signing-key:
+    name: The signing key exists
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse a release with no signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
+          KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
+          KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
+        run: |
+          set -eu
+          missing=""
+          for name in KEYSTORE_BASE64 KEYSTORE_STORE_PASSWORD KEYSTORE_KEY_PASSWORD KEYSTORE_KEY_ALIAS; do
+            eval "value=\${$name}"
+            if [ -z "$value" ]; then missing="$missing $name"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::error::no signing key: this repo has none of$missing set as secrets, so a release dispatched here would fail at the keystore or be signed with the debug certificate. Add the secrets before dispatching a release."
+            exit 1
+          fi
+          echo "all four keystore secrets are present"
+
   release:
+    needs: signing-key
     uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-android-release.yml@main
     with:
       version_name: ${{ inputs.version_name }}
