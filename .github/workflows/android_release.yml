@@ -1,0 +1,61 @@
+name: Android release
+
+# Calls the shared release workflow instead of carrying a copy of it.
+#
+# This repo had no release workflow at all until 27 December 2026. gate-37 asks
+# whether a workflow that ships a release writes android/key.properties above
+# the build that uses it; it found no workflow to judge, and it refuses to
+# report a pass over nothing, so it failed rather than going quiet. That was the
+# right answer: a repo with no release path has no release, and the red had been
+# sitting in the census because nobody owned it.
+#
+# The shared lane writes android/key.properties from the keystore secrets before
+# it builds, which is the shape gate-37 accepts, so this file is the whole fix.
+# android/app/build.gradle.kts already reads that file and uses the release
+# signing config when it is present.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Version name (e.g. 1.0.0)'
+        required: true
+        default: '1.0.0'
+      version_code:
+        description: 'Version code (e.g. 1)'
+        required: true
+        default: '1'
+      build_type:
+        description: 'Target build format'
+        required: true
+        default: 'aab'
+        type: choice
+        options:
+          - aab
+          - apk
+          - both
+      send_telegram:
+        description: 'Send the APK to Telegram'
+        required: false
+        default: false
+        type: boolean
+      notify_on_failure:
+        description: 'Message the operator when this run fails'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-android-release.yml@main
+    with:
+      version_name: ${{ inputs.version_name }}
+      version_code: ${{ inputs.version_code }}
+      build_type: ${{ inputs.build_type }}
+      send_telegram: ${{ inputs.send_telegram }}
+      notify_on_failure: ${{ inputs.notify_on_failure }}
+    secrets: inherit
